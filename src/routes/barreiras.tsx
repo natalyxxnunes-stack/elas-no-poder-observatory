@@ -309,6 +309,53 @@ function BarreirasPage() {
       <ManchetesStrip items={[M_FEMINICIDIO]} label="Violência contra mulheres" />
 
       <SectionBlock
+        id="acervo-vpg-novembro-2026"
+        tone="ink"
+        kicker="Justiça Eleitoral · atualização de 25 e 27/11/2026"
+        question="Painel do TSE registra 476 processos de violência política de gênero"
+        align="wide"
+      >
+        <div className="bg-paper p-5 text-ink md:p-8">
+          <dl className="grid grid-cols-2 gap-6 md:grid-cols-4">
+            {[
+              { valor: "476", rotulo: "Processos registrados" },
+              { valor: "264", rotulo: "Em tramitação em 25/11" },
+              { valor: "249", rotulo: "Municípios" },
+              { valor: "23", rotulo: "Unidades da Federação" },
+            ].map(({ valor, rotulo }) => (
+              <div key={rotulo} className="border-t-2 border-ink pt-4">
+                <dt className="text-sm">{rotulo}</dt>
+                <dd className="mt-2 font-display text-4xl">{valor}</dd>
+              </div>
+            ))}
+          </dl>
+          <p className="mt-6 leading-relaxed">
+            Segundo o TSE, o painel passou de 392 processos em 21/09 para 476 em 25/11,
+            aumento de 21,4% no número de registros. Em 27/11, o Tribunal informou novamente
+            476 processos, em 249 municípios de 23 unidades da Federação.
+            O aumento do acervo não mede, isoladamente, a incidência da violência,
+            nem representa 476 vítimas ou processos autuados apenas em 2026.
+          </p>
+          <p className="mt-4 text-sm leading-relaxed">
+            Em comunicado de 27/11, o TSE informou também o encaminhamento de quatro
+            notícias de fatos com indícios de violência de gênero ao MPF no dia do primeiro turno.
+            São encaminhamentos institucionais, não condenações nem quatro processos a somar ao acervo.
+          </p>
+          <p className="mt-4 text-sm leading-relaxed">
+            Esta atualização usa os totais divulgados pelo Tribunal, não uma nova extração integral
+            do painel. A série por ano, região e classe processual abaixo permanece com corte
+            de 23/10/2026 até que a decomposição atualizada possa ser conferida.
+          </p>
+          <p className="mt-4 text-sm leading-relaxed">
+            Fontes:{" "}
+            <a className="font-semibold underline underline-offset-4" href="https://www.tse.jus.br/comunicacao/noticias/2026/Novembro/combate-a-violencia-contra-as-mulheres-data-reforca-importancia-da-prevencao-e-da-protecao" target="_blank" rel="noreferrer">TSE, 25/11/2026</a>{" · "}
+            <a className="font-semibold underline underline-offset-4" href="https://www.tse.jus.br/comunicacao/noticias/2026/Novembro/tse-intensifica-combate-a-violencia-politica-de-genero" target="_blank" rel="noreferrer">TSE, 27/11/2026</a>.
+            Consulta: 30/11/2026.
+          </p>
+        </div>
+      </SectionBlock>
+
+      <SectionBlock
         id="violencia-politica"
         tone="ink"
         kicker="Violência política de gênero"
