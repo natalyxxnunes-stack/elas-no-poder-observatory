@@ -185,6 +185,14 @@ export type Correcao = {
  */
 export const CORRECOES: readonly Correcao[] = [
   {
+    data: "08/12/2026",
+    pagina: "Achados e Direitos",
+    to: "/direitos",
+    tipo: "apuração",
+    oQueMudou:
+      "Achado 13: a manchete passou a explicitar que três siglas concentram 39 das 41 deputadas pretas eleitas na fotografia de 27/10. Achado 15: a interpretação foi limitada às seis votações estudadas, sem inferência causal sobre a composição partidária. Achado 17 e linha do tempo: incluídos o reconhecimento do voto de pessoas analfabetas em 1985 e sua consolidação constitucional em 1988; retirada a afirmação de ausência de marcos entre 1946 e 1995. Nenhum resultado eleitoral ou agregado financeiro foi substituído por esta revisão editorial.",
+  },
+  {
     data: "25/11/2026",
     pagina: "Barreiras e Calendário",
     to: "/barreiras",
