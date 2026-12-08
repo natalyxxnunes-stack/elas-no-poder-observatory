@@ -488,7 +488,7 @@ export const ACHADOS: Achado[] = [
     id: "memoria-49-anos",
     ancora: {
       valor: "1985",
-      rotulo: "ano em que mulheres e homens analfabetos recuperaram o direito ao voto",
+      rotulo: "ano em que o direito ao voto foi estendido às pessoas analfabetas",
     },
     tema: "memoria",
     foco: "1946 a 1985",
