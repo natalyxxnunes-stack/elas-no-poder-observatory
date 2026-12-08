@@ -386,7 +386,7 @@ export const ACHADOS: Achado[] = [
     tema: "cor-raca",
     numero: "13",
     data: "2026-11-13",
-    titulo: "As deputadas pretas eleitas vêm de três partidos",
+    titulo: "Três partidos concentram 39 das 41 deputadas pretas eleitas em 2026",
     texto:
       "Em 2026, 41 mulheres pretas foram eleitas deputadas federais, estaduais ou distritais: 21 pelo PT, 14 pelo PSOL e 4 pelo PCdoB. As outras 2 são do PP e do PSD. O PL, segundo partido que mais elegeu deputadas (65, atrás das 70 do PT), não elegeu nenhuma preta: são 58 brancas, 6 pardas e 1 indígena. Quem monta a lista e divide o fundo de cada campanha é a direção de cada partido; o dado mostra em quais legendas a candidatura preta virou cadeira.",
     barras: [
@@ -436,9 +436,9 @@ export const ACHADOS: Achado[] = [
     foco: "Conanda (2025)",
     numero: "15",
     data: "2026-11-13",
-    titulo: "As deputadas votam diferente dos homens, e igual aos seus partidos",
+    titulo: "Nas seis votações analisadas, poucas deputadas contrariaram a maioria de seus partidos",
     texto:
-      "Nas seis votações acompanhadas pelo observatório, a fatia de Sim entre as deputadas foi sempre menor que entre os deputados. Na votação que sustou a norma do Conanda sobre o atendimento a crianças e adolescentes vítimas de violência sexual (05/11/2025), foram 53,4% contra 78,3%. A diferença vem de onde elas estão: das 73 deputadas que votaram, só 4 contrariaram a maioria do próprio partido. Nas seis votações, esse número ficou entre 4 e 16. Mais mulheres eleitas muda o plenário na medida em que muda a composição dos partidos.",
+      "Nas seis votações acompanhadas pelo observatório, a fatia de Sim entre as deputadas foi sempre menor que entre os deputados. Na votação que sustou a norma do Conanda sobre o atendimento a crianças e adolescentes vítimas de violência sexual (05/11/2025), foram 53,4% contra 78,3%. Das 73 deputadas consideradas na comparação com a maioria partidária, 4 contrariaram essa maioria. Nas seis votações, esse número ficou entre 4 e 16. O alinhamento observado sugere associação com a composição partidária, mas não demonstra que ela explique a diferença de votos entre mulheres e homens.",
     barras: [
       { rotulo: "Igualdade salarial (2023)", valor: 12.9 },
       { rotulo: "Anistia às cotas (2024)", valor: 20.5 },
@@ -487,27 +487,29 @@ export const ACHADOS: Achado[] = [
   {
     id: "memoria-49-anos",
     ancora: {
-      valor: "49 anos",
-      rotulo: "sem nenhum marco nos direitos políticos das mulheres, de 1946 a 1995",
+      valor: "1985",
+      rotulo: "ano em que mulheres e homens analfabetos recuperaram o direito ao voto",
     },
     tema: "memoria",
-    foco: "1946 a 1995",
+    foco: "1946 a 1985",
     numero: "17",
     data: "2026-11-13",
-    titulo: "Entre o voto obrigatório e a primeira cota, 49 anos",
+    titulo: "O direito ao voto das mulheres analfabetas só chegou em 1985",
     texto:
-      "A linha do tempo do observatório tem 13 marcos dos direitos políticos das mulheres desde 1932. A Constituição de 1946 igualou a obrigação de votar entre homens e mulheres alfabetizados. O marco seguinte só veio em 1995, com a primeira cota de candidaturas de mulheres (Lei 9.100, para as eleições municipais de 1996). Depois de 1995, o intervalo mais longo foi de 12 anos (1997 a 2009); desde 2018, houve marco quase todo ano.",
+      "A Constituição de 1946 equiparou a obrigatoriedade do voto para homens e mulheres alfabetizados. Pessoas analfabetas continuaram excluídas do eleitorado até a Emenda Constitucional nº 25, de 1985. A Constituição de 1988 consolidou o alistamento e o voto facultativos para esse grupo, que permanece inelegível. Em 1995, a Lei 9.100 instituiu a primeira cota de candidaturas de mulheres para as eleições municipais. Correção de 08/12/2026: a versão anterior da linha do tempo omitia os marcos de 1985 e 1988 e apresentava o intervalo de 1946 a 1995 como ausência de conquistas.",
     barras: [
       { rotulo: "1932 a 1934", valor: 2 },
       { rotulo: "1934 a 1946", valor: 12 },
-      { rotulo: "1946 a 1995", valor: 49 },
+      { rotulo: "1946 a 1985", valor: 39 },
+      { rotulo: "1985 a 1988", valor: 3 },
+      { rotulo: "1988 a 1995", valor: 7 },
       { rotulo: "1995 a 1997", valor: 2 },
       { rotulo: "1997 a 2009", valor: 12 },
       { rotulo: "2009 a 2018", valor: 9 },
     ],
     contagem: true,
     escala: 50,
-    legenda: "Anos entre um marco e o seguinte",
+    legenda: "Anos entre marcos selecionados da linha do tempo (1932 a 2018)",
     fonte: "Quem são elas?, linha do tempo de direitos (leis e decisões, com o documento de cada uma)",
     to: "/direitos",
     linkLabel: "Ver a linha do tempo",
