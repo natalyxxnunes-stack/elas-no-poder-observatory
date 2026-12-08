@@ -17,8 +17,8 @@ Regras:
 - despesas contratadas: VR_DESPESA_CONTRATADA por SQ_CANDIDATO e DS_ORIGEM_DESPESA;
 - despesas pagas: VR_PAGTO_DESPESA por DS_FONTE_DESPESA; ligadas à candidatura
   pelo SQ_PRESTADOR_CONTAS, que é o mesmo das despesas contratadas e das receitas;
-- doador originário: cada linha é a pessoa que doou por financiamento coletivo,
-  ligada à receita da candidatura por SQ_RECEITA;
+- doador originário: vínculo por (SQ_PRESTADOR_CONTAS, SQ_RECEITA); identificadores
+  sentinela não identificam receita e são contabilizados separadamente;
 - universos proporcional e majoritário (titulares), cor/raça nas categorias
   originais; nada é estimado.
 """
@@ -40,7 +40,7 @@ def rows(path):
         reader = csv.reader(fh, delimiter=";")
         header = next(reader)
         for vals in reader:
-            key = hash(tuple(vals))
+            key = hashlib.sha256(repr(vals).encode("utf-8")).digest()
             if key in seen:
                 continue
             seen.add(key)
@@ -73,15 +73,20 @@ def main(folder, cand_path):
     out = {"sha256": {k: sha(v) for k, v in files.items()}}
 
     prestador = {}
+    def vincular(mapa, chave, sq):
+        anterior = mapa.setdefault(chave, sq)
+        if anterior != sq:
+            raise ValueError("Vínculo ambíguo: interromper processamento")
     contratado = defaultdict(lambda: defaultdict(float))
     for r in rows(files["contratadas"]):
-        prestador[r["SQ_PRESTADOR_CONTAS"]] = r["SQ_CANDIDATO"]
+        vincular(prestador, r["SQ_PRESTADOR_CONTAS"], r["SQ_CANDIDATO"])
         contratado[r["SQ_CANDIDATO"]][r["DS_ORIGEM_DESPESA"]] += money(r["VR_DESPESA_CONTRATADA"])
 
     receita_cand, crowd = {}, defaultdict(float)
     for r in rows(files["receitas"]):
-        prestador.setdefault(r["SQ_PRESTADOR_CONTAS"], r["SQ_CANDIDATO"])
-        receita_cand[r["SQ_RECEITA"]] = r["SQ_CANDIDATO"]
+        vincular(prestador, r["SQ_PRESTADOR_CONTAS"], r["SQ_CANDIDATO"])
+        if r["SQ_RECEITA"] not in ("-1", "", "#NULO", "#NE"):
+            vincular(receita_cand, (r["SQ_PRESTADOR_CONTAS"], r["SQ_RECEITA"]), r["SQ_CANDIDATO"])
         if r["DS_ORIGEM_RECEITA"] == "Recursos de Financiamento Coletivo":
             crowd[r["SQ_CANDIDATO"]] += money(r["VR_RECEITA"])
 
@@ -97,8 +102,14 @@ def main(folder, cand_path):
     doadores = defaultdict(set)
     doado = defaultdict(float)
     doador_sem_receita = 0
+    doador_sentinela = 0
+    valor_sentinela = 0.0
     for r in rows(files["doador"]):
-        sq = receita_cand.get(r["SQ_RECEITA"])
+        if r["SQ_RECEITA"] in ("-1", "", "#NULO", "#NE"):
+            doador_sentinela += 1
+            valor_sentinela += money(r["VR_RECEITA"])
+            continue
+        sq = receita_cand.get((r["SQ_PRESTADOR_CONTAS"], r["SQ_RECEITA"]))
         if not sq:
             doador_sem_receita += 1
             continue
@@ -148,7 +159,7 @@ def main(folder, cand_path):
                 "porRaca": byrace,
             }
         out[uid] = g
-    out["auditoria"] = {"pagoSemPrestador": round(sem_prestador, 2), "doadorSemReceita": doador_sem_receita}
+    out["auditoria"] = {"pagoSemPrestador": round(sem_prestador, 2), "doadorSemReceita": doador_sem_receita, "doadorSentinela": doador_sentinela, "valorDoadorSentinela": round(valor_sentinela, 2)}
     json.dump(out, sys.stdout, ensure_ascii=False, indent=1)
     print()
 
