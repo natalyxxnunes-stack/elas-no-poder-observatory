@@ -124,9 +124,9 @@ add(
 add(
   "camara-monitor-2026.csv",
   "Monitor de mandato, Câmara, 2026",
-  "Uma linha por deputada federal que passou pela Câmara no período: votos registrados nas votações nominais do plenário, proposições assinadas (autora ou coautora) e discursos.",
+  "Uma linha por deputada federal que passou pela Câmara no período: votos registrados, proposições assinadas e discursos. O exercício tem como referência o último dia do período (08/12); a classificação eleitoral é a da versão de 04/11.",
   `Câmara dos Deputados, Dados Abertos; coleta em ${MONITOR_META.coletaEm}; período ${MONITOR_META.periodo.join(" a ")}`,
-  ["id_camara", "nome", "partido", "uf", "em_exercicio_na_coleta", "votacoes_em_exercicio", "votos_registrados", "proposicoes", "discursos", "cargo_2026", "resultado_2026"],
+  ["id_camara", "nome", "partido", "uf", "em_exercicio_no_corte", "votacoes_em_exercicio", "votos_registrados", "proposicoes", "discursos", "cargo_2026", "resultado_2026"],
   MONITOR_CAMARA.map((m) => [m.id, m.nome, m.partido, m.uf, m.emExercicioHoje ? "sim" : "não", m.votacoesEmExercicio, m.votosRegistrados, m.proposicoes, m.discursos, m.em2026?.cargo ?? "", m.em2026?.resultado ?? "sem candidatura"]),
 );
 

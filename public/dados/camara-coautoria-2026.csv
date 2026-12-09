@@ -1,186 +1,424 @@
 ﻿deputada_a,partido_a,uf_a,deputada_b,partido_b,uf_b,projetos,projetos_ate_20_autores,partidos_diferentes,exemplos
 Luizianne Lins,REDE,CE,Heloísa Helena,REDE,RJ,51,51,não,PL 270/2026; PL 290/2026; PL 694/2026
+Benedita da Silva,PT,RJ,Denise Pessôa,PT,RS,27,1,não,PL 805/2026; PLP 41/2026; PL 1138/2026
+Camila Jara,PT,MS,Denise Pessôa,PT,RS,27,0,não,PL 805/2026; PLP 41/2026; PL 1138/2026
 Fernanda Melchionna,PSOL,RS,Heloísa Helena,REDE,RJ,26,26,sim,PL 936/2026; PL 1227/2026; PL 2080/2026
+Benedita da Silva,PT,RJ,Dandara,PT,MG,25,1,não,PL 805/2026; PLP 41/2026; PL 1138/2026
+Denise Pessôa,PT,RS,Dandara,PT,MG,25,1,não,PL 805/2026; PLP 41/2026; PL 1138/2026
+Denise Pessôa,PT,RS,Ana Pimentel,PT,MG,25,1,não,PL 805/2026; PL 1138/2026; PEC 13/2026
+Denise Pessôa,PT,RS,Juliana Cardoso,PT,SP,25,0,não,PL 805/2026; PLP 41/2026; PL 1138/2026
+Dandara,PT,MG,Juliana Cardoso,PT,SP,25,1,não,PL 805/2026; PLP 41/2026; PL 1138/2026
+Maria do Rosário,PT,RS,Denise Pessôa,PT,RS,25,1,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Denise Pessôa,PT,RS,Carol Dartora,PT,PR,25,1,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
 Luizianne Lins,REDE,CE,Fernanda Melchionna,PSOL,RS,25,22,sim,PL 1006/2026; PL 1042/2026; PL 2054/2026
-Camila Jara,PT,MS,Denise Pessôa,PT,RS,20,0,não,PL 805/2026; PLP 41/2026; PL 1138/2026
-Benedita da Silva,PT,RJ,Denise Pessôa,PT,RS,19,1,não,PL 805/2026; PLP 41/2026; PL 1138/2026
-Benedita da Silva,PT,RJ,Dandara,PT,MG,18,1,não,PL 805/2026; PLP 41/2026; PL 1138/2026
-Denise Pessôa,PT,RS,Dandara,PT,MG,18,1,não,PL 805/2026; PLP 41/2026; PL 1138/2026
-Denise Pessôa,PT,RS,Ana Pimentel,PT,MG,18,1,não,PL 805/2026; PL 1138/2026; PEC 13/2026
-Dandara,PT,MG,Juliana Cardoso,PT,SP,18,1,não,PL 805/2026; PLP 41/2026; PL 1138/2026
-Jack Rocha,PT,ES,Denise Pessôa,PT,RS,17,1,não,PL 805/2026; PLP 41/2026; PL 1138/2026
-Denise Pessôa,PT,RS,Juliana Cardoso,PT,SP,17,0,não,PL 805/2026; PLP 41/2026; PL 1138/2026
-Maria do Rosário,PT,RS,Denise Pessôa,PT,RS,17,1,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Denise Pessôa,PT,RS,Carol Dartora,PT,PR,17,1,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Benedita da Silva,PT,RJ,Jack Rocha,PT,ES,16,1,não,PL 805/2026; PLP 41/2026; PL 1138/2026
-Benedita da Silva,PT,RJ,Camila Jara,PT,MS,16,0,não,PL 805/2026; PLP 41/2026; PL 1138/2026
-Benedita da Silva,PT,RJ,Juliana Cardoso,PT,SP,16,0,não,PL 805/2026; PLP 41/2026; PL 1138/2026
-Camila Jara,PT,MS,Juliana Cardoso,PT,SP,16,0,não,PL 805/2026; PLP 41/2026; PL 1138/2026
-Maria do Rosário,PT,RS,Camila Jara,PT,MS,16,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Maria do Rosário,PT,RS,Carol Dartora,PT,PR,16,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Benedita da Silva,PT,RJ,Ana Pimentel,PT,MG,15,0,não,PL 805/2026; PL 1138/2026; PEC 13/2026
-Jack Rocha,PT,ES,Dandara,PT,MG,15,1,não,PL 805/2026; PLP 41/2026; PL 1138/2026
-Camila Jara,PT,MS,Dandara,PT,MG,15,0,não,PL 805/2026; PLP 41/2026; PL 1138/2026
-Camila Jara,PT,MS,Ana Pimentel,PT,MG,15,0,não,PL 805/2026; PL 1138/2026; PEC 13/2026
-Benedita da Silva,PT,RJ,Maria do Rosário,PT,RS,15,1,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Benedita da Silva,PT,RJ,Carol Dartora,PT,PR,15,1,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Camila Jara,PT,MS,Carol Dartora,PT,PR,15,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Dandara,PT,MG,Carol Dartora,PT,PR,15,1,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Juliana Cardoso,PT,SP,Carol Dartora,PT,PR,15,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Benedita da Silva,PT,RJ,Natália Bonavides,PT,RN,14,0,não,PL 805/2026; PL 1138/2026; PEC 13/2026
-Natália Bonavides,PT,RN,Denise Pessôa,PT,RS,14,0,não,PL 805/2026; PL 1138/2026; PEC 13/2026
-Natália Bonavides,PT,RN,Juliana Cardoso,PT,SP,14,0,não,PL 805/2026; PL 1138/2026; PEC 13/2026
-Jack Rocha,PT,ES,Camila Jara,PT,MS,14,0,não,PL 805/2026; PLP 41/2026; PL 1138/2026
-Jack Rocha,PT,ES,Juliana Cardoso,PT,SP,14,0,não,PL 805/2026; PLP 41/2026; PL 1138/2026
-Dandara,PT,MG,Ana Pimentel,PT,MG,14,0,não,PL 805/2026; PL 1138/2026; PEC 13/2026
-Maria do Rosário,PT,RS,Dandara,PT,MG,14,1,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Maria do Rosário,PT,RS,Juliana Cardoso,PT,SP,14,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Denise Pessôa,PT,RS,Ana Paula Lima,PT,SC,14,1,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Denise Pessôa,PT,RS,Ivoneide Caetano,PT,BA,14,1,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Ana Pimentel,PT,MG,Carol Dartora,PT,PR,14,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Natália Bonavides,PT,RN,Jack Rocha,PT,ES,13,0,não,PL 805/2026; PL 1138/2026; PEC 13/2026
-Natália Bonavides,PT,RN,Camila Jara,PT,MS,13,0,não,PL 805/2026; PL 1138/2026; PEC 13/2026
-Natália Bonavides,PT,RN,Dandara,PT,MG,13,0,não,PL 805/2026; PL 1138/2026; PEC 13/2026
-Ana Pimentel,PT,MG,Juliana Cardoso,PT,SP,13,0,não,PL 805/2026; PL 1138/2026; PEC 13/2026
-Maria do Rosário,PT,RS,Natália Bonavides,PT,RN,13,1,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Maria do Rosário,PT,RS,Ana Pimentel,PT,MG,13,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Maria do Rosário,PT,RS,Ivoneide Caetano,PT,BA,13,1,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Erika Kokay,PT,DF,Denise Pessôa,PT,RS,13,1,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Natália Bonavides,PT,RN,Ana Paula Lima,PT,SC,13,1,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Natália Bonavides,PT,RN,Carol Dartora,PT,PR,13,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Jack Rocha,PT,ES,Carol Dartora,PT,PR,13,1,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Camila Jara,PT,MS,Ivoneide Caetano,PT,BA,13,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Jandira Feghali,PCdoB,RJ,Denise Pessôa,PT,RS,12,0,sim,PL 805/2026; PL 1138/2026; PEC 13/2026
-Natália Bonavides,PT,RN,Ana Pimentel,PT,MG,12,0,não,PL 805/2026; PL 1138/2026; PEC 13/2026
-Jack Rocha,PT,ES,Ana Pimentel,PT,MG,12,0,não,PL 805/2026; PL 1138/2026; PEC 13/2026
-Denise Pessôa,PT,RS,Daiana Santos,PCdoB,RS,12,2,sim,PL 805/2026; PLP 41/2026; PL 1138/2026
-Benedita da Silva,PT,RJ,Erika Kokay,PT,DF,12,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Benedita da Silva,PT,RJ,Ana Paula Lima,PT,SC,12,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Maria do Rosário,PT,RS,Jack Rocha,PT,ES,12,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Maria do Rosário,PT,RS,Ana Paula Lima,PT,SC,12,1,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Erika Kokay,PT,DF,Camila Jara,PT,MS,12,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Jack Rocha,PT,ES,Ana Paula Lima,PT,SC,12,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Camila Jara,PT,MS,Ana Paula Lima,PT,SC,12,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Denise Pessôa,PT,RS,Dilvanda Faro,PT,PA,12,1,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Ana Pimentel,PT,MG,Dilvanda Faro,PT,PA,12,1,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Ivoneide Caetano,PT,BA,Carol Dartora,PT,PR,12,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Benedita da Silva,PT,RJ,Jandira Feghali,PCdoB,RJ,11,0,sim,PL 805/2026; PL 1138/2026; PEC 13/2026
-Benedita da Silva,PT,RJ,Daiana Santos,PCdoB,RS,11,1,sim,PL 805/2026; PLP 41/2026; PL 1138/2026
-Jandira Feghali,PCdoB,RJ,Jack Rocha,PT,ES,11,0,sim,PL 805/2026; PL 1138/2026; PEC 13/2026
-Jandira Feghali,PCdoB,RJ,Camila Jara,PT,MS,11,0,sim,PL 805/2026; PL 1138/2026; PEC 13/2026
-Jandira Feghali,PCdoB,RJ,Dandara,PT,MG,11,0,sim,PL 805/2026; PL 1138/2026; PEC 13/2026
-Jandira Feghali,PCdoB,RJ,Juliana Cardoso,PT,SP,11,0,sim,PL 805/2026; PL 1138/2026; PEC 13/2026
-Daiana Santos,PCdoB,RS,Dandara,PT,MG,11,1,sim,PL 805/2026; PLP 41/2026; PL 1138/2026
-Benedita da Silva,PT,RJ,Delegada Adriana Accorsi,PT,GO,11,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Benedita da Silva,PT,RJ,Ivoneide Caetano,PT,BA,11,1,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Maria do Rosário,PT,RS,Erika Kokay,PT,DF,11,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Maria do Rosário,PT,RS,Dilvanda Faro,PT,PA,11,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Erika Kokay,PT,DF,Natália Bonavides,PT,RN,11,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Erika Kokay,PT,DF,Ana Paula Lima,PT,SC,11,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Erika Kokay,PT,DF,Dandara,PT,MG,11,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Erika Kokay,PT,DF,Ana Pimentel,PT,MG,11,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Erika Kokay,PT,DF,Juliana Cardoso,PT,SP,11,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Erika Kokay,PT,DF,Carol Dartora,PT,PR,11,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Natália Bonavides,PT,RN,Delegada Adriana Accorsi,PT,GO,11,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Camila Jara,PT,MS,Dilvanda Faro,PT,PA,11,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Ana Paula Lima,PT,SC,Dandara,PT,MG,11,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Ana Paula Lima,PT,SC,Ana Pimentel,PT,MG,11,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Ana Paula Lima,PT,SC,Juliana Cardoso,PT,SP,11,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Ana Paula Lima,PT,SC,Ivoneide Caetano,PT,BA,11,1,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Ana Paula Lima,PT,SC,Carol Dartora,PT,PR,11,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Dandara,PT,MG,Ivoneide Caetano,PT,BA,11,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Ana Pimentel,PT,MG,Ivoneide Caetano,PT,BA,11,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Juliana Cardoso,PT,SP,Ivoneide Caetano,PT,BA,11,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Dilvanda Faro,PT,PA,Carol Dartora,PT,PR,11,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Jandira Feghali,PCdoB,RJ,Natália Bonavides,PT,RN,10,0,sim,PL 805/2026; PL 1138/2026; PEC 13/2026
-Jandira Feghali,PCdoB,RJ,Ana Pimentel,PT,MG,10,0,sim,PL 805/2026; PL 1138/2026; PEC 13/2026
-Jack Rocha,PT,ES,Daiana Santos,PCdoB,RS,10,1,sim,PL 805/2026; PLP 41/2026; PL 1138/2026
-Daiana Santos,PCdoB,RS,Juliana Cardoso,PT,SP,10,0,sim,PL 805/2026; PLP 41/2026; PL 1138/2026
-Benedita da Silva,PT,RJ,Dilvanda Faro,PT,PA,10,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Maria do Rosário,PT,RS,Jandira Feghali,PCdoB,RJ,10,0,sim,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Maria do Rosário,PT,RS,Delegada Adriana Accorsi,PT,GO,10,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Jandira Feghali,PCdoB,RJ,Ana Paula Lima,PT,SC,10,0,sim,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Jandira Feghali,PCdoB,RJ,Carol Dartora,PT,PR,10,0,sim,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Erika Kokay,PT,DF,Jack Rocha,PT,ES,10,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Erika Kokay,PT,DF,Delegada Adriana Accorsi,PT,GO,10,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Erika Kokay,PT,DF,Ivoneide Caetano,PT,BA,10,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Natália Bonavides,PT,RN,Ivoneide Caetano,PT,BA,10,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Jack Rocha,PT,ES,Ivoneide Caetano,PT,BA,10,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Camila Jara,PT,MS,Delegada Adriana Accorsi,PT,GO,10,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Denise Pessôa,PT,RS,Delegada Adriana Accorsi,PT,GO,10,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Ana Paula Lima,PT,SC,Delegada Adriana Accorsi,PT,GO,10,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Delegada Adriana Accorsi,PT,GO,Dandara,PT,MG,10,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Delegada Adriana Accorsi,PT,GO,Ana Pimentel,PT,MG,10,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Delegada Adriana Accorsi,PT,GO,Juliana Cardoso,PT,SP,10,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Delegada Adriana Accorsi,PT,GO,Carol Dartora,PT,PR,10,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Dandara,PT,MG,Dilvanda Faro,PT,PA,10,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Juliana Cardoso,PT,SP,Dilvanda Faro,PT,PA,10,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Dilvanda Faro,PT,PA,Ivoneide Caetano,PT,BA,10,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Benedita da Silva,PT,RJ,Talíria Petrone,PSOL,RJ,9,1,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Jandira Feghali,PCdoB,RJ,Daiana Santos,PCdoB,RS,9,1,não,PL 805/2026; PL 1138/2026; PEC 13/2026
-Talíria Petrone,PSOL,RJ,Daiana Santos,PCdoB,RS,9,1,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Talíria Petrone,PSOL,RJ,Dandara,PT,MG,9,1,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Erika Kokay,PT,DF,Dilvanda Faro,PT,PA,9,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Natália Bonavides,PT,RN,Dilvanda Faro,PT,PA,9,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Jack Rocha,PT,ES,Delegada Adriana Accorsi,PT,GO,9,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Jack Rocha,PT,ES,Dilvanda Faro,PT,PA,9,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Daiana Santos,PCdoB,RS,Carol Dartora,PT,PR,9,1,sim,PL 1138/2026; PEC 13/2026; PL 1107/2026
-Ana Paula Lima,PT,SC,Dilvanda Faro,PT,PA,9,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Delegada Adriana Accorsi,PT,GO,Dilvanda Faro,PT,PA,9,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Delegada Adriana Accorsi,PT,GO,Ivoneide Caetano,PT,BA,9,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Benedita da Silva,PT,RJ,Gleisi Hoffmann,PT,PR,9,0,não,PEC 13/2026; PL 5042/2026; PL 1754/2026
-Maria do Rosário,PT,RS,Gleisi Hoffmann,PT,PR,9,0,não,PEC 13/2026; PL 5042/2026; PL 1754/2026
-Gleisi Hoffmann,PT,PR,Jack Rocha,PT,ES,9,0,não,PEC 13/2026; PL 5042/2026; PL 1754/2026
-Gleisi Hoffmann,PT,PR,Camila Jara,PT,MS,9,0,não,PEC 13/2026; PL 5042/2026; PL 1754/2026
-Gleisi Hoffmann,PT,PR,Denise Pessôa,PT,RS,9,0,não,PEC 13/2026; PL 5042/2026; PL 1754/2026
-Fernanda Melchionna,PSOL,RS,Sâmia Bomfim,PSOL,SP,9,6,não,PEC 13/2026; PL 2478/2026; PL 2054/2026
-Natália Bonavides,PT,RN,Daiana Santos,PCdoB,RS,8,0,sim,PL 805/2026; PL 1138/2026; PEC 13/2026
-Talíria Petrone,PSOL,RJ,Denise Pessôa,PT,RS,8,1,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Talíria Petrone,PSOL,RJ,Duda Salabert,PSOL,MG,8,2,não,PL 805/2026; PLP 41/2026; PEC 13/2026
+Benedita da Silva,PT,RJ,Juliana Cardoso,PT,SP,24,0,não,PL 805/2026; PLP 41/2026; PL 1138/2026
+Jack Rocha,PT,ES,Denise Pessôa,PT,RS,24,1,não,PL 805/2026; PLP 41/2026; PL 1138/2026
+Maria do Rosário,PT,RS,Carol Dartora,PT,PR,24,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Benedita da Silva,PT,RJ,Jack Rocha,PT,ES,23,1,não,PL 805/2026; PLP 41/2026; PL 1138/2026
+Benedita da Silva,PT,RJ,Camila Jara,PT,MS,23,0,não,PL 805/2026; PLP 41/2026; PL 1138/2026
+Camila Jara,PT,MS,Juliana Cardoso,PT,SP,23,0,não,PL 805/2026; PLP 41/2026; PL 1138/2026
+Benedita da Silva,PT,RJ,Maria do Rosário,PT,RS,23,1,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Benedita da Silva,PT,RJ,Carol Dartora,PT,PR,23,1,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Maria do Rosário,PT,RS,Camila Jara,PT,MS,23,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Juliana Cardoso,PT,SP,Carol Dartora,PT,PR,23,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Benedita da Silva,PT,RJ,Ana Pimentel,PT,MG,22,0,não,PL 805/2026; PL 1138/2026; PEC 13/2026
+Jack Rocha,PT,ES,Dandara,PT,MG,22,1,não,PL 805/2026; PLP 41/2026; PL 1138/2026
+Camila Jara,PT,MS,Dandara,PT,MG,22,0,não,PL 805/2026; PLP 41/2026; PL 1138/2026
+Camila Jara,PT,MS,Ana Pimentel,PT,MG,22,0,não,PL 805/2026; PL 1138/2026; PEC 13/2026
+Maria do Rosário,PT,RS,Juliana Cardoso,PT,SP,22,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Camila Jara,PT,MS,Carol Dartora,PT,PR,22,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Denise Pessôa,PT,RS,Ivoneide Caetano,PT,BA,22,1,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Dandara,PT,MG,Carol Dartora,PT,PR,22,1,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Benedita da Silva,PT,RJ,Natália Bonavides,PT,RN,21,0,não,PL 805/2026; PL 1138/2026; PEC 13/2026
+Natália Bonavides,PT,RN,Denise Pessôa,PT,RS,21,0,não,PL 805/2026; PL 1138/2026; PEC 13/2026
+Natália Bonavides,PT,RN,Juliana Cardoso,PT,SP,21,0,não,PL 805/2026; PL 1138/2026; PEC 13/2026
+Jack Rocha,PT,ES,Camila Jara,PT,MS,21,0,não,PL 805/2026; PLP 41/2026; PL 1138/2026
+Jack Rocha,PT,ES,Juliana Cardoso,PT,SP,21,0,não,PL 805/2026; PLP 41/2026; PL 1138/2026
+Dandara,PT,MG,Ana Pimentel,PT,MG,21,0,não,PL 805/2026; PL 1138/2026; PEC 13/2026
+Maria do Rosário,PT,RS,Dandara,PT,MG,21,1,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Maria do Rosário,PT,RS,Ivoneide Caetano,PT,BA,21,1,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Denise Pessôa,PT,RS,Ana Paula Lima,PT,SC,21,1,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Ana Pimentel,PT,MG,Carol Dartora,PT,PR,21,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Natália Bonavides,PT,RN,Jack Rocha,PT,ES,20,0,não,PL 805/2026; PL 1138/2026; PEC 13/2026
+Natália Bonavides,PT,RN,Camila Jara,PT,MS,20,0,não,PL 805/2026; PL 1138/2026; PEC 13/2026
+Natália Bonavides,PT,RN,Dandara,PT,MG,20,0,não,PL 805/2026; PL 1138/2026; PEC 13/2026
+Ana Pimentel,PT,MG,Juliana Cardoso,PT,SP,20,0,não,PL 805/2026; PL 1138/2026; PEC 13/2026
+Maria do Rosário,PT,RS,Natália Bonavides,PT,RN,20,1,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Maria do Rosário,PT,RS,Ana Pimentel,PT,MG,20,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Erika Kokay,PT,DF,Denise Pessôa,PT,RS,20,1,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Natália Bonavides,PT,RN,Ana Paula Lima,PT,SC,20,1,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Natália Bonavides,PT,RN,Carol Dartora,PT,PR,20,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Jack Rocha,PT,ES,Carol Dartora,PT,PR,20,1,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Camila Jara,PT,MS,Ivoneide Caetano,PT,BA,20,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Ivoneide Caetano,PT,BA,Carol Dartora,PT,PR,20,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Jandira Feghali,PCdoB,RJ,Denise Pessôa,PT,RS,19,0,sim,PL 805/2026; PL 1138/2026; PEC 13/2026
+Natália Bonavides,PT,RN,Ana Pimentel,PT,MG,19,0,não,PL 805/2026; PL 1138/2026; PEC 13/2026
+Jack Rocha,PT,ES,Ana Pimentel,PT,MG,19,0,não,PL 805/2026; PL 1138/2026; PEC 13/2026
+Benedita da Silva,PT,RJ,Erika Kokay,PT,DF,19,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Benedita da Silva,PT,RJ,Ana Paula Lima,PT,SC,19,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Benedita da Silva,PT,RJ,Ivoneide Caetano,PT,BA,19,1,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Maria do Rosário,PT,RS,Jack Rocha,PT,ES,19,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Maria do Rosário,PT,RS,Ana Paula Lima,PT,SC,19,1,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Erika Kokay,PT,DF,Camila Jara,PT,MS,19,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Jack Rocha,PT,ES,Ana Paula Lima,PT,SC,19,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Camila Jara,PT,MS,Ana Paula Lima,PT,SC,19,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Denise Pessôa,PT,RS,Dilvanda Faro,PT,PA,19,1,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Ana Pimentel,PT,MG,Dilvanda Faro,PT,PA,19,1,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Juliana Cardoso,PT,SP,Ivoneide Caetano,PT,BA,19,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Benedita da Silva,PT,RJ,Jandira Feghali,PCdoB,RJ,18,0,sim,PL 805/2026; PL 1138/2026; PEC 13/2026
+Jandira Feghali,PCdoB,RJ,Natália Bonavides,PT,RN,18,0,sim,PL 805/2026; PL 1138/2026; PEC 13/2026
+Jandira Feghali,PCdoB,RJ,Jack Rocha,PT,ES,18,0,sim,PL 805/2026; PL 1138/2026; PEC 13/2026
+Jandira Feghali,PCdoB,RJ,Camila Jara,PT,MS,18,0,sim,PL 805/2026; PL 1138/2026; PEC 13/2026
+Jandira Feghali,PCdoB,RJ,Dandara,PT,MG,18,0,sim,PL 805/2026; PL 1138/2026; PEC 13/2026
+Jandira Feghali,PCdoB,RJ,Juliana Cardoso,PT,SP,18,0,sim,PL 805/2026; PL 1138/2026; PEC 13/2026
+Benedita da Silva,PT,RJ,Delegada Adriana Accorsi,PT,GO,18,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Maria do Rosário,PT,RS,Erika Kokay,PT,DF,18,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Maria do Rosário,PT,RS,Dilvanda Faro,PT,PA,18,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Erika Kokay,PT,DF,Natália Bonavides,PT,RN,18,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Erika Kokay,PT,DF,Ana Paula Lima,PT,SC,18,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Erika Kokay,PT,DF,Dandara,PT,MG,18,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Erika Kokay,PT,DF,Ana Pimentel,PT,MG,18,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Erika Kokay,PT,DF,Juliana Cardoso,PT,SP,18,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Erika Kokay,PT,DF,Carol Dartora,PT,PR,18,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Natália Bonavides,PT,RN,Delegada Adriana Accorsi,PT,GO,18,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Camila Jara,PT,MS,Dilvanda Faro,PT,PA,18,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Ana Paula Lima,PT,SC,Dandara,PT,MG,18,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Ana Paula Lima,PT,SC,Ana Pimentel,PT,MG,18,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Ana Paula Lima,PT,SC,Juliana Cardoso,PT,SP,18,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Ana Paula Lima,PT,SC,Ivoneide Caetano,PT,BA,18,1,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Ana Paula Lima,PT,SC,Carol Dartora,PT,PR,18,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Dandara,PT,MG,Ivoneide Caetano,PT,BA,18,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Ana Pimentel,PT,MG,Ivoneide Caetano,PT,BA,18,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Dilvanda Faro,PT,PA,Carol Dartora,PT,PR,18,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Fernanda Melchionna,PSOL,RS,Sâmia Bomfim,PSOL,SP,18,8,não,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Jandira Feghali,PCdoB,RJ,Ana Pimentel,PT,MG,17,0,sim,PL 805/2026; PL 1138/2026; PEC 13/2026
+Benedita da Silva,PT,RJ,Dilvanda Faro,PT,PA,17,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Maria do Rosário,PT,RS,Jandira Feghali,PCdoB,RJ,17,0,sim,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Maria do Rosário,PT,RS,Delegada Adriana Accorsi,PT,GO,17,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Jandira Feghali,PCdoB,RJ,Ana Paula Lima,PT,SC,17,0,sim,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Jandira Feghali,PCdoB,RJ,Carol Dartora,PT,PR,17,0,sim,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Erika Kokay,PT,DF,Jack Rocha,PT,ES,17,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Erika Kokay,PT,DF,Delegada Adriana Accorsi,PT,GO,17,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Erika Kokay,PT,DF,Ivoneide Caetano,PT,BA,17,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Natália Bonavides,PT,RN,Ivoneide Caetano,PT,BA,17,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Jack Rocha,PT,ES,Ivoneide Caetano,PT,BA,17,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Camila Jara,PT,MS,Delegada Adriana Accorsi,PT,GO,17,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Denise Pessôa,PT,RS,Delegada Adriana Accorsi,PT,GO,17,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Ana Paula Lima,PT,SC,Delegada Adriana Accorsi,PT,GO,17,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Delegada Adriana Accorsi,PT,GO,Dandara,PT,MG,17,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Delegada Adriana Accorsi,PT,GO,Ana Pimentel,PT,MG,17,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Delegada Adriana Accorsi,PT,GO,Juliana Cardoso,PT,SP,17,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Delegada Adriana Accorsi,PT,GO,Carol Dartora,PT,PR,17,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Dandara,PT,MG,Dilvanda Faro,PT,PA,17,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Juliana Cardoso,PT,SP,Dilvanda Faro,PT,PA,17,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Dilvanda Faro,PT,PA,Ivoneide Caetano,PT,BA,17,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Erika Kokay,PT,DF,Dilvanda Faro,PT,PA,16,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Natália Bonavides,PT,RN,Dilvanda Faro,PT,PA,16,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Jack Rocha,PT,ES,Delegada Adriana Accorsi,PT,GO,16,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Jack Rocha,PT,ES,Dilvanda Faro,PT,PA,16,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Ana Paula Lima,PT,SC,Dilvanda Faro,PT,PA,16,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Delegada Adriana Accorsi,PT,GO,Dilvanda Faro,PT,PA,16,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Delegada Adriana Accorsi,PT,GO,Ivoneide Caetano,PT,BA,16,0,não,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Benedita da Silva,PT,RJ,Gleisi Hoffmann,PT,PR,16,0,não,PEC 13/2026; PL 5042/2026; PLP 290/2026
+Maria do Rosário,PT,RS,Gleisi Hoffmann,PT,PR,16,0,não,PEC 13/2026; PL 5042/2026; PLP 290/2026
+Gleisi Hoffmann,PT,PR,Natália Bonavides,PT,RN,16,0,não,PEC 13/2026; PL 5042/2026; PLP 290/2026
+Gleisi Hoffmann,PT,PR,Jack Rocha,PT,ES,16,0,não,PEC 13/2026; PL 5042/2026; PLP 290/2026
+Gleisi Hoffmann,PT,PR,Camila Jara,PT,MS,16,0,não,PEC 13/2026; PL 5042/2026; PLP 290/2026
+Gleisi Hoffmann,PT,PR,Denise Pessôa,PT,RS,16,0,não,PEC 13/2026; PL 5042/2026; PLP 290/2026
+Benedita da Silva,PT,RJ,Talíria Petrone,PSOL,RJ,15,1,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Talíria Petrone,PSOL,RJ,Duda Salabert,PSOL,MG,15,2,não,PL 805/2026; PLP 41/2026; PEC 13/2026
+Talíria Petrone,PSOL,RJ,Dandara,PT,MG,15,1,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Sâmia Bomfim,PSOL,SP,Duda Salabert,PSOL,MG,15,3,não,PL 805/2026; PLP 41/2026; PEC 13/2026
+Jandira Feghali,PCdoB,RJ,Erika Kokay,PT,DF,15,0,sim,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Jandira Feghali,PCdoB,RJ,Dilvanda Faro,PT,PA,15,0,sim,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Jandira Feghali,PCdoB,RJ,Ivoneide Caetano,PT,BA,15,0,sim,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Luiza Erundina,PSOL,SP,Fernanda Melchionna,PSOL,RS,15,6,não,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Gleisi Hoffmann,PT,PR,Erika Kokay,PT,DF,15,0,não,PEC 13/2026; PL 5042/2026; PLP 290/2026
+Gleisi Hoffmann,PT,PR,Ana Paula Lima,PT,SC,15,0,não,PEC 13/2026; PL 5042/2026; PLP 290/2026
+Gleisi Hoffmann,PT,PR,Delegada Adriana Accorsi,PT,GO,15,0,não,PEC 13/2026; PL 5042/2026; PLP 290/2026
+Gleisi Hoffmann,PT,PR,Dandara,PT,MG,15,0,não,PEC 13/2026; PL 5042/2026; PLP 290/2026
+Gleisi Hoffmann,PT,PR,Ana Pimentel,PT,MG,15,0,não,PEC 13/2026; PL 5042/2026; PLP 290/2026
+Gleisi Hoffmann,PT,PR,Juliana Cardoso,PT,SP,15,0,não,PEC 13/2026; PL 5042/2026; PLP 290/2026
+Gleisi Hoffmann,PT,PR,Dilvanda Faro,PT,PA,15,0,não,PEC 13/2026; PL 5042/2026; PLP 290/2026
+Gleisi Hoffmann,PT,PR,Ivoneide Caetano,PT,BA,15,0,não,PEC 13/2026; PL 5042/2026; PLP 290/2026
+Gleisi Hoffmann,PT,PR,Carol Dartora,PT,PR,15,0,não,PEC 13/2026; PL 5042/2026; PLP 290/2026
+Luiza Erundina,PSOL,SP,Sâmia Bomfim,PSOL,SP,14,3,não,PL 805/2026; PLP 41/2026; PEC 13/2026
+Luiza Erundina,PSOL,SP,Duda Salabert,PSOL,MG,14,3,não,PL 805/2026; PLP 41/2026; PEC 13/2026
+Talíria Petrone,PSOL,RJ,Sâmia Bomfim,PSOL,SP,14,1,não,PL 805/2026; PLP 41/2026; PEC 13/2026
+Talíria Petrone,PSOL,RJ,Denise Pessôa,PT,RS,14,1,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Sâmia Bomfim,PSOL,SP,Célia Xakriabá,PSOL,MG,14,2,não,PLP 41/2026; PEC 13/2026; PL 5852/2026
+Jandira Feghali,PCdoB,RJ,Delegada Adriana Accorsi,PT,GO,14,0,sim,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Jandira Feghali,PCdoB,RJ,Gleisi Hoffmann,PT,PR,14,0,sim,PEC 13/2026; PL 5042/2026; PLP 290/2026
+Fernanda Melchionna,PSOL,RS,Duda Salabert,PSOL,MG,14,3,não,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Benedita da Silva,PT,RJ,Sâmia Bomfim,PSOL,SP,13,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Benedita da Silva,PT,RJ,Duda Salabert,PSOL,MG,13,1,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Benedita da Silva,PT,RJ,Erika Hilton,PSOL,SP,13,1,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Alice Portugal,PCdoB,BA,Jandira Feghali,PCdoB,RJ,13,2,não,PL 805/2026; PL 1138/2026; PEC 13/2026
+Talíria Petrone,PSOL,RJ,Jack Rocha,PT,ES,13,1,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Talíria Petrone,PSOL,RJ,Juliana Cardoso,PT,SP,13,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Talíria Petrone,PSOL,RJ,Erika Hilton,PSOL,SP,13,1,não,PL 805/2026; PLP 41/2026; PEC 13/2026
+Sâmia Bomfim,PSOL,SP,Dandara,PT,MG,13,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Camila Jara,PT,MS,Duda Salabert,PSOL,MG,13,3,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Denise Pessôa,PT,RS,Daiana Santos,PCdoB,RS,13,2,sim,PL 805/2026; PLP 41/2026; PL 1138/2026
+Duda Salabert,PSOL,MG,Dandara,PT,MG,13,1,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Dandara,PT,MG,Erika Hilton,PSOL,SP,13,1,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Luiza Erundina,PSOL,SP,Célia Xakriabá,PSOL,MG,13,3,não,PLP 41/2026; PEC 13/2026; PL 5852/2026
+Célia Xakriabá,PSOL,MG,Duda Salabert,PSOL,MG,13,2,não,PLP 41/2026; PEC 13/2026; PL 5852/2026
+Maria do Rosário,PT,RS,Fernanda Melchionna,PSOL,RS,13,1,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Jandira Feghali,PCdoB,RJ,Fernanda Melchionna,PSOL,RS,13,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Fernanda Melchionna,PSOL,RS,Talíria Petrone,PSOL,RJ,13,1,não,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Fernanda Melchionna,PSOL,RS,Célia Xakriabá,PSOL,MG,13,3,não,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Fernanda Melchionna,PSOL,RS,Denise Pessôa,PT,RS,13,1,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Benedita da Silva,PT,RJ,Alice Portugal,PCdoB,BA,12,0,sim,PL 805/2026; PLP 41/2026; PL 1138/2026
+Benedita da Silva,PT,RJ,Daiana Santos,PCdoB,RS,12,1,sim,PL 805/2026; PLP 41/2026; PL 1138/2026
+Alice Portugal,PCdoB,BA,Jack Rocha,PT,ES,12,0,sim,PL 805/2026; PLP 41/2026; PL 1138/2026
+Alice Portugal,PCdoB,BA,Camila Jara,PT,MS,12,0,sim,PL 805/2026; PLP 41/2026; PL 1138/2026
+Alice Portugal,PCdoB,BA,Denise Pessôa,PT,RS,12,0,sim,PL 805/2026; PLP 41/2026; PL 1138/2026
+Alice Portugal,PCdoB,BA,Dandara,PT,MG,12,0,sim,PL 805/2026; PLP 41/2026; PL 1138/2026
+Alice Portugal,PCdoB,BA,Juliana Cardoso,PT,SP,12,0,sim,PL 805/2026; PLP 41/2026; PL 1138/2026
+Luiza Erundina,PSOL,SP,Talíria Petrone,PSOL,RJ,12,1,não,PL 805/2026; PLP 41/2026; PEC 13/2026
+Jandira Feghali,PCdoB,RJ,Talíria Petrone,PSOL,RJ,12,0,sim,PL 805/2026; PEC 13/2026; PL 5852/2026
+Natália Bonavides,PT,RN,Talíria Petrone,PSOL,RJ,12,0,sim,PL 805/2026; PEC 13/2026; PL 5852/2026
+Sâmia Bomfim,PSOL,SP,Denise Pessôa,PT,RS,12,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Sâmia Bomfim,PSOL,SP,Juliana Cardoso,PT,SP,12,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Sâmia Bomfim,PSOL,SP,Erika Hilton,PSOL,SP,12,0,não,PL 805/2026; PLP 41/2026; PEC 13/2026
+Jack Rocha,PT,ES,Duda Salabert,PSOL,MG,12,1,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Jack Rocha,PT,ES,Erika Hilton,PSOL,SP,12,1,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Denise Pessôa,PT,RS,Duda Salabert,PSOL,MG,12,1,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Denise Pessôa,PT,RS,Erika Hilton,PSOL,SP,12,1,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Daiana Santos,PCdoB,RS,Dandara,PT,MG,12,1,sim,PL 805/2026; PLP 41/2026; PL 1138/2026
+Duda Salabert,PSOL,MG,Erika Hilton,PSOL,SP,12,1,não,PL 805/2026; PLP 41/2026; PEC 13/2026
+Benedita da Silva,PT,RJ,Fernanda Melchionna,PSOL,RS,12,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Fernanda Melchionna,PSOL,RS,Natália Bonavides,PT,RN,12,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Fernanda Melchionna,PSOL,RS,Dandara,PT,MG,12,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Fernanda Melchionna,PSOL,RS,Juliana Cardoso,PT,SP,12,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Fernanda Melchionna,PSOL,RS,Carol Dartora,PT,PR,12,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Talíria Petrone,PSOL,RJ,Carol Dartora,PT,PR,12,1,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Benedita da Silva,PT,RJ,Luiza Erundina,PSOL,SP,11,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Alice Portugal,PCdoB,BA,Natália Bonavides,PT,RN,11,0,sim,PL 805/2026; PL 1138/2026; PEC 13/2026
+Alice Portugal,PCdoB,BA,Ana Pimentel,PT,MG,11,0,sim,PL 805/2026; PL 1138/2026; PEC 13/2026
+Luiza Erundina,PSOL,SP,Jack Rocha,PT,ES,11,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Luiza Erundina,PSOL,SP,Denise Pessôa,PT,RS,11,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Luiza Erundina,PSOL,SP,Dandara,PT,MG,11,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Luiza Erundina,PSOL,SP,Erika Hilton,PSOL,SP,11,1,não,PL 805/2026; PLP 41/2026; PEC 13/2026
+Jandira Feghali,PCdoB,RJ,Daiana Santos,PCdoB,RS,11,2,não,PL 805/2026; PL 1138/2026; PEC 13/2026
+Jandira Feghali,PCdoB,RJ,Duda Salabert,PSOL,MG,11,0,sim,PL 805/2026; PEC 13/2026; PL 5852/2026
+Natália Bonavides,PT,RN,Sâmia Bomfim,PSOL,SP,11,0,sim,PL 805/2026; PEC 13/2026; PL 5852/2026
+Natália Bonavides,PT,RN,Duda Salabert,PSOL,MG,11,0,sim,PL 805/2026; PEC 13/2026; PL 5852/2026
+Talíria Petrone,PSOL,RJ,Camila Jara,PT,MS,11,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Talíria Petrone,PSOL,RJ,Ana Pimentel,PT,MG,11,0,sim,PL 805/2026; PEC 13/2026; PL 5852/2026
+Sâmia Bomfim,PSOL,SP,Jack Rocha,PT,ES,11,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Sâmia Bomfim,PSOL,SP,Ana Pimentel,PT,MG,11,0,sim,PL 805/2026; PEC 13/2026; PL 5852/2026
+Jack Rocha,PT,ES,Daiana Santos,PCdoB,RS,11,1,sim,PL 805/2026; PLP 41/2026; PL 1138/2026
+Daiana Santos,PCdoB,RS,Juliana Cardoso,PT,SP,11,0,sim,PL 805/2026; PLP 41/2026; PL 1138/2026
+Duda Salabert,PSOL,MG,Juliana Cardoso,PT,SP,11,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Juliana Cardoso,PT,SP,Erika Hilton,PSOL,SP,11,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Benedita da Silva,PT,RJ,Célia Xakriabá,PSOL,MG,11,0,sim,PLP 41/2026; PEC 13/2026; PL 5852/2026
+Alice Portugal,PCdoB,BA,Professora Marcivania,PCdoB,AP,11,2,não,PLP 41/2026; PL 1138/2026; PEC 13/2026
+Talíria Petrone,PSOL,RJ,Célia Xakriabá,PSOL,MG,11,0,não,PLP 41/2026; PEC 13/2026; PL 5852/2026
+Célia Xakriabá,PSOL,MG,Dandara,PT,MG,11,0,sim,PLP 41/2026; PEC 13/2026; PL 5852/2026
+Célia Xakriabá,PSOL,MG,Juliana Cardoso,PT,SP,11,1,sim,PLP 41/2026; PEC 13/2026; PL 5852/2026
+Jandira Feghali,PCdoB,RJ,Professora Marcivania,PCdoB,AP,11,2,não,PL 1138/2026; PEC 13/2026; PL 5072/2026
+Fernanda Melchionna,PSOL,RS,Jack Rocha,PT,ES,11,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Fernanda Melchionna,PSOL,RS,Camila Jara,PT,MS,11,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Fernanda Melchionna,PSOL,RS,Ana Paula Lima,PT,SC,11,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Luiza Erundina,PSOL,SP,Jandira Feghali,PCdoB,RJ,10,0,sim,PL 805/2026; PEC 13/2026; PL 5852/2026
+Luiza Erundina,PSOL,SP,Natália Bonavides,PT,RN,10,0,sim,PL 805/2026; PEC 13/2026; PL 5852/2026
+Luiza Erundina,PSOL,SP,Camila Jara,PT,MS,10,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Luiza Erundina,PSOL,SP,Ana Pimentel,PT,MG,10,0,sim,PL 805/2026; PEC 13/2026; PL 5852/2026
+Luiza Erundina,PSOL,SP,Juliana Cardoso,PT,SP,10,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Jandira Feghali,PCdoB,RJ,Sâmia Bomfim,PSOL,SP,10,0,sim,PL 805/2026; PEC 13/2026; PL 5852/2026
+Natália Bonavides,PT,RN,Erika Hilton,PSOL,SP,10,0,sim,PL 805/2026; PEC 13/2026; PL 5852/2026
+Natália Bonavides,PT,RN,Professora Luciene Cavalcante,PSOL,SP,10,1,sim,PL 805/2026; PEC 13/2026; PL 5852/2026
+Talíria Petrone,PSOL,RJ,Daiana Santos,PCdoB,RS,10,1,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Sâmia Bomfim,PSOL,SP,Camila Jara,PT,MS,10,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Jack Rocha,PT,ES,Professora Luciene Cavalcante,PSOL,SP,10,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Camila Jara,PT,MS,Professora Luciene Cavalcante,PSOL,SP,10,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Denise Pessôa,PT,RS,Professora Luciene Cavalcante,PSOL,SP,10,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Ana Pimentel,PT,MG,Erika Hilton,PSOL,SP,10,0,sim,PL 805/2026; PEC 13/2026; PL 5852/2026
+Juliana Cardoso,PT,SP,Professora Luciene Cavalcante,PSOL,SP,10,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Célia Xakriabá,PSOL,MG,Denise Pessôa,PT,RS,10,0,sim,PLP 41/2026; PEC 13/2026; PL 5852/2026
+Célia Xakriabá,PSOL,MG,Erika Hilton,PSOL,SP,10,0,não,PLP 41/2026; PEC 13/2026; PL 5852/2026
+Alice Portugal,PCdoB,BA,Maria do Rosário,PT,RS,10,0,sim,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Alice Portugal,PCdoB,BA,Erika Kokay,PT,DF,10,0,sim,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Alice Portugal,PCdoB,BA,Ana Paula Lima,PT,SC,10,0,sim,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Alice Portugal,PCdoB,BA,Delegada Adriana Accorsi,PT,GO,10,0,sim,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Alice Portugal,PCdoB,BA,Dilvanda Faro,PT,PA,10,0,sim,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Alice Portugal,PCdoB,BA,Ivoneide Caetano,PT,BA,10,0,sim,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Alice Portugal,PCdoB,BA,Carol Dartora,PT,PR,10,0,sim,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Daiana Santos,PCdoB,RS,Carol Dartora,PT,PR,10,1,sim,PL 1138/2026; PEC 13/2026; PLP 307/2026
+Maria do Rosário,PT,RS,Talíria Petrone,PSOL,RJ,10,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Luiza Erundina,PSOL,SP,Sônia Guajajara,PSOL,SP,10,2,não,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Jandira Feghali,PCdoB,RJ,Enfermeira Rejane,PCdoB,RJ,10,2,não,PEC 13/2026; PL 5042/2026; PL 5072/2026
+Fernanda Melchionna,PSOL,RS,Ana Pimentel,PT,MG,10,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Fernanda Melchionna,PSOL,RS,Sônia Guajajara,PSOL,SP,10,2,não,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Sâmia Bomfim,PSOL,SP,Sônia Guajajara,PSOL,SP,10,2,não,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Sâmia Bomfim,PSOL,SP,Carol Dartora,PT,PR,10,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Célia Xakriabá,PSOL,MG,Sônia Guajajara,PSOL,SP,10,2,não,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Duda Salabert,PSOL,MG,Sônia Guajajara,PSOL,SP,10,2,não,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Duda Salabert,PSOL,MG,Carol Dartora,PT,PR,10,1,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Erika Hilton,PSOL,SP,Carol Dartora,PT,PR,10,1,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Benedita da Silva,PT,RJ,Professora Luciene Cavalcante,PSOL,SP,9,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Alice Portugal,PCdoB,BA,Luiza Erundina,PSOL,SP,9,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Alice Portugal,PCdoB,BA,Talíria Petrone,PSOL,RJ,9,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Alice Portugal,PCdoB,BA,Sâmia Bomfim,PSOL,SP,9,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Alice Portugal,PCdoB,BA,Duda Salabert,PSOL,MG,9,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Alice Portugal,PCdoB,BA,Erika Hilton,PSOL,SP,9,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Luiza Erundina,PSOL,SP,Professora Luciene Cavalcante,PSOL,SP,9,1,não,PL 805/2026; PLP 41/2026; PEC 13/2026
+Jandira Feghali,PCdoB,RJ,Erika Hilton,PSOL,SP,9,0,sim,PL 805/2026; PEC 13/2026; PL 5852/2026
+Jandira Feghali,PCdoB,RJ,Professora Luciene Cavalcante,PSOL,SP,9,0,sim,PL 805/2026; PEC 13/2026; PL 5852/2026
+Natália Bonavides,PT,RN,Daiana Santos,PCdoB,RS,9,0,sim,PL 805/2026; PL 1138/2026; PEC 13/2026
+Camila Jara,PT,MS,Daiana Santos,PCdoB,RS,9,0,sim,PL 805/2026; PLP 41/2026; PL 1138/2026
+Camila Jara,PT,MS,Erika Hilton,PSOL,SP,9,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Duda Salabert,PSOL,MG,Ana Pimentel,PT,MG,9,0,sim,PL 805/2026; PEC 13/2026; PL 5852/2026
+Dandara,PT,MG,Professora Luciene Cavalcante,PSOL,SP,9,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Benedita da Silva,PT,RJ,Professora Marcivania,PCdoB,AP,9,0,sim,PLP 41/2026; PL 1138/2026; PEC 13/2026
+Luiza Erundina,PSOL,SP,Professora Marcivania,PCdoB,AP,9,0,sim,PLP 41/2026; PEC 13/2026; PL 5852/2026
+Professora Marcivania,PCdoB,AP,Talíria Petrone,PSOL,RJ,9,0,sim,PLP 41/2026; PEC 13/2026; PL 5852/2026
+Professora Marcivania,PCdoB,AP,Sâmia Bomfim,PSOL,SP,9,0,sim,PLP 41/2026; PEC 13/2026; PL 5852/2026
+Professora Marcivania,PCdoB,AP,Célia Xakriabá,PSOL,MG,9,0,sim,PLP 41/2026; PEC 13/2026; PL 5852/2026
+Professora Marcivania,PCdoB,AP,Jack Rocha,PT,ES,9,0,sim,PLP 41/2026; PL 1138/2026; PEC 13/2026
+Professora Marcivania,PCdoB,AP,Camila Jara,PT,MS,9,0,sim,PLP 41/2026; PL 1138/2026; PEC 13/2026
+Professora Marcivania,PCdoB,AP,Denise Pessôa,PT,RS,9,0,sim,PLP 41/2026; PL 1138/2026; PEC 13/2026
+Professora Marcivania,PCdoB,AP,Duda Salabert,PSOL,MG,9,0,sim,PLP 41/2026; PEC 13/2026; PL 5852/2026
+Professora Marcivania,PCdoB,AP,Dandara,PT,MG,9,0,sim,PLP 41/2026; PL 1138/2026; PEC 13/2026
+Professora Marcivania,PCdoB,AP,Juliana Cardoso,PT,SP,9,0,sim,PLP 41/2026; PL 1138/2026; PEC 13/2026
+Célia Xakriabá,PSOL,MG,Jack Rocha,PT,ES,9,0,sim,PLP 41/2026; PEC 13/2026; PL 5852/2026
+Célia Xakriabá,PSOL,MG,Camila Jara,PT,MS,9,0,sim,PLP 41/2026; PEC 13/2026; PL 5852/2026
+Maria do Rosário,PT,RS,Daiana Santos,PCdoB,RS,9,1,sim,PL 1138/2026; PEC 13/2026; PLP 307/2026
+Professora Marcivania,PCdoB,AP,Natália Bonavides,PT,RN,9,0,sim,PL 1138/2026; PEC 13/2026; PL 5852/2026
+Alice Portugal,PCdoB,BA,Gleisi Hoffmann,PT,PR,9,0,sim,PEC 13/2026; PL 5042/2026; PLP 290/2026
+Maria do Rosário,PT,RS,Sâmia Bomfim,PSOL,SP,9,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Maria do Rosário,PT,RS,Célia Xakriabá,PSOL,MG,9,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Maria do Rosário,PT,RS,Duda Salabert,PSOL,MG,9,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Maria do Rosário,PT,RS,Professora Luciene Cavalcante,PSOL,SP,9,1,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Luiza Erundina,PSOL,SP,Gleisi Hoffmann,PT,PR,9,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Luiza Erundina,PSOL,SP,Ana Paula Lima,PT,SC,9,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Jandira Feghali,PCdoB,RJ,Célia Xakriabá,PSOL,MG,9,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Gleisi Hoffmann,PT,PR,Fernanda Melchionna,PSOL,RS,9,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Erika Kokay,PT,DF,Fernanda Melchionna,PSOL,RS,9,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Fernanda Melchionna,PSOL,RS,Daiana Santos,PCdoB,RS,9,1,sim,PEC 13/2026; PLP 307/2026; PL 1107/2026
+Fernanda Melchionna,PSOL,RS,Delegada Adriana Accorsi,PT,GO,9,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Fernanda Melchionna,PSOL,RS,Erika Hilton,PSOL,SP,9,0,não,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Fernanda Melchionna,PSOL,RS,Dilvanda Faro,PT,PA,9,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Fernanda Melchionna,PSOL,RS,Ivoneide Caetano,PT,BA,9,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Natália Bonavides,PT,RN,Célia Xakriabá,PSOL,MG,9,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Talíria Petrone,PSOL,RJ,Ana Paula Lima,PT,SC,9,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Talíria Petrone,PSOL,RJ,Sônia Guajajara,PSOL,SP,9,1,não,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Célia Xakriabá,PSOL,MG,Ana Pimentel,PT,MG,9,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Célia Xakriabá,PSOL,MG,Carol Dartora,PT,PR,9,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Ana Paula Lima,PT,SC,Duda Salabert,PSOL,MG,9,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Ana Paula Lima,PT,SC,Professora Luciene Cavalcante,PSOL,SP,9,1,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Alice Portugal,PCdoB,BA,Professora Luciene Cavalcante,PSOL,SP,8,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Talíria Petrone,PSOL,RJ,Professora Luciene Cavalcante,PSOL,SP,8,0,não,PL 805/2026; PLP 41/2026; PEC 13/2026
 Tabata Amaral,PSB,SP,Camila Jara,PT,MS,8,3,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Camila Jara,PT,MS,Daiana Santos,PCdoB,RS,8,0,sim,PL 805/2026; PLP 41/2026; PL 1138/2026
+Sâmia Bomfim,PSOL,SP,Professora Luciene Cavalcante,PSOL,SP,8,0,não,PL 805/2026; PLP 41/2026; PEC 13/2026
 Camila Jara,PT,MS,Lenir de Assis,PT,PR,8,0,não,PL 805/2026; PL 1138/2026; PL 1107/2026
 Denise Pessôa,PT,RS,Lenir de Assis,PT,PR,8,0,não,PL 805/2026; PL 1138/2026; PL 1107/2026
-Maria do Rosário,PT,RS,Daiana Santos,PCdoB,RS,8,1,sim,PL 1138/2026; PEC 13/2026; PL 1107/2026
-Jandira Feghali,PCdoB,RJ,Erika Kokay,PT,DF,8,0,sim,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Jandira Feghali,PCdoB,RJ,Dilvanda Faro,PT,PA,8,0,sim,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Jandira Feghali,PCdoB,RJ,Ivoneide Caetano,PT,BA,8,0,sim,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Gleisi Hoffmann,PT,PR,Erika Kokay,PT,DF,8,0,não,PEC 13/2026; PL 5042/2026; PL 1754/2026
-Gleisi Hoffmann,PT,PR,Natália Bonavides,PT,RN,8,0,não,PEC 13/2026; PL 5042/2026; PL 1754/2026
-Gleisi Hoffmann,PT,PR,Ana Paula Lima,PT,SC,8,0,não,PEC 13/2026; PL 5042/2026; PL 1754/2026
-Gleisi Hoffmann,PT,PR,Delegada Adriana Accorsi,PT,GO,8,0,não,PEC 13/2026; PL 5042/2026; PL 1754/2026
-Gleisi Hoffmann,PT,PR,Dandara,PT,MG,8,0,não,PEC 13/2026; PL 5042/2026; PL 1754/2026
-Gleisi Hoffmann,PT,PR,Ana Pimentel,PT,MG,8,0,não,PEC 13/2026; PL 5042/2026; PL 1754/2026
-Gleisi Hoffmann,PT,PR,Juliana Cardoso,PT,SP,8,0,não,PEC 13/2026; PL 5042/2026; PL 1754/2026
-Gleisi Hoffmann,PT,PR,Dilvanda Faro,PT,PA,8,0,não,PEC 13/2026; PL 5042/2026; PL 1754/2026
-Gleisi Hoffmann,PT,PR,Ivoneide Caetano,PT,BA,8,0,não,PEC 13/2026; PL 5042/2026; PL 1754/2026
-Gleisi Hoffmann,PT,PR,Carol Dartora,PT,PR,8,0,não,PEC 13/2026; PL 5042/2026; PL 1754/2026
-Fernanda Melchionna,PSOL,RS,Daiana Santos,PCdoB,RS,8,1,sim,PEC 13/2026; PL 1107/2026; PL 1006/2026
+Daiana Santos,PCdoB,RS,Duda Salabert,PSOL,MG,8,1,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Daiana Santos,PCdoB,RS,Ana Pimentel,PT,MG,8,0,sim,PL 805/2026; PL 1138/2026; PEC 13/2026
+Daiana Santos,PCdoB,RS,Erika Hilton,PSOL,SP,8,1,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Duda Salabert,PSOL,MG,Professora Luciene Cavalcante,PSOL,SP,8,0,não,PL 805/2026; PLP 41/2026; PEC 13/2026
+Ana Pimentel,PT,MG,Professora Luciene Cavalcante,PSOL,SP,8,0,sim,PL 805/2026; PEC 13/2026; PL 5852/2026
+Erika Hilton,PSOL,SP,Professora Luciene Cavalcante,PSOL,SP,8,0,não,PL 805/2026; PLP 41/2026; PEC 13/2026
+Benedita da Silva,PT,RJ,Enfermeira Rejane,PCdoB,RJ,8,0,sim,PLP 41/2026; PEC 13/2026; PL 5042/2026
+Alice Portugal,PCdoB,BA,Célia Xakriabá,PSOL,MG,8,0,sim,PLP 41/2026; PEC 13/2026; PL 5852/2026
+Professora Marcivania,PCdoB,AP,Erika Hilton,PSOL,SP,8,0,sim,PLP 41/2026; PEC 13/2026; PL 5852/2026
+Jack Rocha,PT,ES,Enfermeira Rejane,PCdoB,RJ,8,0,sim,PLP 41/2026; PEC 13/2026; PL 5042/2026
+Denise Pessôa,PT,RS,Enfermeira Rejane,PCdoB,RJ,8,0,sim,PLP 41/2026; PEC 13/2026; PL 5042/2026
+Dandara,PT,MG,Enfermeira Rejane,PCdoB,RJ,8,0,sim,PLP 41/2026; PEC 13/2026; PL 5042/2026
+Maria do Rosário,PT,RS,Professora Marcivania,PCdoB,AP,8,0,sim,PL 1138/2026; PEC 13/2026; PL 5852/2026
+Erika Kokay,PT,DF,Professora Marcivania,PCdoB,AP,8,0,sim,PL 1138/2026; PEC 13/2026; PL 5852/2026
+Professora Marcivania,PCdoB,AP,Ana Paula Lima,PT,SC,8,0,sim,PL 1138/2026; PEC 13/2026; PL 5852/2026
+Professora Marcivania,PCdoB,AP,Delegada Adriana Accorsi,PT,GO,8,0,sim,PL 1138/2026; PEC 13/2026; PL 5852/2026
+Professora Marcivania,PCdoB,AP,Ana Pimentel,PT,MG,8,0,sim,PL 1138/2026; PEC 13/2026; PL 5852/2026
+Professora Marcivania,PCdoB,AP,Dilvanda Faro,PT,PA,8,0,sim,PL 1138/2026; PEC 13/2026; PL 5852/2026
+Professora Marcivania,PCdoB,AP,Ivoneide Caetano,PT,BA,8,0,sim,PL 1138/2026; PEC 13/2026; PL 5852/2026
+Professora Marcivania,PCdoB,AP,Carol Dartora,PT,PR,8,0,sim,PL 1138/2026; PEC 13/2026; PL 5852/2026
+Benedita da Silva,PT,RJ,Sônia Guajajara,PSOL,SP,8,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Maria do Rosário,PT,RS,Luiza Erundina,PSOL,SP,8,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Maria do Rosário,PT,RS,Erika Hilton,PSOL,SP,8,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Luiza Erundina,PSOL,SP,Erika Kokay,PT,DF,8,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Luiza Erundina,PSOL,SP,Delegada Adriana Accorsi,PT,GO,8,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Luiza Erundina,PSOL,SP,Dilvanda Faro,PT,PA,8,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Luiza Erundina,PSOL,SP,Ivoneide Caetano,PT,BA,8,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Luiza Erundina,PSOL,SP,Carol Dartora,PT,PR,8,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Jandira Feghali,PCdoB,RJ,Sônia Guajajara,PSOL,SP,8,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Gleisi Hoffmann,PT,PR,Professora Marcivania,PCdoB,AP,8,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Gleisi Hoffmann,PT,PR,Talíria Petrone,PSOL,RJ,8,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Gleisi Hoffmann,PT,PR,Sâmia Bomfim,PSOL,SP,8,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Gleisi Hoffmann,PT,PR,Célia Xakriabá,PSOL,MG,8,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Gleisi Hoffmann,PT,PR,Duda Salabert,PSOL,MG,8,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Erika Kokay,PT,DF,Talíria Petrone,PSOL,RJ,8,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Erika Kokay,PT,DF,Sâmia Bomfim,PSOL,SP,8,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Erika Kokay,PT,DF,Célia Xakriabá,PSOL,MG,8,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Erika Kokay,PT,DF,Duda Salabert,PSOL,MG,8,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Professora Marcivania,PCdoB,AP,Fernanda Melchionna,PSOL,RS,8,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Fernanda Melchionna,PSOL,RS,Professora Luciene Cavalcante,PSOL,SP,8,1,não,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Talíria Petrone,PSOL,RJ,Delegada Adriana Accorsi,PT,GO,8,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Talíria Petrone,PSOL,RJ,Dilvanda Faro,PT,PA,8,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Talíria Petrone,PSOL,RJ,Ivoneide Caetano,PT,BA,8,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Sâmia Bomfim,PSOL,SP,Ana Paula Lima,PT,SC,8,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Sâmia Bomfim,PSOL,SP,Delegada Adriana Accorsi,PT,GO,8,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Célia Xakriabá,PSOL,MG,Ana Paula Lima,PT,SC,8,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Célia Xakriabá,PSOL,MG,Delegada Adriana Accorsi,PT,GO,8,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Jack Rocha,PT,ES,Sônia Guajajara,PSOL,SP,8,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Denise Pessôa,PT,RS,Sônia Guajajara,PSOL,SP,8,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Ana Paula Lima,PT,SC,Sônia Guajajara,PSOL,SP,8,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Ana Paula Lima,PT,SC,Erika Hilton,PSOL,SP,8,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Delegada Adriana Accorsi,PT,GO,Duda Salabert,PSOL,MG,8,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Delegada Adriana Accorsi,PT,GO,Erika Hilton,PSOL,SP,8,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Duda Salabert,PSOL,MG,Ivoneide Caetano,PT,BA,8,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Dandara,PT,MG,Sônia Guajajara,PSOL,SP,8,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Ana Pimentel,PT,MG,Sônia Guajajara,PSOL,SP,8,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Juliana Cardoso,PT,SP,Sônia Guajajara,PSOL,SP,8,1,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Sônia Guajajara,PSOL,SP,Erika Hilton,PSOL,SP,8,0,não,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Carol Dartora,PT,PR,Professora Luciene Cavalcante,PSOL,SP,8,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
 Laura Carneiro,PSD,RJ,Tabata Amaral,PSB,SP,7,0,sim,PL 1424/2026; PL 805/2026; PLP 41/2026
-Benedita da Silva,PT,RJ,Sâmia Bomfim,PSOL,SP,7,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Benedita da Silva,PT,RJ,Duda Salabert,PSOL,MG,7,1,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Benedita da Silva,PT,RJ,Erika Hilton,PSOL,SP,7,1,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Alice Portugal,PCdoB,BA,Daiana Santos,PCdoB,RS,7,2,não,PL 805/2026; PLP 41/2026; PL 1138/2026
 Laura Carneiro,PSD,RJ,Camila Jara,PT,MS,7,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
 Laura Carneiro,PSD,RJ,Denise Pessôa,PT,RS,7,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
 Laura Carneiro,PSD,RJ,Daiana Santos,PCdoB,RS,7,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Talíria Petrone,PSOL,RJ,Sâmia Bomfim,PSOL,SP,7,1,não,PL 805/2026; PLP 41/2026; PEC 13/2026
-Talíria Petrone,PSOL,RJ,Jack Rocha,PT,ES,7,1,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Talíria Petrone,PSOL,RJ,Juliana Cardoso,PT,SP,7,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Talíria Petrone,PSOL,RJ,Erika Hilton,PSOL,SP,7,1,não,PL 805/2026; PLP 41/2026; PEC 13/2026
 Tabata Amaral,PSB,SP,Duda Salabert,PSOL,MG,7,3,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Sâmia Bomfim,PSOL,SP,Dandara,PT,MG,7,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Camila Jara,PT,MS,Duda Salabert,PSOL,MG,7,3,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Daiana Santos,PCdoB,RS,Duda Salabert,PSOL,MG,7,1,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Daiana Santos,PCdoB,RS,Ana Pimentel,PT,MG,7,0,sim,PL 805/2026; PL 1138/2026; PEC 13/2026
-Daiana Santos,PCdoB,RS,Erika Hilton,PSOL,SP,7,1,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Duda Salabert,PSOL,MG,Dandara,PT,MG,7,1,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Dandara,PT,MG,Erika Hilton,PSOL,SP,7,1,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Jandira Feghali,PCdoB,RJ,Delegada Adriana Accorsi,PT,GO,7,0,sim,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Maria do Rosário,PT,RS,Fernanda Melchionna,PSOL,RS,7,1,sim,PEC 13/2026; PL 1107/2026; PL 1006/2026
-Fernanda Melchionna,PSOL,RS,Denise Pessôa,PT,RS,7,1,sim,PEC 13/2026; PL 1107/2026; PL 1006/2026
+Sâmia Bomfim,PSOL,SP,Daiana Santos,PCdoB,RS,7,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Alice Portugal,PCdoB,BA,Enfermeira Rejane,PCdoB,RJ,7,2,não,PLP 41/2026; PEC 13/2026; PL 5042/2026
+Professora Marcivania,PCdoB,AP,Professora Luciene Cavalcante,PSOL,SP,7,0,sim,PLP 41/2026; PEC 13/2026; PL 5852/2026
+Célia Xakriabá,PSOL,MG,Professora Luciene Cavalcante,PSOL,SP,7,0,não,PLP 41/2026; PEC 13/2026; PL 5852/2026
+Camila Jara,PT,MS,Enfermeira Rejane,PCdoB,RJ,7,0,sim,PLP 41/2026; PEC 13/2026; PL 5042/2026
+Juliana Cardoso,PT,SP,Enfermeira Rejane,PCdoB,RJ,7,0,sim,PLP 41/2026; PEC 13/2026; PL 5042/2026
+Daiana Santos,PCdoB,RS,Ana Paula Lima,PT,SC,7,0,sim,PL 1138/2026; PEC 13/2026; PLP 307/2026
+Alice Portugal,PCdoB,BA,Fernanda Melchionna,PSOL,RS,7,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Alice Portugal,PCdoB,BA,Sônia Guajajara,PSOL,SP,7,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Maria do Rosário,PT,RS,Sônia Guajajara,PSOL,SP,7,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Gleisi Hoffmann,PT,PR,Sônia Guajajara,PSOL,SP,7,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Gleisi Hoffmann,PT,PR,Erika Hilton,PSOL,SP,7,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Gleisi Hoffmann,PT,PR,Professora Luciene Cavalcante,PSOL,SP,7,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Gleisi Hoffmann,PT,PR,Enfermeira Rejane,PCdoB,RJ,7,0,sim,PEC 13/2026; PL 5042/2026; PLP 290/2026
+Erika Kokay,PT,DF,Sônia Guajajara,PSOL,SP,7,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Erika Kokay,PT,DF,Erika Hilton,PSOL,SP,7,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Erika Kokay,PT,DF,Professora Luciene Cavalcante,PSOL,SP,7,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Professora Marcivania,PCdoB,AP,Sônia Guajajara,PSOL,SP,7,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Natália Bonavides,PT,RN,Sônia Guajajara,PSOL,SP,7,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Natália Bonavides,PT,RN,Enfermeira Rejane,PCdoB,RJ,7,0,sim,PEC 13/2026; PL 5042/2026; PLP 290/2026
+Sâmia Bomfim,PSOL,SP,Dilvanda Faro,PT,PA,7,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Sâmia Bomfim,PSOL,SP,Ivoneide Caetano,PT,BA,7,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Célia Xakriabá,PSOL,MG,Dilvanda Faro,PT,PA,7,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Célia Xakriabá,PSOL,MG,Ivoneide Caetano,PT,BA,7,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Camila Jara,PT,MS,Sônia Guajajara,PSOL,SP,7,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Ana Paula Lima,PT,SC,Enfermeira Rejane,PCdoB,RJ,7,0,sim,PEC 13/2026; PL 5042/2026; PLP 290/2026
+Delegada Adriana Accorsi,PT,GO,Sônia Guajajara,PSOL,SP,7,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Delegada Adriana Accorsi,PT,GO,Professora Luciene Cavalcante,PSOL,SP,7,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Duda Salabert,PSOL,MG,Dilvanda Faro,PT,PA,7,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Ana Pimentel,PT,MG,Enfermeira Rejane,PCdoB,RJ,7,0,sim,PEC 13/2026; PL 5042/2026; PLP 290/2026
+Sônia Guajajara,PSOL,SP,Dilvanda Faro,PT,PA,7,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Sônia Guajajara,PSOL,SP,Ivoneide Caetano,PT,BA,7,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Sônia Guajajara,PSOL,SP,Carol Dartora,PT,PR,7,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Erika Hilton,PSOL,SP,Dilvanda Faro,PT,PA,7,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Erika Hilton,PSOL,SP,Ivoneide Caetano,PT,BA,7,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Dilvanda Faro,PT,PA,Professora Luciene Cavalcante,PSOL,SP,7,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Ivoneide Caetano,PT,BA,Professora Luciene Cavalcante,PSOL,SP,7,0,sim,PEC 13/2026; PL 5852/2026; PL 5853/2026
 Benedita da Silva,PT,RJ,Laura Carneiro,PSD,RJ,6,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
 Benedita da Silva,PT,RJ,Luizianne Lins,REDE,CE,6,0,sim,PL 805/2026; PL 1138/2026; PL 1006/2026
-Luiza Erundina,PSOL,SP,Sâmia Bomfim,PSOL,SP,6,2,não,PL 805/2026; PLP 41/2026; PEC 13/2026
 Jandira Feghali,PCdoB,RJ,Laura Carneiro,PSD,RJ,6,0,sim,PL 805/2026; PEC 13/2026; PL 1107/2026
 Laura Carneiro,PSD,RJ,Talíria Petrone,PSOL,RJ,6,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
 Laura Carneiro,PSD,RJ,Jack Rocha,PT,ES,6,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
@@ -190,59 +428,28 @@ Luizianne Lins,REDE,CE,Dandara,PT,MG,6,0,sim,PL 805/2026; PL 1138/2026; PL 1006/
 Luizianne Lins,REDE,CE,Juliana Cardoso,PT,SP,6,0,sim,PL 805/2026; PL 1138/2026; PL 1006/2026
 Tabata Amaral,PSB,SP,Denise Pessôa,PT,RS,6,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
 Tabata Amaral,PSB,SP,Daiana Santos,PCdoB,RS,6,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Sâmia Bomfim,PSOL,SP,Denise Pessôa,PT,RS,6,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Sâmia Bomfim,PSOL,SP,Daiana Santos,PCdoB,RS,6,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Sâmia Bomfim,PSOL,SP,Duda Salabert,PSOL,MG,6,1,não,PL 805/2026; PLP 41/2026; PEC 13/2026
-Sâmia Bomfim,PSOL,SP,Juliana Cardoso,PT,SP,6,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Sâmia Bomfim,PSOL,SP,Erika Hilton,PSOL,SP,6,0,não,PL 805/2026; PLP 41/2026; PEC 13/2026
-Jack Rocha,PT,ES,Duda Salabert,PSOL,MG,6,1,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Jack Rocha,PT,ES,Erika Hilton,PSOL,SP,6,1,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Denise Pessôa,PT,RS,Duda Salabert,PSOL,MG,6,1,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Denise Pessôa,PT,RS,Erika Hilton,PSOL,SP,6,1,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Duda Salabert,PSOL,MG,Erika Hilton,PSOL,SP,6,1,não,PL 805/2026; PLP 41/2026; PEC 13/2026
 Ana Pimentel,PT,MG,Lenir de Assis,PT,PR,6,0,não,PL 805/2026; PL 1138/2026; PL 964/2026
 Juliana Cardoso,PT,SP,Lenir de Assis,PT,PR,6,0,não,PL 805/2026; PL 1138/2026; PL 1107/2026
-Benedita da Silva,PT,RJ,Enfermeira Rejane,PCdoB,RJ,6,0,sim,PLP 41/2026; PEC 13/2026; PL 5042/2026
-Sâmia Bomfim,PSOL,SP,Célia Xakriabá,PSOL,MG,6,1,não,PLP 41/2026; PEC 13/2026; PL 2478/2026
-Jack Rocha,PT,ES,Enfermeira Rejane,PCdoB,RJ,6,0,sim,PLP 41/2026; PEC 13/2026; PL 5042/2026
-Denise Pessôa,PT,RS,Enfermeira Rejane,PCdoB,RJ,6,0,sim,PLP 41/2026; PEC 13/2026; PL 5042/2026
-Dandara,PT,MG,Enfermeira Rejane,PCdoB,RJ,6,0,sim,PLP 41/2026; PEC 13/2026; PL 5042/2026
+Professora Marcivania,PCdoB,AP,Daiana Santos,PCdoB,RS,6,2,não,PLP 41/2026; PL 1138/2026; PEC 13/2026
+Professora Marcivania,PCdoB,AP,Enfermeira Rejane,PCdoB,RJ,6,2,não,PLP 41/2026; PEC 13/2026; PL 5072/2026
+Daiana Santos,PCdoB,RS,Enfermeira Rejane,PCdoB,RJ,6,2,não,PLP 41/2026; PEC 13/2026; PL 5072/2026
 Maria do Rosário,PT,RS,Lenir de Assis,PT,PR,6,0,não,PL 1138/2026; PL 1107/2026; PL 964/2026
-Daiana Santos,PCdoB,RS,Ana Paula Lima,PT,SC,6,0,sim,PL 1138/2026; PEC 13/2026; PL 1107/2026
 Carol Dartora,PT,PR,Lenir de Assis,PT,PR,6,0,não,PL 1138/2026; PL 1107/2026; PL 964/2026
-Benedita da Silva,PT,RJ,Fernanda Melchionna,PSOL,RS,6,0,sim,PEC 13/2026; PL 1006/2026; PL 1853/2026
-Luiza Erundina,PSOL,SP,Fernanda Melchionna,PSOL,RS,6,4,não,PEC 13/2026; PL 2478/2026; PL 936/2026
-Jandira Feghali,PCdoB,RJ,Gleisi Hoffmann,PT,PR,6,0,sim,PEC 13/2026; PL 5042/2026; PL 1754/2026
-Jandira Feghali,PCdoB,RJ,Fernanda Melchionna,PSOL,RS,6,0,sim,PEC 13/2026; PL 1107/2026; PL 1006/2026
-Jandira Feghali,PCdoB,RJ,Enfermeira Rejane,PCdoB,RJ,6,1,não,PEC 13/2026; PL 5042/2026; PL 5072/2026
-Fernanda Melchionna,PSOL,RS,Talíria Petrone,PSOL,RJ,6,1,não,PEC 13/2026; PL 1006/2026; PL 2478/2026
-Fernanda Melchionna,PSOL,RS,Dandara,PT,MG,6,0,sim,PEC 13/2026; PL 1006/2026; PL 1853/2026
-Fernanda Melchionna,PSOL,RS,Juliana Cardoso,PT,SP,6,0,sim,PEC 13/2026; PL 1107/2026; PL 1006/2026
-Fernanda Melchionna,PSOL,RS,Carol Dartora,PT,PR,6,0,sim,PEC 13/2026; PL 1107/2026; PL 1006/2026
-Talíria Petrone,PSOL,RJ,Carol Dartora,PT,PR,6,1,sim,PEC 13/2026; PL 1006/2026; PL 1042/2026
+Maria do Rosário,PT,RS,Enfermeira Rejane,PCdoB,RJ,6,0,sim,PEC 13/2026; PL 5042/2026; PLP 290/2026
+Erika Kokay,PT,DF,Enfermeira Rejane,PCdoB,RJ,6,0,sim,PEC 13/2026; PL 5042/2026; PLP 290/2026
+Delegada Adriana Accorsi,PT,GO,Enfermeira Rejane,PCdoB,RJ,6,0,sim,PEC 13/2026; PL 5042/2026; PLP 290/2026
+Sônia Guajajara,PSOL,SP,Professora Luciene Cavalcante,PSOL,SP,6,0,não,PEC 13/2026; PL 5852/2026; PL 5853/2026
+Dilvanda Faro,PT,PA,Enfermeira Rejane,PCdoB,RJ,6,0,sim,PEC 13/2026; PL 5042/2026; PLP 290/2026
+Ivoneide Caetano,PT,BA,Enfermeira Rejane,PCdoB,RJ,6,0,sim,PEC 13/2026; PL 5042/2026; PLP 290/2026
+Carol Dartora,PT,PR,Enfermeira Rejane,PCdoB,RJ,6,0,sim,PEC 13/2026; PL 5042/2026; PLP 290/2026
 Ana Paula Leão,PP,MG,Luisa Canziani,UNIÃO,PR,5,0,sim,PEC 8/2026; PEC 13/2026; PEC 3/2026
 Luisa Canziani,UNIÃO,PR,Any Ortiz,PP,RS,5,0,sim,PEC 8/2026; PEC 9/2026; PEC 3/2026
 Luisa Canziani,UNIÃO,PR,Simone Marquetto,PP,SP,5,0,sim,PEC 8/2026; PEC 9/2026; PEC 3/2026
 Any Ortiz,PP,RS,Franciane Bayer,REPUBLICANOS,RS,5,1,sim,PEC 8/2026; PEC 9/2026; PEC 3/2026
 Any Ortiz,PP,RS,Simone Marquetto,PP,SP,5,0,não,PEC 8/2026; PEC 9/2026; PEC 3/2026
-Benedita da Silva,PT,RJ,Alice Portugal,PCdoB,BA,5,0,sim,PL 805/2026; PLP 41/2026; PL 1138/2026
-Benedita da Silva,PT,RJ,Luiza Erundina,PSOL,SP,5,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
 Benedita da Silva,PT,RJ,Tabata Amaral,PSB,SP,5,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Alice Portugal,PCdoB,BA,Jandira Feghali,PCdoB,RJ,5,1,não,PL 805/2026; PL 1138/2026; PEC 13/2026
-Alice Portugal,PCdoB,BA,Jack Rocha,PT,ES,5,0,sim,PL 805/2026; PLP 41/2026; PL 1138/2026
-Alice Portugal,PCdoB,BA,Camila Jara,PT,MS,5,0,sim,PL 805/2026; PLP 41/2026; PL 1138/2026
-Alice Portugal,PCdoB,BA,Denise Pessôa,PT,RS,5,0,sim,PL 805/2026; PLP 41/2026; PL 1138/2026
-Alice Portugal,PCdoB,BA,Daiana Santos,PCdoB,RS,5,1,não,PL 805/2026; PLP 41/2026; PL 1138/2026
-Alice Portugal,PCdoB,BA,Dandara,PT,MG,5,0,sim,PL 805/2026; PLP 41/2026; PL 1138/2026
-Alice Portugal,PCdoB,BA,Juliana Cardoso,PT,SP,5,0,sim,PL 805/2026; PLP 41/2026; PL 1138/2026
 Elcione Barbalho,MDB,PA,Laura Carneiro,PSD,RJ,5,1,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Luiza Erundina,PSOL,SP,Talíria Petrone,PSOL,RJ,5,1,não,PL 805/2026; PLP 41/2026; PEC 13/2026
-Luiza Erundina,PSOL,SP,Jack Rocha,PT,ES,5,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Luiza Erundina,PSOL,SP,Denise Pessôa,PT,RS,5,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Luiza Erundina,PSOL,SP,Duda Salabert,PSOL,MG,5,1,não,PL 805/2026; PLP 41/2026; PEC 13/2026
-Luiza Erundina,PSOL,SP,Dandara,PT,MG,5,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Luiza Erundina,PSOL,SP,Erika Hilton,PSOL,SP,5,1,não,PL 805/2026; PLP 41/2026; PEC 13/2026
-Jandira Feghali,PCdoB,RJ,Talíria Petrone,PSOL,RJ,5,0,sim,PL 805/2026; PEC 13/2026; PL 1006/2026
+Luiza Erundina,PSOL,SP,Daiana Santos,PCdoB,RS,5,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
 Jandira Feghali,PCdoB,RJ,Tabata Amaral,PSB,SP,5,0,sim,PL 805/2026; PEC 13/2026; PL 1107/2026
 Laura Carneiro,PSD,RJ,Flávia Morais,MDB,GO,5,1,sim,PL 805/2026; PLP 41/2026; PL 1307/2026
 Laura Carneiro,PSD,RJ,Natália Bonavides,PT,RN,5,1,sim,PL 805/2026; PEC 13/2026; PL 1107/2026
@@ -251,52 +458,37 @@ Laura Carneiro,PSD,RJ,Professora Luciene Cavalcante,PSOL,SP,5,1,sim,PL 805/2026;
 Luizianne Lins,REDE,CE,Camila Jara,PT,MS,5,0,sim,PL 805/2026; PL 1138/2026; PL 1006/2026
 Luizianne Lins,REDE,CE,Denise Pessôa,PT,RS,5,0,sim,PL 805/2026; PL 1138/2026; PL 1006/2026
 Luizianne Lins,REDE,CE,Daiana Santos,PCdoB,RS,5,0,sim,PL 805/2026; PL 1138/2026; PL 1006/2026
-Natália Bonavides,PT,RN,Talíria Petrone,PSOL,RJ,5,0,sim,PL 805/2026; PEC 13/2026; PL 1006/2026
-Natália Bonavides,PT,RN,Professora Luciene Cavalcante,PSOL,SP,5,1,sim,PL 805/2026; PEC 13/2026; PL 1107/2026
 Talíria Petrone,PSOL,RJ,Tabata Amaral,PSB,SP,5,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Talíria Petrone,PSOL,RJ,Camila Jara,PT,MS,5,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Talíria Petrone,PSOL,RJ,Ana Pimentel,PT,MG,5,0,sim,PL 805/2026; PEC 13/2026; PL 2478/2026
 Tabata Amaral,PSB,SP,Jack Rocha,PT,ES,5,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
 Tabata Amaral,PSB,SP,Dandara,PT,MG,5,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
 Tabata Amaral,PSB,SP,Juliana Cardoso,PT,SP,5,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
 Tabata Amaral,PSB,SP,Maria Arraes,PSB,PE,5,1,não,PL 805/2026; PLP 41/2026; PEC 13/2026
-Sâmia Bomfim,PSOL,SP,Jack Rocha,PT,ES,5,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Sâmia Bomfim,PSOL,SP,Ana Pimentel,PT,MG,5,0,sim,PL 805/2026; PEC 13/2026; PL 2478/2026
-Jack Rocha,PT,ES,Professora Luciene Cavalcante,PSOL,SP,5,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Camila Jara,PT,MS,Professora Luciene Cavalcante,PSOL,SP,5,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
 Camila Jara,PT,MS,Elisangela Araujo,PT,BA,5,0,não,PL 805/2026; PL 1138/2026; PL 1042/2026
-Denise Pessôa,PT,RS,Professora Luciene Cavalcante,PSOL,SP,5,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
 Denise Pessôa,PT,RS,Elisangela Araujo,PT,BA,5,0,não,PL 805/2026; PL 1138/2026; PL 1042/2026
-Duda Salabert,PSOL,MG,Juliana Cardoso,PT,SP,5,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
+Daiana Santos,PCdoB,RS,Professora Luciene Cavalcante,PSOL,SP,5,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
 Dandara,PT,MG,Elisangela Araujo,PT,BA,5,0,não,PL 805/2026; PL 1138/2026; PL 1042/2026
 Dandara,PT,MG,Lenir de Assis,PT,PR,5,0,não,PL 805/2026; PL 1138/2026; PL 1042/2026
-Juliana Cardoso,PT,SP,Erika Hilton,PSOL,SP,5,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Juliana Cardoso,PT,SP,Professora Luciene Cavalcante,PSOL,SP,5,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
 Juliana Cardoso,PT,SP,Elisangela Araujo,PT,BA,5,0,não,PL 805/2026; PL 1138/2026; PL 1042/2026
 Elisangela Araujo,PT,BA,Lenir de Assis,PT,PR,5,0,não,PL 805/2026; PL 1138/2026; PL 1042/2026
 Benedita da Silva,PT,RJ,Lídice da Mata,PSB,BA,5,0,sim,PLP 41/2026; PEC 13/2026; PL 2478/2026
-Benedita da Silva,PT,RJ,Célia Xakriabá,PSOL,MG,5,0,sim,PLP 41/2026; PEC 13/2026; PL 2478/2026
-Luiza Erundina,PSOL,SP,Célia Xakriabá,PSOL,MG,5,2,não,PLP 41/2026; PEC 13/2026; PL 2478/2026
+Luiza Erundina,PSOL,SP,Enfermeira Rejane,PCdoB,RJ,5,0,sim,PLP 41/2026; PEC 13/2026; PLP 307/2026
 Lídice da Mata,PSB,BA,Tabata Amaral,PSB,SP,5,1,não,PLP 41/2026; PEC 13/2026; PL 2478/2026
 Lídice da Mata,PSB,BA,Denise Pessôa,PT,RS,5,0,sim,PLP 41/2026; PEC 13/2026; PL 2478/2026
-Célia Xakriabá,PSOL,MG,Duda Salabert,PSOL,MG,5,1,não,PLP 41/2026; PEC 13/2026; PL 2478/2026
-Célia Xakriabá,PSOL,MG,Dandara,PT,MG,5,0,sim,PLP 41/2026; PEC 13/2026; PL 2478/2026
-Célia Xakriabá,PSOL,MG,Juliana Cardoso,PT,SP,5,1,sim,PLP 41/2026; PEC 13/2026; PL 1537/2026
-Camila Jara,PT,MS,Enfermeira Rejane,PCdoB,RJ,5,0,sim,PLP 41/2026; PEC 13/2026; PL 5042/2026
-Juliana Cardoso,PT,SP,Enfermeira Rejane,PCdoB,RJ,5,0,sim,PLP 41/2026; PEC 13/2026; PL 5042/2026
+Talíria Petrone,PSOL,RJ,Enfermeira Rejane,PCdoB,RJ,5,0,sim,PLP 41/2026; PEC 13/2026; PLP 307/2026
+Sâmia Bomfim,PSOL,SP,Enfermeira Rejane,PCdoB,RJ,5,0,sim,PLP 41/2026; PEC 13/2026; PLP 307/2026
+Célia Xakriabá,PSOL,MG,Daiana Santos,PCdoB,RS,5,0,sim,PLP 41/2026; PEC 13/2026; PLP 307/2026
+Célia Xakriabá,PSOL,MG,Enfermeira Rejane,PCdoB,RJ,5,0,sim,PLP 41/2026; PEC 13/2026; PLP 307/2026
+Duda Salabert,PSOL,MG,Enfermeira Rejane,PCdoB,RJ,5,0,sim,PLP 41/2026; PEC 13/2026; PLP 307/2026
+Erika Hilton,PSOL,SP,Enfermeira Rejane,PCdoB,RJ,5,1,sim,PLP 41/2026; PEC 13/2026; PLP 307/2026
 Maria do Rosário,PT,RS,Luizianne Lins,REDE,CE,5,0,sim,PL 1138/2026; PL 1006/2026; PL 1042/2026
+Erika Kokay,PT,DF,Daiana Santos,PCdoB,RS,5,0,sim,PL 1138/2026; PEC 13/2026; PLP 307/2026
 Luizianne Lins,REDE,CE,Carol Dartora,PT,PR,5,0,sim,PL 1138/2026; PL 1006/2026; PL 1042/2026
+Daiana Santos,PCdoB,RS,Delegada Adriana Accorsi,PT,GO,5,0,sim,PL 1138/2026; PEC 13/2026; PLP 307/2026
+Daiana Santos,PCdoB,RS,Dilvanda Faro,PT,PA,5,0,sim,PL 1138/2026; PEC 13/2026; PLP 307/2026
+Daiana Santos,PCdoB,RS,Ivoneide Caetano,PT,BA,5,0,sim,PL 1138/2026; PEC 13/2026; PLP 307/2026
 Maria do Rosário,PT,RS,Laura Carneiro,PSD,RJ,5,1,sim,PEC 13/2026; PL 1107/2026; PL 1307/2026
 Laura Carneiro,PSD,RJ,Fernanda Melchionna,PSOL,RS,5,0,sim,PEC 13/2026; PL 1107/2026; PL 1006/2026
 Laura Carneiro,PSD,RJ,Ana Paula Lima,PT,SC,5,1,sim,PEC 13/2026; PL 1107/2026; PL 1307/2026
-Fernanda Melchionna,PSOL,RS,Natália Bonavides,PT,RN,5,0,sim,PEC 13/2026; PL 1107/2026; PL 1006/2026
-Fernanda Melchionna,PSOL,RS,Célia Xakriabá,PSOL,MG,5,2,não,PEC 13/2026; PL 2478/2026; PL 2054/2026
-Fernanda Melchionna,PSOL,RS,Jack Rocha,PT,ES,5,0,sim,PEC 13/2026; PL 1107/2026; PL 1006/2026
-Fernanda Melchionna,PSOL,RS,Camila Jara,PT,MS,5,0,sim,PEC 13/2026; PL 1107/2026; PL 1006/2026
-Fernanda Melchionna,PSOL,RS,Ana Paula Lima,PT,SC,5,0,sim,PEC 13/2026; PL 1107/2026; PL 1006/2026
-Fernanda Melchionna,PSOL,RS,Duda Salabert,PSOL,MG,5,1,não,PEC 13/2026; PL 1006/2026; PL 2478/2026
-Ana Paula Lima,PT,SC,Enfermeira Rejane,PCdoB,RJ,5,0,sim,PEC 13/2026; PL 5042/2026; PL 2478/2026
-Ana Pimentel,PT,MG,Enfermeira Rejane,PCdoB,RJ,5,0,sim,PEC 13/2026; PL 5042/2026; PL 2478/2026
 Luiza Erundina,PSOL,SP,Heloísa Helena,REDE,RJ,5,4,sim,PL 1808/2026; PL 936/2026; PL 1227/2026
 Geovania de Sá,REPUBLICANOS,SC,Greyce Elias,PL,MG,4,0,sim,PL 1424/2026; PEC 8/2026; PEC 9/2026
 Geovania de Sá,REPUBLICANOS,SC,Carla Dickson,PL,RN,4,0,sim,PL 1424/2026; PEC 8/2026; PEC 9/2026
@@ -373,24 +565,14 @@ Rosangela Moro,PL,SP,Clarissa Tércio,PP,PE,4,0,sim,PEC 8/2026; PEC 9/2026; PEC 
 Simone Marquetto,PP,SP,Clarissa Tércio,PP,PE,4,0,não,PEC 8/2026; PEC 9/2026; PEC 3/2026
 Simone Marquetto,PP,SP,Roberta Roma,PL,BA,4,0,sim,PEC 8/2026; PEC 9/2026; PEC 3/2026
 Benedita da Silva,PT,RJ,Maria Arraes,PSB,PE,4,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Benedita da Silva,PT,RJ,Professora Luciene Cavalcante,PSOL,SP,4,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
 Benedita da Silva,PT,RJ,Elisangela Araujo,PT,BA,4,0,não,PL 805/2026; PL 1138/2026; PL 1042/2026
 Benedita da Silva,PT,RJ,Lenir de Assis,PT,PR,4,0,não,PL 805/2026; PL 1138/2026; PL 1042/2026
-Alice Portugal,PCdoB,BA,Natália Bonavides,PT,RN,4,0,sim,PL 805/2026; PL 1138/2026; PEC 13/2026
-Alice Portugal,PCdoB,BA,Ana Pimentel,PT,MG,4,0,sim,PL 805/2026; PL 1138/2026; PEC 13/2026
 Elcione Barbalho,MDB,PA,Flávia Morais,MDB,GO,4,1,não,PL 805/2026; PLP 41/2026; PL 1307/2026
 Elcione Barbalho,MDB,PA,Professora Luciene Cavalcante,PSOL,SP,4,1,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
 Luiza Erundina,PSOL,SP,Laura Carneiro,PSD,RJ,4,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
 Luiza Erundina,PSOL,SP,Tabata Amaral,PSB,SP,4,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Luiza Erundina,PSOL,SP,Camila Jara,PT,MS,4,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Luiza Erundina,PSOL,SP,Daiana Santos,PCdoB,RS,4,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Luiza Erundina,PSOL,SP,Ana Pimentel,PT,MG,4,0,sim,PL 805/2026; PEC 13/2026; PL 1808/2026
-Luiza Erundina,PSOL,SP,Juliana Cardoso,PT,SP,4,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
 Luiza Erundina,PSOL,SP,Maria Arraes,PSB,PE,4,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Luiza Erundina,PSOL,SP,Professora Luciene Cavalcante,PSOL,SP,4,1,não,PL 805/2026; PLP 41/2026; PEC 13/2026
 Jandira Feghali,PCdoB,RJ,Luizianne Lins,REDE,CE,4,0,sim,PL 805/2026; PL 1138/2026; PL 1006/2026
-Jandira Feghali,PCdoB,RJ,Duda Salabert,PSOL,MG,4,0,sim,PL 805/2026; PEC 13/2026; PL 1006/2026
-Jandira Feghali,PCdoB,RJ,Professora Luciene Cavalcante,PSOL,SP,4,0,sim,PL 805/2026; PEC 13/2026; PL 1107/2026
 Jandira Feghali,PCdoB,RJ,Lenir de Assis,PT,PR,4,0,sim,PL 805/2026; PL 1138/2026; PL 1107/2026
 Laura Carneiro,PSD,RJ,Daniela do Waguinho,REPUBLICANOS,RJ,4,0,sim,PL 805/2026; PLP 41/2026; PEC 15/2026
 Laura Carneiro,PSD,RJ,Sâmia Bomfim,PSOL,SP,4,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
@@ -403,30 +585,21 @@ Luizianne Lins,REDE,CE,Talíria Petrone,PSOL,RJ,4,0,sim,PL 805/2026; PL 1006/202
 Luizianne Lins,REDE,CE,Ana Pimentel,PT,MG,4,0,sim,PL 805/2026; PL 1138/2026; PL 1042/2026
 Luizianne Lins,REDE,CE,Elisangela Araujo,PT,BA,4,0,sim,PL 805/2026; PL 1138/2026; PL 1042/2026
 Luizianne Lins,REDE,CE,Lenir de Assis,PT,PR,4,0,sim,PL 805/2026; PL 1138/2026; PL 1042/2026
-Natália Bonavides,PT,RN,Sâmia Bomfim,PSOL,SP,4,0,sim,PL 805/2026; PEC 13/2026; PL 1157/2026
-Natália Bonavides,PT,RN,Duda Salabert,PSOL,MG,4,0,sim,PL 805/2026; PEC 13/2026; PL 1006/2026
-Natália Bonavides,PT,RN,Erika Hilton,PSOL,SP,4,0,sim,PL 805/2026; PEC 13/2026; PL 1157/2026
 Daniela do Waguinho,REPUBLICANOS,RJ,Denise Pessôa,PT,RS,4,1,sim,PL 805/2026; PLP 41/2026; PL 260/2026
 Talíria Petrone,PSOL,RJ,Maria Arraes,PSB,PE,4,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
 Tabata Amaral,PSB,SP,Sâmia Bomfim,PSOL,SP,4,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
 Tabata Amaral,PSB,SP,Ana Pimentel,PT,MG,4,0,sim,PL 805/2026; PEC 13/2026; PL 2478/2026
 Tabata Amaral,PSB,SP,Erika Hilton,PSOL,SP,4,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
 Tabata Amaral,PSB,SP,Professora Luciene Cavalcante,PSOL,SP,4,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Sâmia Bomfim,PSOL,SP,Camila Jara,PT,MS,4,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
 Sâmia Bomfim,PSOL,SP,Maria Arraes,PSB,PE,4,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
 Jack Rocha,PT,ES,Maria Arraes,PSB,PE,4,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
 Denise Pessôa,PT,RS,Maria Arraes,PSB,PE,4,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
 Daiana Santos,PCdoB,RS,Maria Arraes,PSB,PE,4,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Daiana Santos,PCdoB,RS,Professora Luciene Cavalcante,PSOL,SP,4,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
 Daiana Santos,PCdoB,RS,Lenir de Assis,PT,PR,4,0,sim,PL 805/2026; PL 1138/2026; PL 1107/2026
 Duda Salabert,PSOL,MG,Maria Arraes,PSB,PE,4,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
 Dandara,PT,MG,Maria Arraes,PSB,PE,4,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Dandara,PT,MG,Professora Luciene Cavalcante,PSOL,SP,4,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Ana Pimentel,PT,MG,Erika Hilton,PSOL,SP,4,0,sim,PL 805/2026; PEC 13/2026; PL 2478/2026
 Ana Pimentel,PT,MG,Elisangela Araujo,PT,BA,4,0,não,PL 805/2026; PL 1138/2026; PL 1042/2026
 Erika Hilton,PSOL,SP,Maria Arraes,PSB,PE,4,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Alice Portugal,PCdoB,BA,Professora Marcivania,PCdoB,AP,4,1,não,PLP 41/2026; PL 1138/2026; PEC 13/2026
-Alice Portugal,PCdoB,BA,Enfermeira Rejane,PCdoB,RJ,4,1,não,PLP 41/2026; PEC 13/2026; PL 5042/2026
 Laura Carneiro,PSD,RJ,Ana Paula Leão,PP,MG,4,0,sim,PLP 41/2026; PEC 13/2026; PEC 15/2026
 Laura Carneiro,PSD,RJ,Lídice da Mata,PSB,BA,4,0,sim,PLP 41/2026; PEC 13/2026; PL 2478/2026
 Ana Paula Leão,PP,MG,Flávia Morais,MDB,GO,4,0,sim,PLP 41/2026; PEC 3/2026; PEC 15/2026
@@ -435,37 +608,12 @@ Lídice da Mata,PSB,BA,Camila Jara,PT,MS,4,0,sim,PLP 41/2026; PEC 13/2026; PL 47
 Lídice da Mata,PSB,BA,Daiana Santos,PCdoB,RS,4,0,sim,PLP 41/2026; PEC 13/2026; PL 2478/2026
 Lídice da Mata,PSB,BA,Dandara,PT,MG,4,0,sim,PLP 41/2026; PEC 13/2026; PL 2478/2026
 Lídice da Mata,PSB,BA,Maria Arraes,PSB,PE,4,1,não,PLP 41/2026; PEC 13/2026; PL 2478/2026
-Professora Marcivania,PCdoB,AP,Daiana Santos,PCdoB,RS,4,1,não,PLP 41/2026; PL 1138/2026; PEC 13/2026
-Talíria Petrone,PSOL,RJ,Célia Xakriabá,PSOL,MG,4,0,não,PLP 41/2026; PEC 13/2026; PL 2478/2026
-Célia Xakriabá,PSOL,MG,Denise Pessôa,PT,RS,4,0,sim,PLP 41/2026; PEC 13/2026; PL 2478/2026
-Célia Xakriabá,PSOL,MG,Daiana Santos,PCdoB,RS,4,0,sim,PLP 41/2026; PEC 13/2026; PL 2478/2026
-Célia Xakriabá,PSOL,MG,Erika Hilton,PSOL,SP,4,0,não,PLP 41/2026; PEC 13/2026; PL 2478/2026
-Daiana Santos,PCdoB,RS,Enfermeira Rejane,PCdoB,RJ,4,1,não,PLP 41/2026; PEC 13/2026; PL 5072/2026
-Erika Hilton,PSOL,SP,Enfermeira Rejane,PCdoB,RJ,4,1,sim,PLP 41/2026; PEC 13/2026; PL 2478/2026
-Erika Kokay,PT,DF,Daiana Santos,PCdoB,RS,4,0,sim,PL 1138/2026; PEC 13/2026; PL 1006/2026
-Daiana Santos,PCdoB,RS,Delegada Adriana Accorsi,PT,GO,4,0,sim,PL 1138/2026; PEC 13/2026; PL 1853/2026
-Daiana Santos,PCdoB,RS,Dilvanda Faro,PT,PA,4,0,sim,PL 1138/2026; PEC 13/2026; PL 1853/2026
-Daiana Santos,PCdoB,RS,Ivoneide Caetano,PT,BA,4,0,sim,PL 1138/2026; PEC 13/2026; PL 1006/2026
 Ivoneide Caetano,PT,BA,Lenir de Assis,PT,PR,4,0,não,PL 1138/2026; PL 964/2026; PL 965/2026
-Maria do Rosário,PT,RS,Talíria Petrone,PSOL,RJ,4,0,sim,PEC 13/2026; PL 1006/2026; PL 1042/2026
-Maria do Rosário,PT,RS,Professora Luciene Cavalcante,PSOL,SP,4,1,sim,PEC 13/2026; PL 1107/2026; PL 1307/2026
-Maria do Rosário,PT,RS,Enfermeira Rejane,PCdoB,RJ,4,0,sim,PEC 13/2026; PL 5042/2026; PL 3479/2026
 Laura Carneiro,PSD,RJ,Socorro Neri,PP,AC,4,2,sim,PEC 13/2026; PL 1307/2026; PL 2478/2026
 Laura Carneiro,PSD,RJ,Carol Dartora,PT,PR,4,0,sim,PEC 13/2026; PL 1107/2026; PL 1006/2026
-Gleisi Hoffmann,PT,PR,Enfermeira Rejane,PCdoB,RJ,4,0,sim,PEC 13/2026; PL 5042/2026; PL 3479/2026
 Lídice da Mata,PSB,BA,Ana Pimentel,PT,MG,4,0,sim,PEC 13/2026; PL 2478/2026; PL 4784/2026
-Erika Kokay,PT,DF,Enfermeira Rejane,PCdoB,RJ,4,0,sim,PEC 13/2026; PL 5042/2026; PL 3479/2026
 Fernanda Melchionna,PSOL,RS,Tabata Amaral,PSB,SP,4,0,sim,PEC 13/2026; PL 1107/2026; PL 2478/2026
-Fernanda Melchionna,PSOL,RS,Ana Pimentel,PT,MG,4,0,sim,PEC 13/2026; PL 1853/2026; PL 2478/2026
-Natália Bonavides,PT,RN,Enfermeira Rejane,PCdoB,RJ,4,0,sim,PEC 13/2026; PL 5042/2026; PL 3479/2026
-Sâmia Bomfim,PSOL,SP,Carol Dartora,PT,PR,4,0,sim,PEC 13/2026; PL 1157/2026; PL 1537/2026
-Ana Paula Lima,PT,SC,Professora Luciene Cavalcante,PSOL,SP,4,1,sim,PEC 13/2026; PL 1107/2026; PL 1307/2026
-Delegada Adriana Accorsi,PT,GO,Enfermeira Rejane,PCdoB,RJ,4,0,sim,PEC 13/2026; PL 5042/2026; PL 3479/2026
-Duda Salabert,PSOL,MG,Carol Dartora,PT,PR,4,1,sim,PEC 13/2026; PL 1006/2026; PL 1440/2026
-Erika Hilton,PSOL,SP,Carol Dartora,PT,PR,4,1,sim,PEC 13/2026; PL 1157/2026; PL 1440/2026
-Dilvanda Faro,PT,PA,Enfermeira Rejane,PCdoB,RJ,4,0,sim,PEC 13/2026; PL 5042/2026; PL 3479/2026
-Ivoneide Caetano,PT,BA,Enfermeira Rejane,PCdoB,RJ,4,0,sim,PEC 13/2026; PL 5042/2026; PL 3479/2026
-Carol Dartora,PT,PR,Enfermeira Rejane,PCdoB,RJ,4,0,sim,PEC 13/2026; PL 5042/2026; PL 3479/2026
+Fernanda Melchionna,PSOL,RS,Enfermeira Rejane,PCdoB,RJ,4,0,sim,PEC 13/2026; PLP 307/2026; PL 2478/2026
 Laura Carneiro,PSD,RJ,Renata Abreu,PODE,SP,3,1,sim,PL 1424/2026; PL 1307/2026; PL 2478/2026
 Laura Carneiro,PSD,RJ,Greyce Elias,PL,MG,3,0,sim,PL 1424/2026; PEC 15/2026; PEC 16/2026
 Geovania de Sá,REPUBLICANOS,SC,Adriana Ventura,NOVO,SP,3,0,sim,PL 1424/2026; PEC 8/2026; PEC 9/2026
@@ -658,15 +806,9 @@ Clarissa Tércio,PP,PE,Roberta Roma,PL,BA,3,0,sim,PEC 8/2026; PEC 9/2026; PEC 3/
 Benedita da Silva,PT,RJ,Elcione Barbalho,MDB,PA,3,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
 Benedita da Silva,PT,RJ,Daniela do Waguinho,REPUBLICANOS,RJ,3,0,sim,PL 805/2026; PLP 41/2026; PL 2478/2026
 Alice Portugal,PCdoB,BA,Elcione Barbalho,MDB,PA,3,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Alice Portugal,PCdoB,BA,Luiza Erundina,PSOL,SP,3,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
 Alice Portugal,PCdoB,BA,Laura Carneiro,PSD,RJ,3,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Alice Portugal,PCdoB,BA,Talíria Petrone,PSOL,RJ,3,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
 Alice Portugal,PCdoB,BA,Tabata Amaral,PSB,SP,3,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Alice Portugal,PCdoB,BA,Sâmia Bomfim,PSOL,SP,3,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Alice Portugal,PCdoB,BA,Duda Salabert,PSOL,MG,3,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Alice Portugal,PCdoB,BA,Erika Hilton,PSOL,SP,3,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
 Alice Portugal,PCdoB,BA,Maria Arraes,PSB,PE,3,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Alice Portugal,PCdoB,BA,Professora Luciene Cavalcante,PSOL,SP,3,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
 Elcione Barbalho,MDB,PA,Luiza Erundina,PSOL,SP,3,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
 Elcione Barbalho,MDB,PA,Natália Bonavides,PT,RN,3,1,sim,PL 805/2026; PEC 13/2026; PL 1307/2026
 Elcione Barbalho,MDB,PA,Talíria Petrone,PSOL,RJ,3,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
@@ -681,11 +823,7 @@ Elcione Barbalho,MDB,PA,Dandara,PT,MG,3,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2
 Elcione Barbalho,MDB,PA,Juliana Cardoso,PT,SP,3,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
 Elcione Barbalho,MDB,PA,Erika Hilton,PSOL,SP,3,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
 Elcione Barbalho,MDB,PA,Maria Arraes,PSB,PE,3,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Luiza Erundina,PSOL,SP,Jandira Feghali,PCdoB,RJ,3,0,sim,PL 805/2026; PEC 13/2026; PL 2478/2026
-Luiza Erundina,PSOL,SP,Natália Bonavides,PT,RN,3,0,sim,PL 805/2026; PEC 13/2026; PL 1808/2026
 Luiza Erundina,PSOL,SP,Daniela do Waguinho,REPUBLICANOS,RJ,3,0,sim,PL 805/2026; PLP 41/2026; PL 2478/2026
-Jandira Feghali,PCdoB,RJ,Sâmia Bomfim,PSOL,SP,3,0,sim,PL 805/2026; PEC 13/2026; PL 2478/2026
-Jandira Feghali,PCdoB,RJ,Erika Hilton,PSOL,SP,3,0,sim,PL 805/2026; PEC 13/2026; PL 2478/2026
 Jandira Feghali,PCdoB,RJ,Maria Arraes,PSB,PE,3,0,sim,PL 805/2026; PEC 13/2026; PL 2478/2026
 Jandira Feghali,PCdoB,RJ,Elisangela Araujo,PT,BA,3,0,sim,PL 805/2026; PL 1138/2026; PL 1042/2026
 Laura Carneiro,PSD,RJ,Luizianne Lins,REDE,CE,3,0,sim,PL 805/2026; PL 1006/2026; PL 1042/2026
@@ -714,26 +852,17 @@ Daniela do Waguinho,REPUBLICANOS,RJ,Duda Salabert,PSOL,MG,3,0,sim,PL 805/2026; P
 Daniela do Waguinho,REPUBLICANOS,RJ,Dandara,PT,MG,3,0,sim,PL 805/2026; PLP 41/2026; PL 2478/2026
 Daniela do Waguinho,REPUBLICANOS,RJ,Erika Hilton,PSOL,SP,3,0,sim,PL 805/2026; PLP 41/2026; PL 2478/2026
 Daniela do Waguinho,REPUBLICANOS,RJ,Maria Arraes,PSB,PE,3,0,sim,PL 805/2026; PLP 41/2026; PL 2478/2026
-Talíria Petrone,PSOL,RJ,Professora Luciene Cavalcante,PSOL,SP,3,0,não,PL 805/2026; PLP 41/2026; PEC 13/2026
 Tabata Amaral,PSB,SP,Lenir de Assis,PT,PR,3,0,sim,PL 805/2026; PL 1107/2026; PL 1042/2026
-Sâmia Bomfim,PSOL,SP,Professora Luciene Cavalcante,PSOL,SP,3,0,não,PL 805/2026; PLP 41/2026; PEC 13/2026
 Jack Rocha,PT,ES,Lenir de Assis,PT,PR,3,0,não,PL 805/2026; PL 1138/2026; PL 1107/2026
-Camila Jara,PT,MS,Erika Hilton,PSOL,SP,3,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
 Camila Jara,PT,MS,Maria Arraes,PSB,PE,3,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
 Daiana Santos,PCdoB,RS,Elisangela Araujo,PT,BA,3,0,sim,PL 805/2026; PL 1138/2026; PL 1042/2026
-Duda Salabert,PSOL,MG,Ana Pimentel,PT,MG,3,0,sim,PL 805/2026; PEC 13/2026; PL 2478/2026
-Duda Salabert,PSOL,MG,Professora Luciene Cavalcante,PSOL,SP,3,0,não,PL 805/2026; PLP 41/2026; PEC 13/2026
 Ana Pimentel,PT,MG,Maria Arraes,PSB,PE,3,0,sim,PL 805/2026; PEC 13/2026; PL 2478/2026
-Ana Pimentel,PT,MG,Professora Luciene Cavalcante,PSOL,SP,3,0,sim,PL 805/2026; PEC 13/2026; PL 1754/2026
 Juliana Cardoso,PT,SP,Maria Arraes,PSB,PE,3,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
-Erika Hilton,PSOL,SP,Professora Luciene Cavalcante,PSOL,SP,3,0,não,PL 805/2026; PLP 41/2026; PEC 13/2026
 Maria Arraes,PSB,PE,Professora Luciene Cavalcante,PSOL,SP,3,0,sim,PL 805/2026; PLP 41/2026; PEC 13/2026
 Amanda Gentil,PP,MA,Professora Luciene Cavalcante,PSOL,SP,3,1,sim,PL 805/2026; PL 1107/2026; PL 1307/2026
 Amanda Gentil,PP,MA,Gisela Simona,UNIÃO,MT,3,1,sim,PL 805/2026; PEC 3/2026; PL 1307/2026
-Benedita da Silva,PT,RJ,Professora Marcivania,PCdoB,AP,3,0,sim,PLP 41/2026; PL 1138/2026; PEC 13/2026
 Elcione Barbalho,MDB,PA,Ana Paula Leão,PP,MG,3,0,sim,PLP 41/2026; PEC 13/2026; PEC 16/2026
 Luiza Erundina,PSOL,SP,Lídice da Mata,PSB,BA,3,0,sim,PLP 41/2026; PEC 13/2026; PL 2478/2026
-Luiza Erundina,PSOL,SP,Enfermeira Rejane,PCdoB,RJ,3,0,sim,PLP 41/2026; PEC 13/2026; PL 2478/2026
 Laura Carneiro,PSD,RJ,Célia Xakriabá,PSOL,MG,3,0,sim,PLP 41/2026; PEC 13/2026; PL 2478/2026
 Laura Carneiro,PSD,RJ,Enfermeira Rejane,PCdoB,RJ,3,0,sim,PLP 41/2026; PEC 13/2026; PL 2478/2026
 Ana Paula Leão,PP,MG,Daniela do Waguinho,REPUBLICANOS,RJ,3,0,sim,PLP 41/2026; PEC 3/2026; PEC 15/2026
@@ -745,65 +874,28 @@ Lídice da Mata,PSB,BA,Duda Salabert,PSOL,MG,3,0,sim,PLP 41/2026; PEC 13/2026; P
 Lídice da Mata,PSB,BA,Juliana Cardoso,PT,SP,3,0,sim,PLP 41/2026; PEC 13/2026; PL 1042/2026
 Lídice da Mata,PSB,BA,Erika Hilton,PSOL,SP,3,0,sim,PLP 41/2026; PEC 13/2026; PL 2478/2026
 Lídice da Mata,PSB,BA,Enfermeira Rejane,PCdoB,RJ,3,0,sim,PLP 41/2026; PEC 13/2026; PL 2478/2026
-Professora Marcivania,PCdoB,AP,Jack Rocha,PT,ES,3,0,sim,PLP 41/2026; PL 1138/2026; PEC 13/2026
-Professora Marcivania,PCdoB,AP,Camila Jara,PT,MS,3,0,sim,PLP 41/2026; PL 1138/2026; PEC 13/2026
-Professora Marcivania,PCdoB,AP,Denise Pessôa,PT,RS,3,0,sim,PLP 41/2026; PL 1138/2026; PEC 13/2026
-Professora Marcivania,PCdoB,AP,Dandara,PT,MG,3,0,sim,PLP 41/2026; PL 1138/2026; PEC 13/2026
-Professora Marcivania,PCdoB,AP,Juliana Cardoso,PT,SP,3,0,sim,PLP 41/2026; PL 1138/2026; PEC 13/2026
-Professora Marcivania,PCdoB,AP,Enfermeira Rejane,PCdoB,RJ,3,1,não,PLP 41/2026; PEC 13/2026; PL 5072/2026
-Talíria Petrone,PSOL,RJ,Enfermeira Rejane,PCdoB,RJ,3,0,sim,PLP 41/2026; PEC 13/2026; PL 2478/2026
 Tabata Amaral,PSB,SP,Célia Xakriabá,PSOL,MG,3,0,sim,PLP 41/2026; PEC 13/2026; PL 2478/2026
 Tabata Amaral,PSB,SP,Enfermeira Rejane,PCdoB,RJ,3,0,sim,PLP 41/2026; PEC 13/2026; PL 2478/2026
-Sâmia Bomfim,PSOL,SP,Enfermeira Rejane,PCdoB,RJ,3,0,sim,PLP 41/2026; PEC 13/2026; PL 2478/2026
-Célia Xakriabá,PSOL,MG,Jack Rocha,PT,ES,3,0,sim,PLP 41/2026; PEC 13/2026; PL 2478/2026
-Célia Xakriabá,PSOL,MG,Camila Jara,PT,MS,3,0,sim,PLP 41/2026; PEC 13/2026; PL 1537/2026
 Célia Xakriabá,PSOL,MG,Maria Arraes,PSB,PE,3,0,sim,PLP 41/2026; PEC 13/2026; PL 2478/2026
-Célia Xakriabá,PSOL,MG,Enfermeira Rejane,PCdoB,RJ,3,0,sim,PLP 41/2026; PEC 13/2026; PL 2478/2026
-Duda Salabert,PSOL,MG,Enfermeira Rejane,PCdoB,RJ,3,0,sim,PLP 41/2026; PEC 13/2026; PL 2478/2026
 Maria Arraes,PSB,PE,Enfermeira Rejane,PCdoB,RJ,3,0,sim,PLP 41/2026; PEC 13/2026; PL 2478/2026
-Alice Portugal,PCdoB,BA,Maria do Rosário,PT,RS,3,0,sim,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Alice Portugal,PCdoB,BA,Erika Kokay,PT,DF,3,0,sim,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Alice Portugal,PCdoB,BA,Ana Paula Lima,PT,SC,3,0,sim,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Alice Portugal,PCdoB,BA,Delegada Adriana Accorsi,PT,GO,3,0,sim,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Alice Portugal,PCdoB,BA,Dilvanda Faro,PT,PA,3,0,sim,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Alice Portugal,PCdoB,BA,Ivoneide Caetano,PT,BA,3,0,sim,PL 1138/2026; PEC 13/2026; PL 5042/2026
-Alice Portugal,PCdoB,BA,Carol Dartora,PT,PR,3,0,sim,PL 1138/2026; PEC 13/2026; PL 5042/2026
+Professora Luciene Cavalcante,PSOL,SP,Enfermeira Rejane,PCdoB,RJ,3,0,sim,PLP 41/2026; PEC 13/2026; PLP 307/2026
 Maria do Rosário,PT,RS,Elisangela Araujo,PT,BA,3,0,não,PL 1138/2026; PL 1042/2026; PL 1537/2026
-Jandira Feghali,PCdoB,RJ,Professora Marcivania,PCdoB,AP,3,1,não,PL 1138/2026; PEC 13/2026; PL 5072/2026
 Erika Kokay,PT,DF,Luizianne Lins,REDE,CE,3,0,sim,PL 1138/2026; PL 1006/2026; PL 1537/2026
 Dilvanda Faro,PT,PA,Lenir de Assis,PT,PR,3,0,não,PL 1138/2026; PL 965/2026; PL 1042/2026
 Carol Dartora,PT,PR,Elisangela Araujo,PT,BA,3,0,não,PL 1138/2026; PL 1042/2026; PL 1537/2026
 Maria do Rosário,PT,RS,Tabata Amaral,PSB,SP,3,0,sim,PEC 13/2026; PL 1107/2026; PL 1042/2026
-Maria do Rosário,PT,RS,Sâmia Bomfim,PSOL,SP,3,0,sim,PEC 13/2026; PL 1537/2026; PL 2054/2026
-Maria do Rosário,PT,RS,Célia Xakriabá,PSOL,MG,3,0,sim,PEC 13/2026; PL 1537/2026; PL 2054/2026
-Maria do Rosário,PT,RS,Duda Salabert,PSOL,MG,3,0,sim,PEC 13/2026; PL 1006/2026; PL 2054/2026
-Luiza Erundina,PSOL,SP,Ana Paula Lima,PT,SC,3,0,sim,PEC 13/2026; PL 1808/2026; PL 2478/2026
-Luiza Erundina,PSOL,SP,Sônia Guajajara,PSOL,SP,3,1,não,PEC 13/2026; PL 2478/2026; PL 2080/2026
 Jandira Feghali,PCdoB,RJ,Lídice da Mata,PSB,BA,3,0,sim,PEC 13/2026; PL 2478/2026; PL 1042/2026
 Laura Carneiro,PSD,RJ,Luisa Canziani,UNIÃO,PR,3,0,sim,PEC 13/2026; PEC 15/2026; PEC 16/2026
 Laura Carneiro,PSD,RJ,Delegada Katarina,PSD,SE,3,0,não,PEC 13/2026; PEC 15/2026; PL 1006/2026
 Socorro Neri,PP,AC,Ana Paula Lima,PT,SC,3,1,sim,PEC 13/2026; PL 1307/2026; PL 2478/2026
+Gleisi Hoffmann,PT,PR,Daiana Santos,PCdoB,RS,3,0,sim,PEC 13/2026; PLP 307/2026; PL 1853/2026
 Lídice da Mata,PSB,BA,Fernanda Melchionna,PSOL,RS,3,0,sim,PEC 13/2026; PL 2478/2026; PL 1042/2026
 Lídice da Mata,PSB,BA,Ana Paula Lima,PT,SC,3,0,sim,PEC 13/2026; PL 2478/2026; PL 4784/2026
-Erika Kokay,PT,DF,Fernanda Melchionna,PSOL,RS,3,0,sim,PEC 13/2026; PL 1006/2026; PL 1853/2026
-Fernanda Melchionna,PSOL,RS,Delegada Adriana Accorsi,PT,GO,3,0,sim,PEC 13/2026; PL 1853/2026; PL 2054/2026
-Fernanda Melchionna,PSOL,RS,Sônia Guajajara,PSOL,SP,3,1,não,PEC 13/2026; PL 2478/2026; PL 2080/2026
-Fernanda Melchionna,PSOL,RS,Erika Hilton,PSOL,SP,3,0,não,PEC 13/2026; PL 2478/2026; PL 2054/2026
-Fernanda Melchionna,PSOL,RS,Dilvanda Faro,PT,PA,3,0,sim,PEC 13/2026; PL 1853/2026; PL 1042/2026
-Fernanda Melchionna,PSOL,RS,Ivoneide Caetano,PT,BA,3,0,sim,PEC 13/2026; PL 1006/2026; PL 1853/2026
-Fernanda Melchionna,PSOL,RS,Professora Luciene Cavalcante,PSOL,SP,3,1,não,PEC 13/2026; PL 1107/2026; PL 985/2026
-Talíria Petrone,PSOL,RJ,Ana Paula Lima,PT,SC,3,0,sim,PEC 13/2026; PL 1006/2026; PL 2478/2026
-Talíria Petrone,PSOL,RJ,Sônia Guajajara,PSOL,SP,3,1,não,PEC 13/2026; PL 2478/2026; PL 2080/2026
 Tabata Amaral,PSB,SP,Ana Paula Lima,PT,SC,3,0,sim,PEC 13/2026; PL 1107/2026; PL 2478/2026
 Tabata Amaral,PSB,SP,Carol Dartora,PT,PR,3,0,sim,PEC 13/2026; PL 1107/2026; PL 1042/2026
-Sâmia Bomfim,PSOL,SP,Sônia Guajajara,PSOL,SP,3,1,não,PEC 13/2026; PL 2478/2026; PL 2080/2026
-Célia Xakriabá,PSOL,MG,Ana Pimentel,PT,MG,3,0,sim,PEC 13/2026; PL 2478/2026; PL 1537/2026
-Célia Xakriabá,PSOL,MG,Sônia Guajajara,PSOL,SP,3,1,não,PEC 13/2026; PL 2478/2026; PL 1669/2026
-Célia Xakriabá,PSOL,MG,Carol Dartora,PT,PR,3,0,sim,PEC 13/2026; PL 1537/2026; PL 2054/2026
 Camila Jara,PT,MS,Delegada Katarina,PSD,SE,3,0,sim,PEC 13/2026; PEC 15/2026; PL 1006/2026
-Ana Paula Lima,PT,SC,Duda Salabert,PSOL,MG,3,0,sim,PEC 13/2026; PL 1006/2026; PL 2478/2026
-Duda Salabert,PSOL,MG,Sônia Guajajara,PSOL,SP,3,1,não,PEC 13/2026; PL 2478/2026; PL 2080/2026
-Carol Dartora,PT,PR,Professora Luciene Cavalcante,PSOL,SP,3,0,sim,PEC 13/2026; PL 1107/2026; PL 1754/2026
+Daiana Santos,PCdoB,RS,Sônia Guajajara,PSOL,SP,3,0,sim,PEC 13/2026; PLP 307/2026; PL 2478/2026
+Sônia Guajajara,PSOL,SP,Enfermeira Rejane,PCdoB,RJ,3,0,sim,PEC 13/2026; PLP 307/2026; PL 2478/2026
 Flávia Morais,MDB,GO,Luisa Canziani,UNIÃO,PR,3,0,sim,PEC 3/2026; PEC 15/2026; PEC 16/2026
 Flávia Morais,MDB,GO,Any Ortiz,PP,RS,3,0,sim,PEC 3/2026; PEC 15/2026; PEC 16/2026
 Flávia Morais,MDB,GO,Simone Marquetto,PP,SP,3,0,sim,PEC 3/2026; PEC 15/2026; PEC 16/2026
@@ -1008,14 +1100,12 @@ Professora Luciene Cavalcante,PSOL,SP,Lenir de Assis,PT,PR,2,0,sim,PL 805/2026; 
 Benedita da Silva,PT,RJ,Ana Paula Leão,PP,MG,2,0,sim,PLP 41/2026; PEC 13/2026
 Alice Portugal,PCdoB,BA,Ana Paula Leão,PP,MG,2,0,sim,PLP 41/2026; PEC 13/2026
 Alice Portugal,PCdoB,BA,Lídice da Mata,PSB,BA,2,0,sim,PLP 41/2026; PEC 13/2026
-Alice Portugal,PCdoB,BA,Célia Xakriabá,PSOL,MG,2,0,sim,PLP 41/2026; PEC 13/2026
 Elcione Barbalho,MDB,PA,Lídice da Mata,PSB,BA,2,0,sim,PLP 41/2026; PEC 13/2026
 Elcione Barbalho,MDB,PA,Renilce Nicodemos,MDB,PA,2,0,não,PLP 41/2026; PEC 16/2026
 Elcione Barbalho,MDB,PA,Professora Marcivania,PCdoB,AP,2,0,sim,PLP 41/2026; PEC 13/2026
 Elcione Barbalho,MDB,PA,Célia Xakriabá,PSOL,MG,2,0,sim,PLP 41/2026; PEC 13/2026
 Elcione Barbalho,MDB,PA,Enfermeira Rejane,PCdoB,RJ,2,0,sim,PLP 41/2026; PEC 13/2026
 Luiza Erundina,PSOL,SP,Ana Paula Leão,PP,MG,2,0,sim,PLP 41/2026; PEC 13/2026
-Luiza Erundina,PSOL,SP,Professora Marcivania,PCdoB,AP,2,0,sim,PLP 41/2026; PEC 13/2026
 Laura Carneiro,PSD,RJ,Renilce Nicodemos,MDB,PA,2,0,sim,PLP 41/2026; PEC 16/2026
 Laura Carneiro,PSD,RJ,Professora Marcivania,PCdoB,AP,2,0,sim,PLP 41/2026; PEC 13/2026
 Ana Paula Leão,PP,MG,Lídice da Mata,PSB,BA,2,0,sim,PLP 41/2026; PEC 13/2026
@@ -1041,30 +1131,13 @@ Lídice da Mata,PSB,BA,Daniela do Waguinho,REPUBLICANOS,RJ,2,0,sim,PLP 41/2026; 
 Lídice da Mata,PSB,BA,Professora Luciene Cavalcante,PSOL,SP,2,0,sim,PLP 41/2026; PEC 13/2026
 Renilce Nicodemos,MDB,PA,Flávia Morais,MDB,GO,2,0,não,PLP 41/2026; PEC 16/2026
 Flávia Morais,MDB,GO,Ely Santos,REPUBLICANOS,SP,2,0,sim,PLP 41/2026; PEC 3/2026
-Professora Marcivania,PCdoB,AP,Talíria Petrone,PSOL,RJ,2,0,sim,PLP 41/2026; PEC 13/2026
 Professora Marcivania,PCdoB,AP,Tabata Amaral,PSB,SP,2,0,sim,PLP 41/2026; PEC 13/2026
-Professora Marcivania,PCdoB,AP,Sâmia Bomfim,PSOL,SP,2,0,sim,PLP 41/2026; PEC 13/2026
-Professora Marcivania,PCdoB,AP,Célia Xakriabá,PSOL,MG,2,0,sim,PLP 41/2026; PEC 13/2026
-Professora Marcivania,PCdoB,AP,Duda Salabert,PSOL,MG,2,0,sim,PLP 41/2026; PEC 13/2026
-Professora Marcivania,PCdoB,AP,Erika Hilton,PSOL,SP,2,0,sim,PLP 41/2026; PEC 13/2026
 Professora Marcivania,PCdoB,AP,Maria Arraes,PSB,PE,2,0,sim,PLP 41/2026; PEC 13/2026
-Professora Marcivania,PCdoB,AP,Professora Luciene Cavalcante,PSOL,SP,2,0,sim,PLP 41/2026; PEC 13/2026
 Daniela do Waguinho,REPUBLICANOS,RJ,Célia Xakriabá,PSOL,MG,2,0,sim,PLP 41/2026; PL 2478/2026
 Daniela do Waguinho,REPUBLICANOS,RJ,Ely Santos,REPUBLICANOS,SP,2,0,não,PLP 41/2026; PEC 3/2026
 Daniela do Waguinho,REPUBLICANOS,RJ,Enfermeira Rejane,PCdoB,RJ,2,0,sim,PLP 41/2026; PL 2478/2026
-Célia Xakriabá,PSOL,MG,Professora Luciene Cavalcante,PSOL,SP,2,0,não,PLP 41/2026; PEC 13/2026
-Professora Luciene Cavalcante,PSOL,SP,Enfermeira Rejane,PCdoB,RJ,2,0,sim,PLP 41/2026; PEC 13/2026
-Maria do Rosário,PT,RS,Professora Marcivania,PCdoB,AP,2,0,sim,PL 1138/2026; PEC 13/2026
-Erika Kokay,PT,DF,Professora Marcivania,PCdoB,AP,2,0,sim,PL 1138/2026; PEC 13/2026
 Erika Kokay,PT,DF,Elisangela Araujo,PT,BA,2,0,não,PL 1138/2026; PL 1537/2026
 Erika Kokay,PT,DF,Lenir de Assis,PT,PR,2,0,não,PL 1138/2026; PL 1537/2026
-Professora Marcivania,PCdoB,AP,Natália Bonavides,PT,RN,2,0,sim,PL 1138/2026; PEC 13/2026
-Professora Marcivania,PCdoB,AP,Ana Paula Lima,PT,SC,2,0,sim,PL 1138/2026; PEC 13/2026
-Professora Marcivania,PCdoB,AP,Delegada Adriana Accorsi,PT,GO,2,0,sim,PL 1138/2026; PEC 13/2026
-Professora Marcivania,PCdoB,AP,Ana Pimentel,PT,MG,2,0,sim,PL 1138/2026; PEC 13/2026
-Professora Marcivania,PCdoB,AP,Dilvanda Faro,PT,PA,2,0,sim,PL 1138/2026; PEC 13/2026
-Professora Marcivania,PCdoB,AP,Ivoneide Caetano,PT,BA,2,0,sim,PL 1138/2026; PEC 13/2026
-Professora Marcivania,PCdoB,AP,Carol Dartora,PT,PR,2,0,sim,PL 1138/2026; PEC 13/2026
 Luizianne Lins,REDE,CE,Ana Paula Lima,PT,SC,2,0,sim,PL 1138/2026; PL 1006/2026
 Luizianne Lins,REDE,CE,Delegada Adriana Accorsi,PT,GO,2,0,sim,PL 1138/2026; PL 2054/2026
 Luizianne Lins,REDE,CE,Dilvanda Faro,PT,PA,2,0,sim,PL 1138/2026; PL 1042/2026
@@ -1075,31 +1148,19 @@ Ivoneide Caetano,PT,BA,Elisangela Araujo,PT,BA,2,0,não,PL 1138/2026; PL 1008/20
 Benedita da Silva,PT,RJ,Socorro Neri,PP,AC,2,0,sim,PEC 13/2026; PL 2478/2026
 Benedita da Silva,PT,RJ,Delegada Katarina,PSD,SE,2,0,sim,PEC 13/2026; PL 1006/2026
 Benedita da Silva,PT,RJ,Marina Silva,REDE,SP,2,0,sim,PEC 13/2026; PL 2478/2026
-Benedita da Silva,PT,RJ,Sônia Guajajara,PSOL,SP,2,0,sim,PEC 13/2026; PL 2478/2026
-Alice Portugal,PCdoB,BA,Gleisi Hoffmann,PT,PR,2,0,sim,PEC 13/2026; PL 5042/2026
 Elcione Barbalho,MDB,PA,Maria do Rosário,PT,RS,2,1,sim,PEC 13/2026; PL 1307/2026
 Elcione Barbalho,MDB,PA,Socorro Neri,PP,AC,2,1,sim,PEC 13/2026; PL 1307/2026
 Elcione Barbalho,MDB,PA,Antônia Lúcia,MDB,AC,2,0,não,PEC 13/2026; PEC 16/2026
 Elcione Barbalho,MDB,PA,Luisa Canziani,UNIÃO,PR,2,0,sim,PEC 13/2026; PEC 16/2026
 Elcione Barbalho,MDB,PA,Ana Paula Lima,PT,SC,2,1,sim,PEC 13/2026; PL 1307/2026
-Maria do Rosário,PT,RS,Luiza Erundina,PSOL,SP,2,0,sim,PEC 13/2026; PL 1808/2026
 Maria do Rosário,PT,RS,Socorro Neri,PP,AC,2,1,sim,PEC 13/2026; PL 1307/2026
 Maria do Rosário,PT,RS,Lídice da Mata,PSB,BA,2,0,sim,PEC 13/2026; PL 1042/2026
 Maria do Rosário,PT,RS,Delegada Katarina,PSD,SE,2,0,sim,PEC 13/2026; PL 1006/2026
-Maria do Rosário,PT,RS,Erika Hilton,PSOL,SP,2,0,sim,PEC 13/2026; PL 2054/2026
 Luiza Erundina,PSOL,SP,Socorro Neri,PP,AC,2,0,sim,PEC 13/2026; PL 2478/2026
-Luiza Erundina,PSOL,SP,Gleisi Hoffmann,PT,PR,2,0,sim,PEC 13/2026; PL 1808/2026
-Luiza Erundina,PSOL,SP,Erika Kokay,PT,DF,2,0,sim,PEC 13/2026; PL 1808/2026
-Luiza Erundina,PSOL,SP,Delegada Adriana Accorsi,PT,GO,2,0,sim,PEC 13/2026; PL 1808/2026
 Luiza Erundina,PSOL,SP,Marina Silva,REDE,SP,2,0,sim,PEC 13/2026; PL 2478/2026
-Luiza Erundina,PSOL,SP,Dilvanda Faro,PT,PA,2,0,sim,PEC 13/2026; PL 1808/2026
-Luiza Erundina,PSOL,SP,Ivoneide Caetano,PT,BA,2,0,sim,PEC 13/2026; PL 1808/2026
-Luiza Erundina,PSOL,SP,Carol Dartora,PT,PR,2,0,sim,PEC 13/2026; PL 1808/2026
 Jandira Feghali,PCdoB,RJ,Socorro Neri,PP,AC,2,0,sim,PEC 13/2026; PL 2478/2026
-Jandira Feghali,PCdoB,RJ,Célia Xakriabá,PSOL,MG,2,0,sim,PEC 13/2026; PL 2478/2026
 Jandira Feghali,PCdoB,RJ,Delegada Katarina,PSD,SE,2,0,sim,PEC 13/2026; PL 1006/2026
 Jandira Feghali,PCdoB,RJ,Marina Silva,REDE,SP,2,0,sim,PEC 13/2026; PL 2478/2026
-Jandira Feghali,PCdoB,RJ,Sônia Guajajara,PSOL,SP,2,0,sim,PEC 13/2026; PL 2478/2026
 Laura Carneiro,PSD,RJ,Antônia Lúcia,MDB,AC,2,0,sim,PEC 13/2026; PEC 16/2026
 Laura Carneiro,PSD,RJ,Erika Kokay,PT,DF,2,0,sim,PEC 13/2026; PL 1006/2026
 Laura Carneiro,PSD,RJ,Soraya Santos,PL,RJ,2,0,sim,PEC 13/2026; PEC 15/2026
@@ -1130,9 +1191,6 @@ Socorro Neri,PP,AC,Maria Arraes,PSB,PE,2,0,sim,PEC 13/2026; PL 2478/2026
 Socorro Neri,PP,AC,Rogéria Santos,REPUBLICANOS,BA,2,0,sim,PEC 13/2026; PEC 3/2026
 Socorro Neri,PP,AC,Professora Luciene Cavalcante,PSOL,SP,2,1,sim,PEC 13/2026; PL 1307/2026
 Socorro Neri,PP,AC,Enfermeira Rejane,PCdoB,RJ,2,0,sim,PEC 13/2026; PL 2478/2026
-Gleisi Hoffmann,PT,PR,Fernanda Melchionna,PSOL,RS,2,0,sim,PEC 13/2026; PL 1853/2026
-Gleisi Hoffmann,PT,PR,Daiana Santos,PCdoB,RS,2,0,sim,PEC 13/2026; PL 1853/2026
-Gleisi Hoffmann,PT,PR,Professora Luciene Cavalcante,PSOL,SP,2,0,sim,PEC 13/2026; PL 1754/2026
 Ana Paula Leão,PP,MG,Antônia Lúcia,MDB,AC,2,0,sim,PEC 13/2026; PEC 16/2026
 Ana Paula Leão,PP,MG,Delegada Katarina,PSD,SE,2,0,sim,PEC 13/2026; PEC 15/2026
 Ana Paula Leão,PP,MG,Nely Aquino,PODE,MG,2,0,sim,PEC 13/2026; PEC 15/2026
@@ -1145,12 +1203,7 @@ Lídice da Mata,PSB,BA,Marina Silva,REDE,SP,2,0,sim,PEC 13/2026; PL 2478/2026
 Lídice da Mata,PSB,BA,Sônia Guajajara,PSOL,SP,2,0,sim,PEC 13/2026; PL 2478/2026
 Lídice da Mata,PSB,BA,Dilvanda Faro,PT,PA,2,0,sim,PEC 13/2026; PL 1042/2026
 Lídice da Mata,PSB,BA,Carol Dartora,PT,PR,2,0,sim,PEC 13/2026; PL 1042/2026
-Erika Kokay,PT,DF,Talíria Petrone,PSOL,RJ,2,0,sim,PEC 13/2026; PL 1006/2026
-Erika Kokay,PT,DF,Sâmia Bomfim,PSOL,SP,2,0,sim,PEC 13/2026; PL 1537/2026
-Erika Kokay,PT,DF,Célia Xakriabá,PSOL,MG,2,0,sim,PEC 13/2026; PL 1537/2026
 Erika Kokay,PT,DF,Delegada Katarina,PSD,SE,2,0,sim,PEC 13/2026; PL 1006/2026
-Erika Kokay,PT,DF,Duda Salabert,PSOL,MG,2,0,sim,PEC 13/2026; PL 1006/2026
-Erika Kokay,PT,DF,Professora Luciene Cavalcante,PSOL,SP,2,0,sim,PEC 13/2026; PL 1754/2026
 Soraya Santos,PL,RJ,Camila Jara,PT,MS,2,0,sim,PEC 13/2026; PEC 15/2026
 Soraya Santos,PL,RJ,Delegada Katarina,PSD,SE,2,0,sim,PEC 13/2026; PEC 15/2026
 Soraya Santos,PL,RJ,Nely Aquino,PODE,MG,2,0,sim,PEC 13/2026; PEC 15/2026
@@ -1158,41 +1211,27 @@ Soraya Santos,PL,RJ,Rogéria Santos,REPUBLICANOS,BA,2,1,sim,PEC 13/2026; PL 3268
 Fernanda Melchionna,PSOL,RS,Delegada Katarina,PSD,SE,2,0,sim,PEC 13/2026; PL 1006/2026
 Fernanda Melchionna,PSOL,RS,Marina Silva,REDE,SP,2,0,sim,PEC 13/2026; PL 2478/2026
 Fernanda Melchionna,PSOL,RS,Maria Arraes,PSB,PE,2,0,sim,PEC 13/2026; PL 2478/2026
-Fernanda Melchionna,PSOL,RS,Enfermeira Rejane,PCdoB,RJ,2,0,sim,PEC 13/2026; PL 2478/2026
 Luisa Canziani,UNIÃO,PR,Camila Jara,PT,MS,2,0,sim,PEC 13/2026; PEC 15/2026
 Luisa Canziani,UNIÃO,PR,Delegada Katarina,PSD,SE,2,0,sim,PEC 13/2026; PEC 15/2026
 Luisa Canziani,UNIÃO,PR,Nely Aquino,PODE,MG,2,0,sim,PEC 13/2026; PEC 15/2026
 Luisa Canziani,UNIÃO,PR,Rogéria Santos,REPUBLICANOS,BA,2,0,sim,PEC 13/2026; PEC 3/2026
-Natália Bonavides,PT,RN,Célia Xakriabá,PSOL,MG,2,0,sim,PEC 13/2026; PL 2054/2026
 Natália Bonavides,PT,RN,Delegada Katarina,PSD,SE,2,0,sim,PEC 13/2026; PL 1006/2026
 Talíria Petrone,PSOL,RJ,Delegada Katarina,PSD,SE,2,0,sim,PEC 13/2026; PL 1006/2026
-Talíria Petrone,PSOL,RJ,Delegada Adriana Accorsi,PT,GO,2,0,sim,PEC 13/2026; PL 2054/2026
 Talíria Petrone,PSOL,RJ,Marina Silva,REDE,SP,2,0,sim,PEC 13/2026; PL 2478/2026
-Talíria Petrone,PSOL,RJ,Dilvanda Faro,PT,PA,2,0,sim,PEC 13/2026; PL 1042/2026
-Talíria Petrone,PSOL,RJ,Ivoneide Caetano,PT,BA,2,0,sim,PEC 13/2026; PL 1006/2026
 Tabata Amaral,PSB,SP,Marina Silva,REDE,SP,2,0,sim,PEC 13/2026; PL 2478/2026
 Tabata Amaral,PSB,SP,Sônia Guajajara,PSOL,SP,2,0,sim,PEC 13/2026; PL 2478/2026
 Tabata Amaral,PSB,SP,Dilvanda Faro,PT,PA,2,0,sim,PEC 13/2026; PL 1042/2026
-Sâmia Bomfim,PSOL,SP,Ana Paula Lima,PT,SC,2,0,sim,PEC 13/2026; PL 2478/2026
-Sâmia Bomfim,PSOL,SP,Delegada Adriana Accorsi,PT,GO,2,0,sim,PEC 13/2026; PL 2054/2026
 Sâmia Bomfim,PSOL,SP,Marina Silva,REDE,SP,2,0,sim,PEC 13/2026; PL 2478/2026
-Célia Xakriabá,PSOL,MG,Ana Paula Lima,PT,SC,2,0,sim,PEC 13/2026; PL 2478/2026
-Célia Xakriabá,PSOL,MG,Delegada Adriana Accorsi,PT,GO,2,0,sim,PEC 13/2026; PL 2054/2026
 Célia Xakriabá,PSOL,MG,Marina Silva,REDE,SP,2,0,sim,PEC 13/2026; PL 2478/2026
 Jack Rocha,PT,ES,Delegada Katarina,PSD,SE,2,0,sim,PEC 13/2026; PL 1006/2026
 Jack Rocha,PT,ES,Marina Silva,REDE,SP,2,0,sim,PEC 13/2026; PL 2478/2026
-Jack Rocha,PT,ES,Sônia Guajajara,PSOL,SP,2,0,sim,PEC 13/2026; PL 2478/2026
 Camila Jara,PT,MS,Nely Aquino,PODE,MG,2,0,sim,PEC 13/2026; PEC 15/2026
 Denise Pessôa,PT,RS,Delegada Katarina,PSD,SE,2,0,sim,PEC 13/2026; PL 1006/2026
 Denise Pessôa,PT,RS,Marina Silva,REDE,SP,2,0,sim,PEC 13/2026; PL 2478/2026
-Denise Pessôa,PT,RS,Sônia Guajajara,PSOL,SP,2,0,sim,PEC 13/2026; PL 2478/2026
 Daiana Santos,PCdoB,RS,Delegada Katarina,PSD,SE,2,0,sim,PEC 13/2026; PL 1006/2026
 Daiana Santos,PCdoB,RS,Marina Silva,REDE,SP,2,0,sim,PEC 13/2026; PL 2478/2026
-Daiana Santos,PCdoB,RS,Sônia Guajajara,PSOL,SP,2,0,sim,PEC 13/2026; PL 2478/2026
 Ana Paula Lima,PT,SC,Delegada Katarina,PSD,SE,2,0,sim,PEC 13/2026; PL 1006/2026
 Ana Paula Lima,PT,SC,Marina Silva,REDE,SP,2,0,sim,PEC 13/2026; PL 2478/2026
-Ana Paula Lima,PT,SC,Sônia Guajajara,PSOL,SP,2,0,sim,PEC 13/2026; PL 2478/2026
-Ana Paula Lima,PT,SC,Erika Hilton,PSOL,SP,2,0,sim,PEC 13/2026; PL 2478/2026
 Ana Paula Lima,PT,SC,Maria Arraes,PSB,PE,2,0,sim,PEC 13/2026; PL 2478/2026
 Delegada Katarina,PSD,SE,Nely Aquino,PODE,MG,2,0,sim,PEC 13/2026; PEC 15/2026
 Delegada Katarina,PSD,SE,Duda Salabert,PSOL,MG,2,0,sim,PEC 13/2026; PL 1006/2026
@@ -1200,25 +1239,14 @@ Delegada Katarina,PSD,SE,Dandara,PT,MG,2,0,sim,PEC 13/2026; PL 1006/2026
 Delegada Katarina,PSD,SE,Juliana Cardoso,PT,SP,2,0,sim,PEC 13/2026; PL 1006/2026
 Delegada Katarina,PSD,SE,Ivoneide Caetano,PT,BA,2,0,sim,PEC 13/2026; PL 1006/2026
 Delegada Katarina,PSD,SE,Carol Dartora,PT,PR,2,0,sim,PEC 13/2026; PL 1006/2026
-Delegada Adriana Accorsi,PT,GO,Duda Salabert,PSOL,MG,2,0,sim,PEC 13/2026; PL 2054/2026
-Delegada Adriana Accorsi,PT,GO,Erika Hilton,PSOL,SP,2,0,sim,PEC 13/2026; PL 2054/2026
-Delegada Adriana Accorsi,PT,GO,Professora Luciene Cavalcante,PSOL,SP,2,0,sim,PEC 13/2026; PL 1754/2026
 Duda Salabert,PSOL,MG,Marina Silva,REDE,SP,2,0,sim,PEC 13/2026; PL 2478/2026
-Duda Salabert,PSOL,MG,Ivoneide Caetano,PT,BA,2,0,sim,PEC 13/2026; PL 1006/2026
 Dandara,PT,MG,Marina Silva,REDE,SP,2,0,sim,PEC 13/2026; PL 2478/2026
-Dandara,PT,MG,Sônia Guajajara,PSOL,SP,2,0,sim,PEC 13/2026; PL 2478/2026
 Ana Pimentel,PT,MG,Marina Silva,REDE,SP,2,0,sim,PEC 13/2026; PL 2478/2026
-Ana Pimentel,PT,MG,Sônia Guajajara,PSOL,SP,2,0,sim,PEC 13/2026; PL 2478/2026
 Marina Silva,REDE,SP,Sônia Guajajara,PSOL,SP,2,0,sim,PEC 13/2026; PL 2478/2026
 Marina Silva,REDE,SP,Erika Hilton,PSOL,SP,2,0,sim,PEC 13/2026; PL 2478/2026
 Marina Silva,REDE,SP,Maria Arraes,PSB,PE,2,0,sim,PEC 13/2026; PL 2478/2026
 Marina Silva,REDE,SP,Enfermeira Rejane,PCdoB,RJ,2,0,sim,PEC 13/2026; PL 2478/2026
-Juliana Cardoso,PT,SP,Sônia Guajajara,PSOL,SP,2,1,sim,PEC 13/2026; PL 1669/2026
-Sônia Guajajara,PSOL,SP,Erika Hilton,PSOL,SP,2,0,não,PEC 13/2026; PL 2478/2026
 Sônia Guajajara,PSOL,SP,Maria Arraes,PSB,PE,2,0,sim,PEC 13/2026; PL 2478/2026
-Sônia Guajajara,PSOL,SP,Enfermeira Rejane,PCdoB,RJ,2,0,sim,PEC 13/2026; PL 2478/2026
-Dilvanda Faro,PT,PA,Professora Luciene Cavalcante,PSOL,SP,2,0,sim,PEC 13/2026; PL 1754/2026
-Ivoneide Caetano,PT,BA,Professora Luciene Cavalcante,PSOL,SP,2,0,sim,PEC 13/2026; PL 1754/2026
 Socorro Neri,PP,AC,Flávia Morais,MDB,GO,2,1,sim,PEC 3/2026; PL 1307/2026
 Socorro Neri,PP,AC,Daniela do Waguinho,REPUBLICANOS,RJ,2,0,sim,PEC 3/2026; PL 2478/2026
 Socorro Neri,PP,AC,Carla Dickson,PL,RN,2,0,sim,PEC 3/2026; PL 2478/2026
@@ -1540,12 +1568,10 @@ Benedita da Silva,PT,RJ,Rogéria Santos,REPUBLICANOS,BA,1,0,sim,PEC 13/2026
 Alice Portugal,PCdoB,BA,Socorro Neri,PP,AC,1,0,sim,PEC 13/2026
 Alice Portugal,PCdoB,BA,Antônia Lúcia,MDB,AC,1,0,sim,PEC 13/2026
 Alice Portugal,PCdoB,BA,Soraya Santos,PL,RJ,1,0,sim,PEC 13/2026
-Alice Portugal,PCdoB,BA,Fernanda Melchionna,PSOL,RS,1,0,sim,PEC 13/2026
 Alice Portugal,PCdoB,BA,Luisa Canziani,UNIÃO,PR,1,0,sim,PEC 13/2026
 Alice Portugal,PCdoB,BA,Delegada Katarina,PSD,SE,1,0,sim,PEC 13/2026
 Alice Portugal,PCdoB,BA,Nely Aquino,PODE,MG,1,0,sim,PEC 13/2026
 Alice Portugal,PCdoB,BA,Marina Silva,REDE,SP,1,0,sim,PEC 13/2026
-Alice Portugal,PCdoB,BA,Sônia Guajajara,PSOL,SP,1,0,sim,PEC 13/2026
 Alice Portugal,PCdoB,BA,Rogéria Santos,REPUBLICANOS,BA,1,0,sim,PEC 13/2026
 Elcione Barbalho,MDB,PA,Gleisi Hoffmann,PT,PR,1,0,sim,PEC 13/2026
 Elcione Barbalho,MDB,PA,Erika Kokay,PT,DF,1,0,sim,PEC 13/2026
@@ -1566,7 +1592,6 @@ Maria do Rosário,PT,RS,Soraya Santos,PL,RJ,1,0,sim,PEC 13/2026
 Maria do Rosário,PT,RS,Luisa Canziani,UNIÃO,PR,1,0,sim,PEC 13/2026
 Maria do Rosário,PT,RS,Nely Aquino,PODE,MG,1,0,sim,PEC 13/2026
 Maria do Rosário,PT,RS,Marina Silva,REDE,SP,1,0,sim,PEC 13/2026
-Maria do Rosário,PT,RS,Sônia Guajajara,PSOL,SP,1,0,sim,PEC 13/2026
 Maria do Rosário,PT,RS,Maria Arraes,PSB,PE,1,0,sim,PEC 13/2026
 Maria do Rosário,PT,RS,Rogéria Santos,REPUBLICANOS,BA,1,0,sim,PEC 13/2026
 Luiza Erundina,PSOL,SP,Antônia Lúcia,MDB,AC,1,0,sim,PEC 13/2026
@@ -1599,19 +1624,12 @@ Socorro Neri,PP,AC,Carol Dartora,PT,PR,1,0,sim,PEC 13/2026
 Gleisi Hoffmann,PT,PR,Ana Paula Leão,PP,MG,1,0,sim,PEC 13/2026
 Gleisi Hoffmann,PT,PR,Antônia Lúcia,MDB,AC,1,0,sim,PEC 13/2026
 Gleisi Hoffmann,PT,PR,Lídice da Mata,PSB,BA,1,0,sim,PEC 13/2026
-Gleisi Hoffmann,PT,PR,Professora Marcivania,PCdoB,AP,1,0,sim,PEC 13/2026
 Gleisi Hoffmann,PT,PR,Soraya Santos,PL,RJ,1,0,sim,PEC 13/2026
 Gleisi Hoffmann,PT,PR,Luisa Canziani,UNIÃO,PR,1,0,sim,PEC 13/2026
-Gleisi Hoffmann,PT,PR,Talíria Petrone,PSOL,RJ,1,0,sim,PEC 13/2026
 Gleisi Hoffmann,PT,PR,Tabata Amaral,PSB,SP,1,0,sim,PEC 13/2026
-Gleisi Hoffmann,PT,PR,Sâmia Bomfim,PSOL,SP,1,0,sim,PEC 13/2026
-Gleisi Hoffmann,PT,PR,Célia Xakriabá,PSOL,MG,1,0,sim,PEC 13/2026
 Gleisi Hoffmann,PT,PR,Delegada Katarina,PSD,SE,1,0,sim,PEC 13/2026
 Gleisi Hoffmann,PT,PR,Nely Aquino,PODE,MG,1,0,sim,PEC 13/2026
-Gleisi Hoffmann,PT,PR,Duda Salabert,PSOL,MG,1,0,sim,PEC 13/2026
 Gleisi Hoffmann,PT,PR,Marina Silva,REDE,SP,1,0,sim,PEC 13/2026
-Gleisi Hoffmann,PT,PR,Sônia Guajajara,PSOL,SP,1,0,sim,PEC 13/2026
-Gleisi Hoffmann,PT,PR,Erika Hilton,PSOL,SP,1,0,sim,PEC 13/2026
 Gleisi Hoffmann,PT,PR,Maria Arraes,PSB,PE,1,0,sim,PEC 13/2026
 Gleisi Hoffmann,PT,PR,Rogéria Santos,REPUBLICANOS,BA,1,0,sim,PEC 13/2026
 Ana Paula Leão,PP,MG,Erika Kokay,PT,DF,1,0,sim,PEC 13/2026
@@ -1668,17 +1686,13 @@ Erika Kokay,PT,DF,Luisa Canziani,UNIÃO,PR,1,0,sim,PEC 13/2026
 Erika Kokay,PT,DF,Tabata Amaral,PSB,SP,1,0,sim,PEC 13/2026
 Erika Kokay,PT,DF,Nely Aquino,PODE,MG,1,0,sim,PEC 13/2026
 Erika Kokay,PT,DF,Marina Silva,REDE,SP,1,0,sim,PEC 13/2026
-Erika Kokay,PT,DF,Sônia Guajajara,PSOL,SP,1,0,sim,PEC 13/2026
-Erika Kokay,PT,DF,Erika Hilton,PSOL,SP,1,0,sim,PEC 13/2026
 Erika Kokay,PT,DF,Maria Arraes,PSB,PE,1,0,sim,PEC 13/2026
 Erika Kokay,PT,DF,Rogéria Santos,REPUBLICANOS,BA,1,0,sim,PEC 13/2026
 Professora Marcivania,PCdoB,AP,Soraya Santos,PL,RJ,1,0,sim,PEC 13/2026
-Professora Marcivania,PCdoB,AP,Fernanda Melchionna,PSOL,RS,1,0,sim,PEC 13/2026
 Professora Marcivania,PCdoB,AP,Luisa Canziani,UNIÃO,PR,1,0,sim,PEC 13/2026
 Professora Marcivania,PCdoB,AP,Delegada Katarina,PSD,SE,1,0,sim,PEC 13/2026
 Professora Marcivania,PCdoB,AP,Nely Aquino,PODE,MG,1,0,sim,PEC 13/2026
 Professora Marcivania,PCdoB,AP,Marina Silva,REDE,SP,1,0,sim,PEC 13/2026
-Professora Marcivania,PCdoB,AP,Sônia Guajajara,PSOL,SP,1,0,sim,PEC 13/2026
 Professora Marcivania,PCdoB,AP,Rogéria Santos,REPUBLICANOS,BA,1,0,sim,PEC 13/2026
 Soraya Santos,PL,RJ,Fernanda Melchionna,PSOL,RS,1,0,sim,PEC 13/2026
 Soraya Santos,PL,RJ,Natália Bonavides,PT,RN,1,0,sim,PEC 13/2026
@@ -1732,7 +1746,6 @@ Luisa Canziani,UNIÃO,PR,Professora Luciene Cavalcante,PSOL,SP,1,0,sim,PEC 13/20
 Luisa Canziani,UNIÃO,PR,Enfermeira Rejane,PCdoB,RJ,1,0,sim,PEC 13/2026
 Natália Bonavides,PT,RN,Nely Aquino,PODE,MG,1,0,sim,PEC 13/2026
 Natália Bonavides,PT,RN,Marina Silva,REDE,SP,1,0,sim,PEC 13/2026
-Natália Bonavides,PT,RN,Sônia Guajajara,PSOL,SP,1,0,sim,PEC 13/2026
 Natália Bonavides,PT,RN,Rogéria Santos,REPUBLICANOS,BA,1,0,sim,PEC 13/2026
 Talíria Petrone,PSOL,RJ,Nely Aquino,PODE,MG,1,0,sim,PEC 13/2026
 Talíria Petrone,PSOL,RJ,Rogéria Santos,REPUBLICANOS,BA,1,0,sim,PEC 13/2026
@@ -1742,18 +1755,13 @@ Tabata Amaral,PSB,SP,Nely Aquino,PODE,MG,1,0,sim,PEC 13/2026
 Tabata Amaral,PSB,SP,Ivoneide Caetano,PT,BA,1,0,sim,PEC 13/2026
 Sâmia Bomfim,PSOL,SP,Delegada Katarina,PSD,SE,1,0,sim,PEC 13/2026
 Sâmia Bomfim,PSOL,SP,Nely Aquino,PODE,MG,1,0,sim,PEC 13/2026
-Sâmia Bomfim,PSOL,SP,Dilvanda Faro,PT,PA,1,0,sim,PEC 13/2026
 Sâmia Bomfim,PSOL,SP,Rogéria Santos,REPUBLICANOS,BA,1,0,sim,PEC 13/2026
-Sâmia Bomfim,PSOL,SP,Ivoneide Caetano,PT,BA,1,0,sim,PEC 13/2026
 Célia Xakriabá,PSOL,MG,Delegada Katarina,PSD,SE,1,0,sim,PEC 13/2026
 Célia Xakriabá,PSOL,MG,Nely Aquino,PODE,MG,1,0,sim,PEC 13/2026
-Célia Xakriabá,PSOL,MG,Dilvanda Faro,PT,PA,1,0,sim,PEC 13/2026
 Célia Xakriabá,PSOL,MG,Rogéria Santos,REPUBLICANOS,BA,1,0,sim,PEC 13/2026
-Célia Xakriabá,PSOL,MG,Ivoneide Caetano,PT,BA,1,0,sim,PEC 13/2026
 Jack Rocha,PT,ES,Nely Aquino,PODE,MG,1,0,sim,PEC 13/2026
 Jack Rocha,PT,ES,Rogéria Santos,REPUBLICANOS,BA,1,0,sim,PEC 13/2026
 Camila Jara,PT,MS,Marina Silva,REDE,SP,1,0,sim,PEC 13/2026
-Camila Jara,PT,MS,Sônia Guajajara,PSOL,SP,1,0,sim,PEC 13/2026
 Camila Jara,PT,MS,Rogéria Santos,REPUBLICANOS,BA,1,0,sim,PEC 13/2026
 Denise Pessôa,PT,RS,Nely Aquino,PODE,MG,1,0,sim,PEC 13/2026
 Denise Pessôa,PT,RS,Rogéria Santos,REPUBLICANOS,BA,1,0,sim,PEC 13/2026
@@ -1773,7 +1781,6 @@ Delegada Katarina,PSD,SE,Professora Luciene Cavalcante,PSOL,SP,1,0,sim,PEC 13/20
 Delegada Katarina,PSD,SE,Enfermeira Rejane,PCdoB,RJ,1,0,sim,PEC 13/2026
 Delegada Adriana Accorsi,PT,GO,Nely Aquino,PODE,MG,1,0,sim,PEC 13/2026
 Delegada Adriana Accorsi,PT,GO,Marina Silva,REDE,SP,1,0,sim,PEC 13/2026
-Delegada Adriana Accorsi,PT,GO,Sônia Guajajara,PSOL,SP,1,0,sim,PEC 13/2026
 Delegada Adriana Accorsi,PT,GO,Maria Arraes,PSB,PE,1,0,sim,PEC 13/2026
 Delegada Adriana Accorsi,PT,GO,Rogéria Santos,REPUBLICANOS,BA,1,0,sim,PEC 13/2026
 Nely Aquino,PODE,MG,Duda Salabert,PSOL,MG,1,0,sim,PEC 13/2026
@@ -1790,7 +1797,6 @@ Nely Aquino,PODE,MG,Ivoneide Caetano,PT,BA,1,0,sim,PEC 13/2026
 Nely Aquino,PODE,MG,Carol Dartora,PT,PR,1,0,sim,PEC 13/2026
 Nely Aquino,PODE,MG,Professora Luciene Cavalcante,PSOL,SP,1,0,sim,PEC 13/2026
 Nely Aquino,PODE,MG,Enfermeira Rejane,PCdoB,RJ,1,0,sim,PEC 13/2026
-Duda Salabert,PSOL,MG,Dilvanda Faro,PT,PA,1,0,sim,PEC 13/2026
 Duda Salabert,PSOL,MG,Rogéria Santos,REPUBLICANOS,BA,1,0,sim,PEC 13/2026
 Dandara,PT,MG,Rogéria Santos,REPUBLICANOS,BA,1,0,sim,PEC 13/2026
 Ana Pimentel,PT,MG,Rogéria Santos,REPUBLICANOS,BA,1,0,sim,PEC 13/2026
@@ -1801,14 +1807,8 @@ Marina Silva,REDE,SP,Ivoneide Caetano,PT,BA,1,0,sim,PEC 13/2026
 Marina Silva,REDE,SP,Carol Dartora,PT,PR,1,0,sim,PEC 13/2026
 Marina Silva,REDE,SP,Professora Luciene Cavalcante,PSOL,SP,1,0,sim,PEC 13/2026
 Juliana Cardoso,PT,SP,Rogéria Santos,REPUBLICANOS,BA,1,0,sim,PEC 13/2026
-Sônia Guajajara,PSOL,SP,Dilvanda Faro,PT,PA,1,0,sim,PEC 13/2026
 Sônia Guajajara,PSOL,SP,Rogéria Santos,REPUBLICANOS,BA,1,0,sim,PEC 13/2026
-Sônia Guajajara,PSOL,SP,Ivoneide Caetano,PT,BA,1,0,sim,PEC 13/2026
-Sônia Guajajara,PSOL,SP,Carol Dartora,PT,PR,1,0,sim,PEC 13/2026
-Sônia Guajajara,PSOL,SP,Professora Luciene Cavalcante,PSOL,SP,1,0,não,PEC 13/2026
-Erika Hilton,PSOL,SP,Dilvanda Faro,PT,PA,1,0,sim,PEC 13/2026
 Erika Hilton,PSOL,SP,Rogéria Santos,REPUBLICANOS,BA,1,0,sim,PEC 13/2026
-Erika Hilton,PSOL,SP,Ivoneide Caetano,PT,BA,1,0,sim,PEC 13/2026
 Maria Arraes,PSB,PE,Dilvanda Faro,PT,PA,1,0,sim,PEC 13/2026
 Maria Arraes,PSB,PE,Rogéria Santos,REPUBLICANOS,BA,1,0,sim,PEC 13/2026
 Maria Arraes,PSB,PE,Ivoneide Caetano,PT,BA,1,0,sim,PEC 13/2026

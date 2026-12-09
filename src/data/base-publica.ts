@@ -123,15 +123,15 @@ export const BASE_PUBLICA: readonly ArquivoBase[] = [
  {
   "arquivo": "camara-monitor-2026.csv",
   "titulo": "Monitor de mandato, Câmara, 2026",
-  "descricao": "Uma linha por deputada federal que passou pela Câmara no período: votos registrados nas votações nominais do plenário, proposições assinadas (autora ou coautora) e discursos.",
-  "fonte": "Câmara dos Deputados, Dados Abertos; coleta em 04/11/2026; período 2026-01-01 a 2026-11-03",
+  "descricao": "Uma linha por deputada federal que passou pela Câmara no período: votos registrados, proposições assinadas e discursos. O exercício tem como referência o último dia do período (08/12); a classificação eleitoral é a da versão de 04/11.",
+  "fonte": "Câmara dos Deputados, Dados Abertos; coleta em 09/12/2026; período 2026-01-01 a 2026-12-08",
   "linhas": 99,
   "colunas": [
    "id_camara",
    "nome",
    "partido",
    "uf",
-   "em_exercicio_na_coleta",
+   "em_exercicio_no_corte",
    "votacoes_em_exercicio",
    "votos_registrados",
    "proposicoes",
@@ -139,14 +139,14 @@ export const BASE_PUBLICA: readonly ArquivoBase[] = [
    "cargo_2026",
    "resultado_2026"
   ],
-  "bytes": 7112,
-  "sha256": "0ec4c773f32cc9fdabe92b20e399298f96fb29bef05031cf1135fe71577b251b"
+  "bytes": 7133,
+  "sha256": "3744f70bfa02e36008edc602e1e49c384523e58a415832a99682f66f0f72e3bb"
  },
  {
   "arquivo": "camara-coautoria-2026.csv",
   "titulo": "Quem assina junto: coautoria entre deputadas, 2026",
   "descricao": "Uma linha por par de deputadas que assinaram ao menos um projeto juntas, com o número de projetos (todos e só os com até 20 autores) e até três exemplos.",
-  "fonte": "Câmara dos Deputados, Dados Abertos; coleta em 04/11/2026; período 2026-01-01 a 2026-11-03",
+  "fonte": "Câmara dos Deputados, Dados Abertos; coleta em 09/12/2026; período 2026-01-01 a 2026-12-08",
   "linhas": 2307,
   "colunas": [
    "deputada_a",
@@ -160,8 +160,8 @@ export const BASE_PUBLICA: readonly ArquivoBase[] = [
    "partidos_diferentes",
    "exemplos"
   ],
-  "bytes": 180305,
-  "sha256": "f71a652803edabc50c7ddcb7bc3832467977ce53465dc0e68a98e01d73e6a717"
+  "bytes": 182129,
+  "sha256": "09e0cba65d52c87dca681470855ab810c8194fcf83c43d3d2158ebf176c05978"
  },
  {
   "arquivo": "fundo-eleitoral-deputado-por-partido.csv",

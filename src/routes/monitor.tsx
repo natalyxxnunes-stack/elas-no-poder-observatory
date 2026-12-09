@@ -118,7 +118,7 @@ function MonitorPage() {
           </h2>
           <p className="mt-2 max-w-3xl text-sm leading-relaxed text-white">
             Situação eleitoral das deputadas que passaram pela Câmara durante o período observado.
-            A classificação descreve o resultado eleitoral, não a atuação parlamentar.
+            A classificação eleitoral foi preservada da versão de 04/11, pois a totalização nacional de dezembro contém lacunas. Ela descreve o resultado eleitoral, não a atuação parlamentar, a diplomação ou a posse.
           </p>
           <dl className="mt-6 grid gap-px bg-white/25 sm:grid-cols-2 lg:grid-cols-4">
             {res2026.map(([r, v]) => (
@@ -324,7 +324,7 @@ function MonitorPage() {
                     <span className="font-display text-[17px] text-ink">{l.nome}</span>
                     <span className="block text-[13px] text-ink/70">
                       {l.partido}-{l.uf}
-                      {!l.emExercicioHoje && ` · fora do exercício na coleta de ${MONITOR_META.coletaEm}`}
+                      {!l.emExercicioHoje && ` · fora do exercício em ${data(MONITOR_META.periodo[1])}`}
                     </span>
                   </th>
                   <td className="px-3 py-2 text-right font-mono text-[14px] text-ink">
@@ -409,7 +409,7 @@ function MonitorPage() {
           calculo={
             <>
               Em exercício = consta na lista da Câmara no dia da votação. A referência da Câmara inteira usa a mesma conta para
-              todas as pessoas em exercício. Resultado de 2026 ligado pelo CPF, que não é gravado. Scripts:
+              todas as pessoas em exercício. Resultado de 2026 preservado do cruzamento de novembro, anteriormente ligado pelo CPF, que não é publicado. O exercício atual tem como referência 08/12. Scripts:
               scripts/monitor/mandato_camara.py e cruzar_2026.py.
             </>
           }

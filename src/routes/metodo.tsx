@@ -1185,7 +1185,7 @@ function MetodoPage() {
             ["Fichas das eleitas", "02/11/2026 às 08h30min34s; trajetória de 2022 com base de 01/11/2026."],
             ["Partido × UF e cor/raça", "04/11/2026 às 12h30min19s."],
             ["Reeleição e receita de campanha histórica", "Prestação final do 1º turno, base de 04/11/2026."],
-            ["Monitor de mandato e coautoria", "Câmara, coleta de 04/11/2026; período de 01/01 a 03/11/2026."],
+            ["Monitor de mandato e coautoria", "Câmara, coleta de 09/12/2026; período de 01/01 a 08/12/2026. Classificação eleitoral preservada do monitor de 04/11."],
             ["Seis votações nominais", "Câmara, coleta de 27 e 28/10/2026."],
             ["Receitas, FEFC e despesas — análises detalhadas", "25/11/2026; receitas às 04h05min30s, despesas às 04h05min12s, cadastro às 16h30min55s."],
             ["Financiamento — recorte nacional atualizado", "08/12/2026; receitas às 04h05min44s, cadastro às 16h30min21s. Cobertura, receitas, FEFC e despesas por universo e gênero; receitas das proporcionais por cor/raça."],

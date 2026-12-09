@@ -1,0 +1,53 @@
+{
+  "monitor": {
+    "periodo": [
+      "2026-01-01",
+      "2026-12-08"
+    ],
+    "coletaEm": "09/12/2026",
+    "votacoesPlenario": 1788,
+    "votacoesNominais": 147,
+    "votacoesSemListaNaApi": 63,
+    "casaPresencaPct": 81.3,
+    "deputadasNoPeriodo": 99,
+    "deputadasHoje": 89
+  },
+  "coautoria": {
+    "periodo": [
+      "2026-01-01",
+      "2026-12-08"
+    ],
+    "coletaEm": "09/12/2026",
+    "proposicoes": 1197,
+    "proposicoesComMaisDe20Autores": 39,
+    "ligacoes": 2307,
+    "ligacoesEntrePartidos": 1920,
+    "ligacoesAte20": 184,
+    "ligacoesAte20EntrePartidos": 111,
+    "deputadas": 99
+  },
+  "observacao": "Em exercício: referência em 08/12. Cruzamento eleitoral não refeito nesta etapa. Caches excluídos; sem CPF.",
+  "sha256": {
+    "monitor-camara.ts": "12548bcff46e3856b7f9bcfc60204ac467bea30b18244998f72cdbf6963bdd32",
+    "coautoria-camara.ts": "832ed6ae7af82ccf1a76f6e1273ec457f08551f3ddece51f6376a620e478d0e0"
+  },
+  "integracao": {
+    "run_origem": 48358936700,
+    "artifact_id": 16312772668,
+    "resultado_eleitoral": "preservado de 04/11/2026; 99 vínculos por ID da Câmara",
+    "periodo": [
+      "2026-01-01",
+      "2026-12-08"
+    ],
+    "totais": {
+      "votacoesEmExercicio": 12935,
+      "votosRegistrados": 10624,
+      "proposicoes": 2090,
+      "discursos": 1817
+    },
+    "sha256_integrados": {
+      "monitor-camara.ts": "9d91d3733a04678f463502d4657a19b440921407a0c366bf0964b507222448de",
+      "coautoria-camara.ts": "832ed6ae7af82ccf1a76f6e1273ec457f08551f3ddece51f6376a620e478d0e0"
+    }
+  }
+}
