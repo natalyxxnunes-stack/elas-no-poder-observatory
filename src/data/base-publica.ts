@@ -1,6 +1,6 @@
 /** base-publica — manifesto dos CSVs de public/dados. GERADO por scripts/base-publica/gerar.ts; não editar à mão. */
 export type ArquivoBase = { arquivo: string; titulo: string; descricao: string; fonte: string; linhas: number; colunas: string[]; bytes: number; sha256: string };
-export const BASE_PUBLICA_GERADA_EM = "25/11/2026";
+export const BASE_PUBLICA_GERADA_EM = "09/12/2026";
 export const BASE_PUBLICA: readonly ArquivoBase[] = [
  {
   "arquivo": "eleitas-2026.csv",
@@ -232,5 +232,22 @@ export const BASE_PUBLICA: readonly ArquivoBase[] = [
   ],
   "bytes": 622,
   "sha256": "5bf1faf9371e6f229abb161e6ed81161ee8dfe8bf7478be25f6ef78dad01ae2e"
+ },
+ {
+  "arquivo": "financiamento-nacional-2026-08dez.csv",
+  "titulo": "Financiamento eleitoral: recorte nacional de 8 de dezembro",
+  "descricao": "Agregados nacionais de 08/12: cobertura, receitas, FEFC e despesas por universo e gênero; receitas das candidatas proporcionais por cor/raça. Sem microdados e sem cruzamentos partidários. Ausência não é zero; valores declarados, não contas julgadas.",
+  "fonte": "TSE, Prestação de Contas Eleitorais 2026: receitas 08/12/2026 04:05:44; Candidaturas 08/12/2026 16:30:21; SHA-256 do CSV de receitas 1c0e79ca4fc6941699212ceec0d567a8b187b85b41e5807da8cbf91e437aedbf",
+  "linhas": 104,
+  "colunas": [
+   "universo",
+   "grupo",
+   "indicador",
+   "valor",
+   "unidade",
+   "data_corte"
+  ],
+  "bytes": 6479,
+  "sha256": "be6aae1ecc12539b7304760b7f86b90182af58d5cd44eeae8fccdfc2a7c74c92"
  }
 ];
