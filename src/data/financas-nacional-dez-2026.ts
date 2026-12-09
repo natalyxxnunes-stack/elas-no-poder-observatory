@@ -162,3 +162,27 @@ export const FINANCAS_NACIONAL_DEZ = {
   "linhas": 274300,
   "duplicatas": 985
 } as const;
+
+export const FINANCAS_NACIONAL_DEZ_COLUNAS = ["universo", "grupo", "indicador", "valor", "unidade", "data_corte"];
+export const FINANCAS_NACIONAL_DEZ_DESCRICAO = "Agregados nacionais de 08/12: cobertura, receitas, FEFC e despesas por universo e gênero; receitas das candidatas proporcionais por cor/raça. Sem microdados e sem cruzamentos partidários. Ausência não é zero; valores declarados, não contas julgadas.";
+export const FINANCAS_NACIONAL_DEZ_FONTE = `TSE, Prestação de Contas Eleitorais 2026: receitas ${FINANCAS_NACIONAL_DEZ.receitasGeradas}; Candidaturas ${FINANCAS_NACIONAL_DEZ.cadastroGerado}; SHA-256 do CSV de receitas ${FINANCAS_NACIONAL_DEZ.sha256Receitas}`;
+const countKeys = new Set(["titulares", "noArquivo", "positivas", "zeros", "ausentes"]);
+function linhas(universo: string, grupo: string, valores: Record<string, number>) {
+  return Object.entries(valores).map(([indicador, valor]) => [
+    universo, grupo, indicador,
+    countKeys.has(indicador) ? String(valor) : valor.toFixed(2),
+    countKeys.has(indicador) ? "candidaturas" : "BRL", FINANCAS_NACIONAL_DEZ.corte,
+  ]);
+}
+export const FINANCAS_NACIONAL_DEZ_LINHAS = [
+  ...linhas("titulares", "todas", FINANCAS_NACIONAL_DEZ.total),
+  ...Object.entries(FINANCAS_NACIONAL_DEZ.universes).flatMap(([universo, {mulheres, homens, ...totais}]) => {
+    const despesas = FINANCAS_NACIONAL_DEZ.despesas[universo as keyof typeof FINANCAS_NACIONAL_DEZ.despesas];
+    return [
+      ...linhas(universo, "todas", totais),
+      ...linhas(universo, "mulheres", {...mulheres, despesasContratadas: despesas.FEMININO.contratadas, despesasPagas: despesas.FEMININO.pagas}),
+      ...linhas(universo, "homens", {...homens, despesasContratadas: despesas.MASCULINO.contratadas, despesasPagas: despesas.MASCULINO.pagas}),
+    ];
+  }),
+  ...Object.entries(FINANCAS_NACIONAL_DEZ.race).flatMap(([raca, valores]) => linhas("proporcional", "mulheres_" + raca.toLowerCase(), valores)),
+];
