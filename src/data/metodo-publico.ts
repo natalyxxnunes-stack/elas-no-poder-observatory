@@ -186,6 +186,20 @@ export type Correcao = {
 export const CORRECOES: readonly Correcao[] = [
   {
     data: "09/12/2026",
+    pagina: "Monitor, Coautoria e Calendário",
+    to: "/monitor",
+    tipo: "dado",
+    oQueMudou: "Monitor e coautoria atualizados pela coleta da Câmara de 09/12, referente a 01/01–08/12. São 99 deputadas, 147 votações nominais com lista, 63 votações sem lista disponível na API e 1.197 proposições distintas. Preservados os 99 vínculos eleitorais da versão de 04/11 e o recorte histórico das seis votações. Explicitada a diferença entre os denominadores do indicador das deputadas (mínimo de 20 votações em exercício) e da referência da Casa inteira. Calendário: antecedência de três dias para publicação das decisões sobre contas conforme a respectiva diplomação; cerimônia do Amapá anunciada para 11/12, ainda não realizada na data desta consulta. Atualização não confirma diplomas individuais.",
+  },
+  {
+    data: "09/12/2026",
+    pagina: "Dinheiro, Barreiras e Downloads",
+    to: "/dinheiro",
+    tipo: "apuração",
+    oQueMudou: "Agregados nacionais e 43 recortes financeiros selecionados da base de 08/12, sem substituir os recortes detalhados de 25/11. Downloads reproduzíveis e rastreados pelo manifesto. Em Barreiras, atualização da tramitação dos PLs 690/2025, 2218/2026 e 6195/2025, do PRS 59/2026 e da PEC 21/2026, e registro da Portaria TSE 739/2026. Nenhuma proposta em tramitação foi apresentada como norma vigente.",
+  },
+  {
+    data: "09/12/2026",
     pagina: "Barreiras, Quem chega e Achados",
     to: "/quem-chega",
     tipo: "apuração",

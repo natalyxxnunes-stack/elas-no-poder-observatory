@@ -42,6 +42,7 @@ jobs:
           for(const [v,s] of [[1000000,"R$ 1 milhão"],[1999000,"R$ 2 milhões"],[1500000,"R$ 1,5 milhão"],[1000000000,"R$ 1 bilhão"],[2000000000,"R$ 2 bilhões"]])if(f(v)!==s)throw Error(f(v)+" != "+s);
           '
       - run: bun scripts/recontagem/validar_snapshot_financeiro.mjs
+      - run: python3 -I scripts/monitor/validar_integracao_dez_2026.py
       - uses: actions/download-artifact@v4
         with:
           run-id: 45709028417
@@ -187,7 +188,7 @@ jobs:
           const root=process.env.GITHUB_WORKSPACE+"/homologacao-tecnica";
           (async()=>{
             const browser=await chromium.launch({headless:true});
-            const routes=["/","/dinheiro","/partidos","/barreiras","/metodo","/votos","/quem-sao-elas","/quem-chega","/como-votaram","/historico","/achados","/achados/dinheiro-brancas-peso","/eleitas/aline-gurgel-ap","/funil","/sobre","/investigacoes","/dados","/monitor","/downloads","/pioneiras/pagu"];
+            const routes=["/","/dinheiro","/partidos","/barreiras","/metodo","/votos","/quem-sao-elas","/quem-chega","/como-votaram","/historico","/achados","/achados/dinheiro-brancas-peso","/eleitas/aline-gurgel-ap","/funil","/sobre","/investigacoes","/dados","/monitor","/coautoria","/calendario","/downloads","/pioneiras/pagu"];
             const records=[];
             for(const route of routes){
               const page=await browser.newPage({viewport:{width:320,height:800},extraHTTPHeaders:{"X-Forwarded-Proto":"https"}});

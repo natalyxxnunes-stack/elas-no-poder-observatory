@@ -89,8 +89,7 @@ function MonitorPage() {
         <Secao nome="Monitor de mandato" tipo="Câmara dos Deputados" claro semFio />
         <h1 className="mt-4 max-w-5xl font-display text-3xl font-semibold leading-tight text-cream md:text-5xl">{manchete}</h1>
         <p className="mt-4 max-w-3xl font-display text-xl leading-relaxed text-cream md:text-2xl">
-          O indicador reúne votos registrados e presidência da sessão. Na Câmara inteira,
-          pelo mesmo critério, a proporção foi de {formatPct(MONITOR_META.casaPresencaPct ?? 0)}.
+          O indicador conta registros na lista de votos da Câmara, inclusive registros de presidência quando constam nessa lista. O percentual das deputadas considera quem esteve em exercício em pelo menos 20 votações; a referência da Câmara inteira, {formatPct(MONITOR_META.casaPresencaPct ?? 0)}, inclui todas as oportunidades de voto das pessoas em exercício. Os denominadores não são idênticos.
         </p>
         <p className="mt-5 max-w-3xl text-base leading-relaxed text-cream/85">
           A consulta reúne {n(MONITOR_META.deputadasNoPeriodo)} deputadas que estiveram em exercício
@@ -254,7 +253,7 @@ function MonitorPage() {
             </div>
             <dl className="mt-7 grid gap-4 sm:grid-cols-3">
               <div className="border-t border-cream/30 pt-3">
-                <dt className="text-[13px] leading-snug text-cream/75">Registro de voto ou presidência de sessão</dt>
+                <dt className="text-[13px] leading-snug text-cream/75">Registro na lista de votos</dt>
                 <dd className="mt-2 text-cream">
                   <span className="block font-display text-4xl">
                   {destaque.votacoesEmExercicio > 0 && presenca(destaque) !== null
