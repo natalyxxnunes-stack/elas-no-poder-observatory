@@ -315,6 +315,12 @@ function BarreirasPage() {
         question="Quantos processos chegaram à Justiça Eleitoral, ano a ano"
         align="wide"
       >
+        <div className="mb-6 border border-current/25 p-5">
+          <p className="font-semibold">Atualização documental: 25 e 27/11/2026</p>
+          <p className="mt-3 text-sm leading-relaxed">O TSE informou que o acervo do painel passou de 392 processos em 21/09 para 476 em 25/11, aumento de 21,4% em relação aos 392 iniciais. Dos 476, 264 estavam em tramitação. Em 27/11, o Tribunal reiterou o total de 476 processos, em 249 municípios de 23 unidades da Federação.</p>
+          <p className="mt-3 text-sm leading-relaxed">São números do acervo do painel, não apenas de autuações em 2026. A série anual e regional abaixo permanece na extração de 23/10, até que uma nova extração comparável esteja disponível. Não somamos os totais nem substituímos as 224 autuações de 2026 pelo acervo de 476.</p>
+          <p className="mt-3 text-sm"><a className="underline underline-offset-4" href="https://www.tse.jus.br/comunicacao/noticias/2026/Novembro/combate-a-violencia-contra-as-mulheres-data-reforca-importancia-da-prevencao-e-da-protecao">TSE, 25/11</a>{" · "}<a className="underline underline-offset-4" href="https://www.tse.jus.br/comunicacao/noticias/2026/Novembro/tse-intensifica-combate-a-violencia-politica-de-genero">TSE, 27/11</a></p>
+        </div>
         <div className="grid gap-6 lg:grid-cols-2">
           <ChartFrame
             eyebrow="Processos autuados por ano · todas as instâncias"
