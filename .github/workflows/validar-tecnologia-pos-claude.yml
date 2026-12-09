@@ -196,7 +196,7 @@ jobs:
               await page.evaluate(()=>document.fonts.ready);
               await page.addScriptTag({path:axe});
               const results=await page.evaluate(()=>axe.run({runOnly:{type:"tag",values:["wcag2a","wcag2aa","wcag21a","wcag21aa","best-practice"]}}));
-              const overflow=await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth);
+              const overflow=await page.evaluate(()=>Math.max(document.documentElement.scrollWidth,document.body.scrollWidth)-innerWidth);
               const headings=await page.locator("main h1, main h2, main h3").evaluateAll(x=>x.map(e=>e.tagName));
               const violation=results.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>({target:n.target,summary:n.failureSummary}))}));
               const incomplete=results.incomplete.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>({target:n.target,summary:n.failureSummary}))}));
