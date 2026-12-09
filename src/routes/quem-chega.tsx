@@ -486,7 +486,7 @@ function QuemChegaPage() {
           O resultado nacional mantém a base íntegra de 27/10/2026. As fichas individuais utilizam o cadastro de
           02/11/2026. Na extração de 25/11, os 91 registros federais e 194 estaduais do Amapá vieram
           sem situação de totalização; não substituímos os resultados anteriores por essa fotografia incompleta.
-          Os nomes e as siglas das nove deputadas conferem com as listas de apuração publicadas pela CNN Brasil em 04/10, com dados do TSE. A conferência nominal diretamente nos relatórios do TRE-AP está pendente.
+          Conferência de 09/12/2026: os 32 números de candidatura do Anexo XII do relatório oficial do TRE-AP, disponibilizado no portal de resultados, foram cruzados com o cadastro de 08/12. As nove deputadas (três federais e seis estaduais) correspondem às fichas preservadas. A situação de totalização é a do relatório regional; os registros nacionais seguem incompletos.{" "}<a className="underline underline-offset-4" href="https://www.tre-ap.jus.br/eleicoes/eleicoes-2026/resultados-eleicoes-geirais-2026-amapa">Consultar relatório oficial do TRE-AP</a>.
         </GapNote>
       </div>
       <SectionBlock id="cargos" kicker="Resultado" question="Quantas se elegeram, em cada cargo" align="wide">
@@ -520,18 +520,19 @@ function QuemChegaPage() {
               A composição de 2027 continua sujeita a novas mudanças partidárias e de exercício de mandatos.
             </p>
             <p className="mt-3">
-              As mulheres passam de 15 para 19 senadoras. Três delas são do PL: Michelle Bolsonaro, Bia Kicis e Carol de
+              Na projeção nominal da Agência Senado de 25/10, as mulheres passam de 15 para 19 senadoras. Três delas são do PL: Michelle Bolsonaro, Bia Kicis e Carol de
               Toni. Bia Kicis e Carol de Toni, hoje deputadas, votaram contra a lei de igualdade salarial na Câmara, como
               mostra a reportagem Como votaram. Entre as 12 senadoras eleitas em 2026, 10 se declaram brancas e 2 pardas;
               nenhuma preta.
             </p>
+            <p className="mt-3">A projeção de 19 inclui Jussara Lima, suplente em exercício de Wellington Dias, além de Cheila Moreira, que deverá assumir após a posse de Omar Aziz no governo do Amazonas. Em 25/11, a Agência Senado informou 18 mulheres (22,2% de 81), sem detalhar a diferença. Mantemos a projeção nominal de outubro, condicionada à continuidade das suplências temporárias e às substituições previstas. O perfil oficial de Jussara ainda a registra em exercício na consulta de 09/12. <a className="underline underline-offset-4" href="https://www12.senado.leg.br/noticias/materias/2026/11/25/bancada-feminina-cobra-mais-espaco-nas-decisoes-do-senado">Publicação de 25/11</a>{" · "}<a className="underline underline-offset-4" href="https://www25.senado.leg.br/web/senadores/senador/-/perfil/6369">Perfil oficial de Jussara Lima</a>.</p>
           </>
         }
       >
         <div className="bg-paper p-5 text-ink md:p-8">
         <Senado2027Chart />
         <div className="mt-6">
-          <p className="poster-eyebrow mb-3 text-ink">As 19 senadoras previstas para 2027</p>
+          <p className="poster-eyebrow mb-3 text-ink">As 19 senadoras da projeção de 25/10, sujeita a mudanças</p>
           <Senadoras2027 />
         </div>
         </div>
