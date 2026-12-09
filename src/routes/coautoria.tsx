@@ -102,7 +102,7 @@ function CoautoriaPage() {
             <caption className="sr-only">Coautorias entre deputadas, por par de partidos</caption>
             <thead>
               <tr>
-                <th scope="col" className="p-1" />
+                <th scope="col" className="p-1"><span className="sr-only">Partido da linha</span></th>
                 {partidos.map((p) => (
                   <th key={p} scope="col" className="h-24 w-11 p-1 align-bottom font-mono font-semibold text-ink">
                     <span className="inline-block -rotate-45 whitespace-nowrap">{p}</span>
