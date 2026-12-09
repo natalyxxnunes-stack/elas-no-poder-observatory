@@ -1,0 +1,64 @@
+name: Coleta parlamentar — corte 08/12/2026
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - scripts/monitor/**
+      - .github/workflows/coleta-parlamentar-dez-2026.yml
+permissions:
+  contents: read
+concurrency:
+  group: coleta-parlamentar-${{ github.head_ref }}
+  cancel-in-progress: true
+jobs:
+  coleta:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'revisao-editorial-2026-12-08'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      TZ: America/Sao_Paulo
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Coletar e recontar os registros da Câmara
+        run: |
+          set -euo pipefail
+          cache="$(mktemp -d)"
+          trap 'rm -rf "$cache"' EXIT
+          mkdir -p coleta-parlamentar
+          python3 -I scripts/monitor/mandato_camara.py 2026-01-01 2026-12-08 "$cache"
+          python3 -I scripts/monitor/coautoria_camara.py 2026-01-01 2026-12-08 "$cache"
+          cp src/data/monitor-camara.ts src/data/coautoria-camara.ts coleta-parlamentar/
+          python3 - <<'PY'
+          from pathlib import Path
+          import json, re, hashlib
+          def ler(p,n):
+              s=Path(p).read_text()
+              return json.loads(re.search(r"export const "+n+r"[^=]*= ([\s\S]*?)(?: as const)?;\n",s).group(1))
+          m=ler("coleta-parlamentar/monitor-camara.ts","MONITOR_META")
+          c=ler("coleta-parlamentar/coautoria-camara.ts","COAUTORIA_META")
+          d=ler("coleta-parlamentar/monitor-camara.ts","MONITOR_CAMARA")
+          ns=ler("coleta-parlamentar/coautoria-camara.ts","COAUTORIA_NOS")
+          ls=ler("coleta-parlamentar/coautoria-camara.ts","COAUTORIA_LIGACOES")
+          assert m["periodo"]==c["periodo"]==["2026-01-01","2026-12-08"]
+          assert len(d)==len(ns)==m["deputadasNoPeriodo"]==c["deputadas"]
+          assert len({x["id"] for x in d})==len(d)
+          assert {x["id"] for x in d}=={x["id"] for x in ns}
+          assert all(0<=x["votosRegistrados"]<=x["votacoesEmExercicio"]<=m["votacoesNominais"] for x in d)
+          assert all(x["proposicoes"]==sum(x["proposicoesPorTipo"].values()) for x in d)
+          assert all(0<=x["pesoAte20"]<=x["peso"] and x["a"]!=x["b"] for x in ls)
+          assert len(ls)==c["ligacoes"]==len({tuple(sorted((x["a"],x["b"]))) for x in ls})
+          assert all(x["a"] in {n["id"] for n in ns} and x["b"] in {n["id"] for n in ns} for x in ls)
+          assert sum(x["emExercicioHoje"] for x in d)==m["deputadasHoje"]
+          report={"monitor":m,"coautoria":c,"observacao":"Em exercício: referência em 08/12. Cruzamento eleitoral não refeito nesta etapa. Caches excluídos; sem CPF.","sha256":{p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in Path("coleta-parlamentar").glob("*.ts")}}
+          Path("coleta-parlamentar/manifesto.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n")
+          print(json.dumps(report,ensure_ascii=False,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: coleta-parlamentar-2026-12-08
+          path: coleta-parlamentar/
+          retention-days: 14
