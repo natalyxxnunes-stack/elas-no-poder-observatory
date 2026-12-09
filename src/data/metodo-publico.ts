@@ -185,6 +185,14 @@ export type Correcao = {
  */
 export const CORRECOES: readonly Correcao[] = [
   {
+    data: "09/12/2026",
+    pagina: "Barreiras, Quem chega e Achados",
+    to: "/quem-chega",
+    tipo: "apuração",
+    oQueMudou:
+      "Conferência do Anexo XII do relatório oficial do TRE-AP: os 32 números de candidatura foram cruzados com o cadastro de 08/12; três deputadas federais e seis estaduais correspondem às fichas preservadas. O resultado nacional permanece no corte de 27/10. Na violência política, incorporadas as divulgações do TSE de 25 e 27/11 (476 processos no acervo), sem alterar a série anual de 23/10. No Senado, explicitada a divergência entre a projeção nominal de 25/10 (19 mulheres) e a notícia de 25/11 (18), com distinção entre titularidade e suplência em exercício. A lista de outubro permanece datada e condicional.",
+  },
+  {
     data: "08/12/2026",
     pagina: "Achados e Direitos",
     to: "/direitos",
