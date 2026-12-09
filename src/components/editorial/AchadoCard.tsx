@@ -23,7 +23,7 @@ export function AchadoCard({
   return (
     <article
       id={`achado-${achado.id}`}
-      className={`group relative flex h-full scroll-mt-24 flex-col bg-paper outline-offset-4 outline-plum focus-within:outline-2 ${grande ? "p-6 pt-8 md:p-9 md:pl-11" : "border-t-4 border-plum p-5 md:p-7"}`}
+      className={`group relative flex h-full min-w-0 scroll-mt-24 flex-col bg-paper outline-offset-4 outline-plum focus-within:outline-2 ${grande ? "p-6 pt-8 md:p-9 md:pl-11" : "border-t-4 border-plum p-5 md:p-7"}`}
     >
       {grande && (
         <span aria-hidden="true" className="absolute inset-x-0 top-0 h-2 bg-coral md:inset-y-0 md:left-0 md:h-auto md:w-2" />
@@ -38,7 +38,7 @@ export function AchadoCard({
       </p>
       {achado.ancora && (
         <>
-          <p className={`poster-figure mt-4 text-plum ${grande ? "text-[4.5rem] md:text-[6.5rem]" : "text-5xl md:text-6xl"}`}>
+          <p className={`poster-figure mt-4 text-plum [overflow-wrap:anywhere] ${grande ? "text-[4.5rem] md:text-[6.5rem]" : "text-5xl md:text-6xl"}`}>
             {achado.ancora.valor}
           </p>
           <p className="mt-2 max-w-[36ch] font-medium leading-snug text-ink">{achado.ancora.rotulo}</p>
@@ -50,7 +50,7 @@ export function AchadoCard({
             {achado.barras.map((barra) => {
               const foco = barra.rotulo === achado.foco;
               return (
-                <div key={barra.rotulo} className="grid grid-cols-[minmax(0,9.5rem)_minmax(0,1fr)_3.5rem] items-center gap-3">
+                <div key={barra.rotulo} className="grid grid-cols-[minmax(0,1fr)_minmax(0,.8fr)_3.5rem] items-center gap-3 sm:grid-cols-[minmax(0,9.5rem)_minmax(0,1fr)_3.5rem]">
                   <span className={`text-[13px] leading-tight ${foco ? "font-semibold text-ink" : "text-ink/75"}`}>
                     {barra.rotulo}
                   </span>
@@ -82,7 +82,7 @@ export function AchadoCard({
       <p className="mt-3 max-w-[62ch] text-[15px] leading-relaxed text-ink/80">{achado.texto}</p>
       <div className="mt-auto pt-5" />
       <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 border-t border-rule pt-2 text-[13px] text-muted-foreground">
-        <span className="max-w-[40ch]">{achado.fonte}</span>
+        <span className="max-w-[40ch] [overflow-wrap:anywhere]">{achado.fonte}</span>
         <span aria-hidden="true" className="inline-flex min-h-11 items-center font-medium text-plum">
           {pagina ? achado.linkLabel : "Ver o achado"}
           <span className="ml-1.5 transition-transform group-hover:translate-x-0.5 motion-reduce:transition-none">→</span>
