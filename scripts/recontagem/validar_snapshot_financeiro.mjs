@@ -120,3 +120,29 @@ assert.equal(entry.linhas,104);
 assert.deepEqual(entry.colunas,FINANCAS_NACIONAL_DEZ_COLUNAS);
 assert.ok(FINANCAS_NACIONAL_DEZ_LINHAS.every(r=>r[5]==="08/12/2026"&&(!r[1].startsWith("mulheres_")||r[0]==="proporcional")));
 console.log("OK: recorte nacional de dezembro, somas, cobertura, gênero, raça, CSV e manifesto.");
+
+import { RECORTES_DEZ, RECORTES_DEZ_COLUNAS, RECORTES_DEZ_LINHAS } from "../../src/data/financas-recortes-dez-2026.ts";
+assert.equal(RECORTES_DEZ.length,43);
+for (const [tipo,chave,n,f,pf,pm,total,mulheres] of RECORTES_DEZ) {
+  assert.ok(pf>=20&&pm>=20&&pf<=f&&pm<=n-f);
+  assert.ok(total>=mulheres&&mulheres>0);
+}
+for (const [tipo,n] of [["UF",27],["cargo",3],["partido_receita",5],["partido_fefc",8]]) {
+  const rows=RECORTES_DEZ.filter(r=>r[0]===tipo);
+  assert.equal(rows.length,n);assert.equal(new Set(rows.map(r=>r[1])).size,n);
+  if(tipo==="UF"||tipo==="cargo"){
+    assert.equal(soma(rows.map(r=>r[2])),D.universes.proporcional.titulares);
+    assert.equal(soma(rows.map(r=>r[3])),D.universes.proporcional.mulheres.titulares);
+    assert.equal(soma(rows.map(r=>r[6])),cent(D.universes.proporcional.receitaBruta));
+    assert.equal(soma(rows.map(r=>r[7])),cent(D.universes.proporcional.mulheres.receitaBruta));
+  }
+}
+const selectedName="financiamento-recortes-2026-08dez.csv";
+const selectedCsv=readFileSync("public/dados/"+selectedName,"utf8");
+assert.equal(selectedCsv,"\ufeff"+[RECORTES_DEZ_COLUNAS,...RECORTES_DEZ_LINHAS].map(r=>r.join(",")).join("\n")+"\n");
+const selectedEntry=BASE_PUBLICA.find(x=>x.arquivo===selectedName);
+assert.ok(selectedEntry);
+assert.equal(selectedEntry.sha256,createHash("sha256").update(selectedCsv).digest("hex"));
+assert.equal(selectedEntry.bytes,Buffer.byteLength(selectedCsv));
+assert.equal(selectedEntry.linhas,43);
+console.log("OK: recortes proporcionais, controles de granularidade e CSV.");
