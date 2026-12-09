@@ -32,7 +32,7 @@ const TSE_PRORROGACAO = {
 };
 const CF = { nome: "Constituição Federal", url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm" };
 
-export const CALENDARIO_META = { conferidoEm: "25/11/2026" } as const;
+export const CALENDARIO_META = { conferidoEm: "09/12/2026" } as const;
 
 export const CALENDARIO: readonly DataCalendario[] = [
   {
@@ -68,20 +68,28 @@ export const CALENDARIO: readonly DataCalendario[] = [
     pauta: "Barreiras: incorporar o monitoramento eleitoral da Terra de Direitos e Justiça Global e a jurisprudência da Nota Técnica nº 13; manter o corte processual de 23/10 até nova leitura verificável.",
   },
   {
+    data: "2026-12-11",
+    tipo: "eleitoral",
+    titulo: "Diplomação prevista no Amapá",
+    explica: "Cerimônia anunciada pelo TRE-AP para 11/12. A referência de três dias de antecedência para publicar as decisões das contas é 08/12. A realização da cerimônia e os diplomas individuais ainda serão conferidos.",
+    fonte: { nome: "TRE-AP, anúncio da diplomação", url: "https://www.tre-ap.jus.br/comunicacao/noticias/2026/Novembro/tre-amapa-realiza-diplomacao-dos-eleitos-nas-eleicoes-2026" },
+    pauta: "Verificar as decisões e os diplomas das mulheres eleitas, preservando a distinção entre as eleições de 2022 e 2026.",
+  },
+  {
     data: "2026-12-15",
     tipo: "eleitoral",
     titulo: "Julgamento das contas de quem se elegeu",
-    explica: "Prazo para a Justiça Eleitoral publicar as decisões sobre as contas das candidaturas eleitas.",
-    fonte: SENADO,
-    pauta: "Contas das eleitas: aprovadas, aprovadas com ressalvas ou desaprovadas, uma a uma nas fichas.",
+    explica: "Data-limite nacional do calendário para publicação das decisões que julgam as contas das candidaturas eleitas, observado o mínimo de três dias de antecedência em relação à respectiva diplomação. A data local pode ser anterior.",
+    fonte: { nome: "Resolução TSE nº 23.760/2026, calendário eleitoral", url: "https://www.tse.jus.br/legislacao/compilada/res/2026/resolucao-no-23-760-de-2-de-marco-de-2026" },
+    pauta: "Acompanhar, com documentação oficial, contas aprovadas, aprovadas com ressalvas, desaprovadas e julgadas não prestadas. Separar decisão, publicação, recurso e trânsito em julgado.",
   },
   {
     data: "2026-12-18",
     tipo: "eleitoral",
     titulo: "Diplomação de quem se elegeu",
-    explica: "Último dia para a Justiça Eleitoral entregar os diplomas. Sem diploma, não há posse.",
+    explica: "Prazo final nacional de diplomação. A cerimônia anunciada não confirma a diplomação individual; verificar o ato oficial de cada eleita.",
     fonte: TSE,
-    pauta: "Relatório 2026 do observatório, com a lista de eleitas conferida contra a diplomação.",
+    pauta: "Conferir as eleitas com os atos oficiais de diplomação, sem confundir a emissão do diploma com a posse.",
   },
   {
     data: "2027-01-05",
