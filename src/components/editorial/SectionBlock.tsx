@@ -105,11 +105,11 @@ export function SectionBlock({
             <div className={`mt-6 max-w-2xl leading-relaxed ${TONE_LEAD[tone]}`}>{lead}</div>
           )}
           <div className="mt-6">{children}</div>
-          {source && <p className={`mt-6 font-mono text-xs ${TONE_LEAD[tone]}`}>{source}</p>}
+          {source && <p className={`mt-6 font-mono text-xs [overflow-wrap:anywhere] ${TONE_LEAD[tone]}`}>{source}</p>}
         </details>
       )}
       {source && !(children && collapsible) && (
-        <p className={`mt-6 font-mono text-xs ${TONE_LEAD[tone]}`}>{source}</p>
+        <p className={`mt-6 font-mono text-xs [overflow-wrap:anywhere] ${TONE_LEAD[tone]}`}>{source}</p>
       )}
     </>
   );
