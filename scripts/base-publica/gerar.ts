@@ -26,6 +26,8 @@ import { FINANCE_AUDIT_SOURCE, FINANCE_AUDIT_TOTAL, FINANCE_AUDIT_UNIVERSES, FIN
 import { COAUTORIA_LIGACOES, COAUTORIA_META, COAUTORIA_NOS } from "../../src/data/coautoria-camara";
 import { FINANCAS_NACIONAL_DEZ_COLUNAS, FINANCAS_NACIONAL_DEZ_LINHAS, FINANCAS_NACIONAL_DEZ_DESCRICAO, FINANCAS_NACIONAL_DEZ_FONTE } from "../../src/data/financas-nacional-dez-2026";
 
+import { RECORTES_DEZ_DESC, RECORTES_DEZ_COLUNAS, RECORTES_DEZ_LINHAS } from "../../src/data/financas-recortes-dez-2026";
+
 const RACAS = ["BRANCA", "PARDA", "PRETA", "INDÍGENA", "AMARELA"];
 const esc = (v: unknown) => {
   const s = v === null || v === undefined ? "" : String(v);
@@ -190,6 +192,8 @@ add("receitas-2026-medianas.csv","Medianas de receita declarada com e sem zeros"
 
 // Recorte nacional de dezembro, separado das fotografias de novembro.
 add("financiamento-nacional-2026-08dez.csv", "Financiamento eleitoral: recorte nacional de 8 de dezembro", FINANCAS_NACIONAL_DEZ_DESCRICAO, FINANCAS_NACIONAL_DEZ_FONTE, FINANCAS_NACIONAL_DEZ_COLUNAS, FINANCAS_NACIONAL_DEZ_LINHAS);
+
+add("financiamento-recortes-2026-08dez.csv", "Financiamento proporcional: recortes selecionados de 8 de dezembro", RECORTES_DEZ_DESC, FINANCAS_NACIONAL_DEZ_FONTE, RECORTES_DEZ_COLUNAS, RECORTES_DEZ_LINHAS);
 
 mkdirSync("public/dados", { recursive: true });
 const manifesto = arquivos.map(({ conteudo, ...a }) => {
