@@ -249,5 +249,25 @@ export const BASE_PUBLICA: readonly ArquivoBase[] = [
   ],
   "bytes": 6479,
   "sha256": "be6aae1ecc12539b7304760b7f86b90182af58d5cd44eeae8fccdfc2a7c74c92"
+ },
+ {
+  "arquivo": "financiamento-recortes-2026-08dez.csv",
+  "titulo": "Financiamento proporcional: recortes selecionados de 8 de dezembro",
+  "descricao": "Candidaturas proporcionais: receitas totais por UF e cargo, cinco maiores partidos em receita e oito maiores em FEFC de origem partidária, sempre por gênero. Mínimo de 20 candidaturas com valor positivo em cada gênero, sem cruzamentos raça × partido. Não comprova cumprimento de cotas.",
+  "fonte": "TSE, Prestação de Contas Eleitorais 2026: receitas 08/12/2026 04:05:44; Candidaturas 08/12/2026 16:30:21; SHA-256 do CSV de receitas 1c0e79ca4fc6941699212ceec0d567a8b187b85b41e5807da8cbf91e437aedbf",
+  "linhas": 43,
+  "colunas": [
+   "recorte",
+   "chave",
+   "candidaturas",
+   "candidatas",
+   "mulheres_com_valor_positivo",
+   "homens_com_valor_positivo",
+   "total_reais",
+   "mulheres_reais",
+   "data_corte"
+  ],
+  "bytes": 2850,
+  "sha256": "7f305e62fec7a3aa5f7ae5d6353649fd3b369d0141670723739753fb2e30f8d5"
  }
 ];
