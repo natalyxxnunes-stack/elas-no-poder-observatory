@@ -1,3 +1,6 @@
+import { createHash } from "node:crypto";
+import { FINANCAS_NACIONAL_DEZ as D, FINANCAS_NACIONAL_DEZ_COLUNAS, FINANCAS_NACIONAL_DEZ_LINHAS } from "../../src/data/financas-nacional-dez-2026.ts";
+import { BASE_PUBLICA } from "../../src/data/base-publica.ts";
 /**
  * Valida o corte financeiro efetivamente publicado no site.
  * Fontes: TSE 25/11/2026; auditoria independente conciliada ao método original.
@@ -70,3 +73,50 @@ assert.ok(bloco.includes("valor: 56.1"), "Gráfico divergente");
 
 console.log("OK: receita, FEFC, despesas, gênero, raça, corte, achados e alerta de totalização.");
 console.log("56,1% =", prop.feminineRevenueByRace.BRANCA.value, "/", prop.feminineRevenue, "na base de 25/11/2026");
+
+
+/** Recorte adicional de 08/12. Não substitui as validações históricas de novembro. */
+const cent = n => Math.round(n * 100);
+const soma = xs => xs.reduce((a, b) => a + b, 0);
+for (const d of [D.total, ...Object.values(D.universes)]) {
+  assert.equal(d.titulares, d.noArquivo + d.ausentes);
+  assert.equal(d.noArquivo, d.positivas + d.zeros);
+  assert.equal(cent(d.receitaBruta), cent(d.repasses) + cent(d.semRepasses));
+}
+for (const k of ["titulares","noArquivo","positivas","zeros","ausentes"]) {
+  assert.equal(D.total[k], soma(Object.values(D.universes).map(d => d[k])), k);
+}
+for (const k of ["receitaBruta","repasses","semRepasses","fefcBruto","fefcPartidos"]) {
+  assert.equal(cent(D.total[k]), soma(Object.values(D.universes).map(d => cent(d[k]))), k);
+}
+for (const [u,d] of Object.entries(D.universes)) {
+  const gs = [d.mulheres,d.homens];
+  assert.equal(d.titulares - soma(gs.map(g => g.titulares)), u === "majoritario" ? 1 : 0);
+  assert.equal(d.ausentes - soma(gs.map(g => g.ausentes)), u === "majoritario" ? 1 : 0);
+  for (const k of ["noArquivo","positivas","zeros"]) assert.equal(d[k], soma(gs.map(g=>g[k])));
+  for (const k of ["receitaBruta","fefcPartidos"]) assert.equal(cent(d[k]),soma(gs.map(g=>cent(g[k]))));
+  for (const g of gs) {
+    assert.equal(g.titulares,g.noArquivo+g.ausentes);
+    assert.equal(g.noArquivo,g.positivas+g.zeros);
+  }
+}
+const races=Object.values(D.race), female=D.universes.proporcional.mulheres;
+assert.equal(races.length,5);
+for (const k of ["titulares","noArquivo","positivas"]) assert.equal(soma(races.map(g=>g[k])),female[k]);
+assert.equal(soma(races.map(g=>cent(g.receitaBruta))),cent(female.receitaBruta));
+assert.equal(soma(Object.values(D.prestacoes)),D.total.noArquivo);
+assert.equal(D.linhas-D.duplicatas,273315);
+assert.equal(Number((D.race.BRANCA.receitaBruta/female.receitaBruta*100).toFixed(1)),56.1);
+assert.equal(Number((D.race.BRANCA.noArquivo/female.noArquivo*100).toFixed(1)),46.9);
+const filename="financiamento-nacional-2026-08dez.csv";
+const newCsv=readFileSync("public/dados/"+filename,"utf8");
+assert.equal(FINANCAS_NACIONAL_DEZ_LINHAS.length,104);
+assert.equal(newCsv,"\ufeff"+[FINANCAS_NACIONAL_DEZ_COLUNAS,...FINANCAS_NACIONAL_DEZ_LINHAS].map(r=>r.join(",")).join("\n")+"\n");
+const entry=BASE_PUBLICA.find(x=>x.arquivo===filename);
+assert.ok(entry);
+assert.equal(entry.sha256,createHash("sha256").update(newCsv).digest("hex"));
+assert.equal(entry.bytes,Buffer.byteLength(newCsv));
+assert.equal(entry.linhas,104);
+assert.deepEqual(entry.colunas,FINANCAS_NACIONAL_DEZ_COLUNAS);
+assert.ok(FINANCAS_NACIONAL_DEZ_LINHAS.every(r=>r[5]==="08/12/2026"&&(!r[1].startsWith("mulheres_")||r[0]==="proporcional")));
+console.log("OK: recorte nacional de dezembro, somas, cobertura, gênero, raça, CSV e manifesto.");
