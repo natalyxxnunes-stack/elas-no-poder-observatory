@@ -1,6 +1,6 @@
 /** base-publica — manifesto dos CSVs de public/dados. GERADO por scripts/base-publica/gerar.ts; não editar à mão. */
 export type ArquivoBase = { arquivo: string; titulo: string; descricao: string; fonte: string; linhas: number; colunas: string[]; bytes: number; sha256: string };
-export const BASE_PUBLICA_GERADA_EM = "25/11/2026";
+export const BASE_PUBLICA_GERADA_EM = "09/12/2026";
 export const BASE_PUBLICA: readonly ArquivoBase[] = [
  {
   "arquivo": "eleitas-2026.csv",
@@ -123,15 +123,15 @@ export const BASE_PUBLICA: readonly ArquivoBase[] = [
  {
   "arquivo": "camara-monitor-2026.csv",
   "titulo": "Monitor de mandato, Câmara, 2026",
-  "descricao": "Uma linha por deputada federal que passou pela Câmara no período: votos registrados nas votações nominais do plenário, proposições assinadas (autora ou coautora) e discursos.",
-  "fonte": "Câmara dos Deputados, Dados Abertos; coleta em 04/11/2026; período 2026-01-01 a 2026-11-03",
+  "descricao": "Uma linha por deputada federal que passou pela Câmara no período: votos registrados, proposições assinadas e discursos. O exercício tem como referência o último dia do período (08/12); a classificação eleitoral é a da versão de 04/11.",
+  "fonte": "Câmara dos Deputados, Dados Abertos; coleta em 09/12/2026; período 2026-01-01 a 2026-12-08",
   "linhas": 99,
   "colunas": [
    "id_camara",
    "nome",
    "partido",
    "uf",
-   "em_exercicio_na_coleta",
+   "em_exercicio_no_corte",
    "votacoes_em_exercicio",
    "votos_registrados",
    "proposicoes",
@@ -139,14 +139,14 @@ export const BASE_PUBLICA: readonly ArquivoBase[] = [
    "cargo_2026",
    "resultado_2026"
   ],
-  "bytes": 7112,
-  "sha256": "0ec4c773f32cc9fdabe92b20e399298f96fb29bef05031cf1135fe71577b251b"
+  "bytes": 7133,
+  "sha256": "3744f70bfa02e36008edc602e1e49c384523e58a415832a99682f66f0f72e3bb"
  },
  {
   "arquivo": "camara-coautoria-2026.csv",
   "titulo": "Quem assina junto: coautoria entre deputadas, 2026",
   "descricao": "Uma linha por par de deputadas que assinaram ao menos um projeto juntas, com o número de projetos (todos e só os com até 20 autores) e até três exemplos.",
-  "fonte": "Câmara dos Deputados, Dados Abertos; coleta em 04/11/2026; período 2026-01-01 a 2026-11-03",
+  "fonte": "Câmara dos Deputados, Dados Abertos; coleta em 09/12/2026; período 2026-01-01 a 2026-12-08",
   "linhas": 2307,
   "colunas": [
    "deputada_a",
@@ -160,8 +160,8 @@ export const BASE_PUBLICA: readonly ArquivoBase[] = [
    "partidos_diferentes",
    "exemplos"
   ],
-  "bytes": 180305,
-  "sha256": "f71a652803edabc50c7ddcb7bc3832467977ce53465dc0e68a98e01d73e6a717"
+  "bytes": 182129,
+  "sha256": "09e0cba65d52c87dca681470855ab810c8194fcf83c43d3d2158ebf176c05978"
  },
  {
   "arquivo": "fundo-eleitoral-deputado-por-partido.csv",
@@ -232,5 +232,42 @@ export const BASE_PUBLICA: readonly ArquivoBase[] = [
   ],
   "bytes": 622,
   "sha256": "5bf1faf9371e6f229abb161e6ed81161ee8dfe8bf7478be25f6ef78dad01ae2e"
+ },
+ {
+  "arquivo": "financiamento-nacional-2026-08dez.csv",
+  "titulo": "Financiamento eleitoral: recorte nacional de 8 de dezembro",
+  "descricao": "Agregados nacionais de 08/12: cobertura, receitas, FEFC e despesas por universo e gênero; receitas das candidatas proporcionais por cor/raça. Sem microdados e sem cruzamentos partidários. Ausência não é zero; valores declarados, não contas julgadas.",
+  "fonte": "TSE, Prestação de Contas Eleitorais 2026: receitas 08/12/2026 04:05:44; Candidaturas 08/12/2026 16:30:21; SHA-256 do CSV de receitas 1c0e79ca4fc6941699212ceec0d567a8b187b85b41e5807da8cbf91e437aedbf",
+  "linhas": 104,
+  "colunas": [
+   "universo",
+   "grupo",
+   "indicador",
+   "valor",
+   "unidade",
+   "data_corte"
+  ],
+  "bytes": 6479,
+  "sha256": "be6aae1ecc12539b7304760b7f86b90182af58d5cd44eeae8fccdfc2a7c74c92"
+ },
+ {
+  "arquivo": "financiamento-recortes-2026-08dez.csv",
+  "titulo": "Financiamento proporcional: recortes selecionados de 8 de dezembro",
+  "descricao": "Candidaturas proporcionais: receitas totais por UF e cargo, cinco maiores partidos em receita e oito maiores em FEFC de origem partidária, sempre por gênero. Mínimo de 20 candidaturas com valor positivo em cada gênero, sem cruzamentos raça × partido. Não comprova cumprimento de cotas.",
+  "fonte": "TSE, Prestação de Contas Eleitorais 2026: receitas 08/12/2026 04:05:44; Candidaturas 08/12/2026 16:30:21; SHA-256 do CSV de receitas 1c0e79ca4fc6941699212ceec0d567a8b187b85b41e5807da8cbf91e437aedbf",
+  "linhas": 43,
+  "colunas": [
+   "recorte",
+   "chave",
+   "candidaturas",
+   "candidatas",
+   "mulheres_com_valor_positivo",
+   "homens_com_valor_positivo",
+   "total_reais",
+   "mulheres_reais",
+   "data_corte"
+  ],
+  "bytes": 2850,
+  "sha256": "7f305e62fec7a3aa5f7ae5d6353649fd3b369d0141670723739753fb2e30f8d5"
  }
 ];

@@ -23,6 +23,7 @@ Regras:
   marcadas à parte (mais de 20 autores).
 """
 import json
+import hashlib
 import os
 import sys
 import urllib.error
@@ -31,20 +32,21 @@ import urllib.request
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
+import time
 
 API = "https://dadosabertos.camara.leg.br/api/v2"
 MUITOS = 20
 
 
 def key(cache, url):
-    return os.path.join(cache, urllib.parse.quote(url, safe="")[:240] + ".json")
+    return os.path.join(cache, hashlib.sha256(url.encode("utf-8")).hexdigest() + ".json")
 
 
 def get(cache, url):
     k = key(cache, url)
     if os.path.exists(k):
         return json.load(open(k))
-    for _ in range(5):
+    for tentativa in range(5):
         try:
             req = urllib.request.Request(url, headers={"Accept": "application/json", "User-Agent": "quemsaoelas-monitor"})
             with urllib.request.urlopen(req, timeout=90) as r:
@@ -55,8 +57,9 @@ def get(cache, url):
         except urllib.error.HTTPError as e:
             if e.code == 404:
                 return None
-        except Exception:  # noqa: BLE001
-            pass
+        except Exception as e:  # noqa: BLE001
+            print("retry", url, e, file=sys.stderr)
+        time.sleep(3 * (tentativa + 1))
     raise RuntimeError(url)
 
 
@@ -72,7 +75,7 @@ def pag(cache, path, params):
 
 def main(ini, fim, cache, out="src/data/coautoria-camara.ts"):
     fem = {x["id"]: x for x in pag(cache, "deputados", {"siglaSexo": "F", "dataInicio": ini, "dataFim": fim})}
-    hoje = {x["id"]: x for x in pag(cache, "deputados", {"siglaSexo": "F"})}
+    hoje = {x["id"]: x for x in pag(cache, "deputados", {"siglaSexo": "F", "dataInicio": fim, "dataFim": fim})}
     props = {}
     for did in fem:
         for ano in range(int(ini[:4]), int(fim[:4]) + 1):
@@ -81,7 +84,7 @@ def main(ini, fim, cache, out="src/data/coautoria-camara.ts"):
                     props[p["id"]] = p
     print("proposições", len(props), file=sys.stderr)
 
-    with ThreadPoolExecutor(8) as ex:
+    with ThreadPoolExecutor(4) as ex:
         autores = dict(zip(props, ex.map(lambda pid: get(cache, f"{API}/proposicoes/{pid}/autores?"), props)))
 
     def id_de(uri):
@@ -96,7 +99,9 @@ def main(ini, fim, cache, out="src/data/coautoria-camara.ts"):
     sozinha = Counter()
     grandes = 0
     for pid, a in autores.items():
-        lista = (a or {}).get("dados", [])
+        if a is None or not a.get("dados"):
+            raise RuntimeError(f"Lista de autores indisponível: {pid}")
+        lista = a["dados"]
         deps = [x for x in lista if (x.get("tipo") or "").startswith("Deputad")]
         ids = [id_de(x.get("uri")) for x in deps]
         mulheres = sorted({i for i in ids if i in fem})

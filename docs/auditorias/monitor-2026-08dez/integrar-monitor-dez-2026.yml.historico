@@ -1,0 +1,50 @@
+name: Integração pontual do monitor — dezembro de 2026
+on:
+  push:
+    branches: [revisao-editorial-2026-12-08]
+    paths:
+      - .github/workflows/integrar-monitor-dez-2026.yml
+permissions:
+  contents: write
+  actions: read
+jobs:
+  integrar:
+    if: github.repository == 'natalyxxnunes-stack/elas-no-poder-observatory' && github.ref == 'refs/heads/revisao-editorial-2026-12-08'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48358936700
+          name: coleta-parlamentar-2026-12-08
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/monitor-dez
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: '1.4.4'
+      - name: Integrar artefato verificado e regenerar somente os downloads editoriais
+        run: |
+          set -euo pipefail
+          python3 -I scripts/monitor/integrar_coleta_dez_2026.py "$RUNNER_TEMP/monitor-dez"
+          bun install --frozen-lockfile --registry https://registry.npmjs.org
+          bun scripts/base-publica/gerar.ts
+          bun scripts/recontagem/validar_snapshot_financeiro.mjs
+          bun run build:hostgator
+          git add -- src/data/monitor-camara.ts src/data/coautoria-camara.ts src/routes/monitor.tsx src/routes/coautoria.tsx src/routes/metodo.tsx scripts/base-publica/gerar.ts src/data/base-publica.ts public/dados/camara-monitor-2026.csv public/dados/camara-coautoria-2026.csv docs/auditorias/monitor-2026-08dez/manifesto.json
+          python3 - <<'PY'
+          import subprocess
+          expected={"src/data/monitor-camara.ts","src/data/coautoria-camara.ts","src/routes/monitor.tsx","src/routes/coautoria.tsx","src/routes/metodo.tsx","scripts/base-publica/gerar.ts","src/data/base-publica.ts","public/dados/camara-monitor-2026.csv","public/dados/camara-coautoria-2026.csv","docs/auditorias/monitor-2026-08dez/manifesto.json"}
+          actual=set(subprocess.check_output(["git","diff","--cached","--name-only"],text=True).splitlines())
+          assert actual==expected,(actual-expected,expected-actual)
+          assert not subprocess.check_output(["git","diff","--name-only"],text=True).strip()
+          PY
+      - name: Registrar somente na branch de revisão (sem force push, sem publicação)
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/revisao-editorial-2026-12-08
+          test "$(git ls-remote origin "$GITHUB_REF" | cut -f1)" = "$GITHUB_SHA"
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Integrar monitor e coautoria do corte de 08/12/2026"
+          git push origin HEAD:refs/heads/revisao-editorial-2026-12-08

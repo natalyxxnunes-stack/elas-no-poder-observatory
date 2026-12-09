@@ -71,14 +71,47 @@ export const RIGHTS_TIMELINE: readonly RightsMilestone[] = [
     rule:
       "O voto, até então facultativo para a maioria das mulheres, tornou-se obrigatório para homens e mulheres alfabetizados de todo o país.",
     dispute:
-      "A obrigatoriedade encerrou a assimetria no direito de votar, mas nenhum mecanismo estimulava candidaturas de mulheres: o gargalo se deslocou do voto para a candidatura.",
+      "A equiparação da obrigatoriedade alcançou pessoas alfabetizadas. A exclusão eleitoral por analfabetismo permaneceu, assim como as barreiras às candidaturas de mulheres.",
     implementation:
       "Aplicada sob a estrutura da Justiça Eleitoral reinstalada no novo arranjo democrático.",
     consequence:
-      "Votar deixou de ser a questão; candidatar-se e ser eleita passaram a ser o gargalo visível, e assim permaneceriam por décadas.",
+      "A igualdade formal da obrigatoriedade do voto não universalizou o acesso às urnas. A exclusão das pessoas analfabetas continuou até 1985.",
     sourceLabel: "Constituição de 1946",
     sourceUrl:
       "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao46.htm",
+  },
+  {
+    year: "1985",
+    title: "Voto de pessoas analfabetas é reconhecido",
+    achievement:
+      "A Emenda Constitucional nº 25, de 15 de maio de 1985, reconheceu o alistamento eleitoral e o direito ao voto de pessoas analfabetas.",
+    rule:
+      "A nova redação do art. 147, § 4º, remeteu à lei a forma de exercício desses direitos.",
+    dispute:
+      "A ampliação do eleitorado alcançou mulheres e homens antes excluídos pelo critério de alfabetização. A conquista do voto não significou acesso automático à candidatura.",
+    implementation:
+      "O direito foi reconhecido durante a redemocratização e consolidado na Constituição de 1988.",
+    consequence:
+      "A história do sufrágio feminino precisa considerar também a exclusão das mulheres analfabetas até 1985.",
+    sourceLabel: "Emenda Constitucional nº 25/1985, art. 1º (nova redação do art. 147, § 4º)",
+    sourceUrl:
+      "https://www2.camara.leg.br/legin/fed/emecon/1980-1987/emendaconstitucional-25-15-maio-1985-364956-publicacaooriginal-1-pl.html",
+  },
+  {
+    year: "1988",
+    title: "Constituição consolida a ampliação do sufrágio",
+    achievement:
+      "A Constituição de 1988 consagrou o sufrágio universal e consolidou o direito de voto das pessoas analfabetas.",
+    rule:
+      "O art. 14, § 1º, prevê alistamento e voto facultativos para pessoas analfabetas, maiores de 70 anos e jovens de 16 e 17 anos. O § 4º mantém a inelegibilidade das pessoas analfabetas.",
+    dispute:
+      "O acesso ao voto foi ampliado, mas persistiu a distinção jurídica entre poder votar e poder ser eleita.",
+    implementation:
+      "A regra passou a integrar a ordem constitucional promulgada em 5 de outubro de 1988.",
+    consequence:
+      "A ampliação formal do eleitorado não assegura, por si só, igualdade de representação política.",
+    sourceLabel: "Constituição Federal de 1988, art. 14, §§ 1º e 4º",
+    sourceUrl: "https://www.tse.jus.br/legislacao/compilada/constituicao-federal/1988/constituicao-federal-de-1988",
   },
   {
     year: "1995",

@@ -45,7 +45,7 @@ const FIELDS = [
   { key: "consequence", label: "Consequência" },
 ] as const;
 
-const NUMBER_WORDS = ["Zero", "Um", "Dois", "Três", "Quatro", "Cinco", "Seis", "Sete", "Oito", "Nove", "Dez", "Onze", "Doze", "Treze"] as const;
+const NUMBER_WORDS = ["Zero", "Um", "Dois", "Três", "Quatro", "Cinco", "Seis", "Sete", "Oito", "Nove", "Dez", "Onze", "Doze", "Treze", "Quatorze", "Quinze"] as const;
 
 function DireitosPage() {
   const timelineCount = NUMBER_WORDS[RIGHTS_TIMELINE.length] ?? String(RIGHTS_TIMELINE.length);

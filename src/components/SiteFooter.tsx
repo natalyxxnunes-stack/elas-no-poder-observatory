@@ -78,7 +78,7 @@ export function SiteFooter({ flush = false }: { flush?: boolean }) {
       <div className="border-t border-cream/15">
         <div className="mx-auto max-w-7xl px-5 py-5 text-sm leading-relaxed text-cream/70 md:px-8">
           <p className="text-cream/75">
-            Cortes publicados: resultado eleitoral de {RESULT_2026_META.baseGeneratedAt.slice(0, 10)} · financiamento de {FINANCE_BASE_LABEL}.
+            Cortes publicados: resultado eleitoral de {RESULT_2026_META.baseGeneratedAt.slice(0, 10)} · financiamento detalhado de {FINANCE_BASE_LABEL} · atualização financeira selecionada de 08/12/2026 · monitor parlamentar até 08/12/2026.
           </p>
           <p className="mt-1">
             Indicadores de candidatura calculados a partir de TSE / Dados Abertos / Candidatos 2026.

@@ -22,6 +22,7 @@ Nada disso mede qualidade, efeito ou convicção. Ausência no registro de
 votação não diz se foi justificada.
 """
 import json
+import hashlib
 import os
 import sys
 import time
@@ -29,6 +30,7 @@ import urllib.parse
 import urllib.error
 import urllib.request
 from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta
 
 API = "https://dadosabertos.camara.leg.br/api/v2"
@@ -36,7 +38,7 @@ API = "https://dadosabertos.camara.leg.br/api/v2"
 
 def get(path, params, cache):
     url = f"{API}/{path}?{urllib.parse.urlencode(params, doseq=True)}"
-    key = os.path.join(cache, urllib.parse.quote(url, safe="")[:240] + ".json")
+    key = os.path.join(cache, hashlib.sha256(url.encode("utf-8")).hexdigest() + ".json")
     if os.path.exists(key):
         return json.load(open(key))
     for tentativa in range(5):
@@ -79,8 +81,10 @@ def main(ini, fim, cache):
         d0 = prox
     votacoes = {v["id"]: v for v in votacoes}
     nominais, sem_votos_api = {}, []
-    for vid, v in sorted(votacoes.items()):
-        resp = get(f"votacoes/{vid}/votos", {}, cache)
+    itens = sorted(votacoes.items())
+    with ThreadPoolExecutor(max_workers=4) as executor:
+        respostas = list(executor.map(lambda item: get(f"votacoes/{item[0]}/votos", {}, cache), itens))
+    for (vid, v), resp in zip(itens, respostas):
         if resp is None:  # a API não devolve a lista; a votação fica fora e é contada
             sem_votos_api.append(vid)
             continue
@@ -95,7 +99,7 @@ def main(ini, fim, cache):
         exercicio[data] = {str(x["id"]): x for x in ds}
 
     # deputadas: todas as mulheres que estiveram em exercício em algum dia do período
-    fem_hoje = {str(x["id"]): x for x in paginado("deputados", {"siglaSexo": "F"}, cache)}
+    fem_hoje = {str(x["id"]): x for x in paginado("deputados", {"siglaSexo": "F", "dataInicio": fim, "dataFim": fim}, cache)}
     fem_periodo = {str(x["id"]): x for x in paginado("deputados", {"siglaSexo": "F", "dataInicio": ini, "dataFim": fim}, cache)}
 
     casa_em = casa_voto = 0
@@ -115,7 +119,7 @@ def main(ini, fim, cache):
         props = []
         for ano in range(int(ini[:4]), int(fim[:4]) + 1):
             props += paginado("proposicoes", {"idDeputadoAutor": did, "ano": ano, "siglaTipo": ["PL", "PLP", "PEC", "PDL"]}, cache)
-        props = [p for p in props if ini <= (p.get("dataApresentacao") or "")[:10] <= fim]
+        props = list({p["id"]: p for p in props if ini <= (p.get("dataApresentacao") or "")[:10] <= fim}.values())
         tipos = defaultdict(int)
         for p in props:
             tipos[p["siglaTipo"]] += 1

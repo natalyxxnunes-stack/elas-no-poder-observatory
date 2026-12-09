@@ -89,8 +89,7 @@ function MonitorPage() {
         <Secao nome="Monitor de mandato" tipo="Câmara dos Deputados" claro semFio />
         <h1 className="mt-4 max-w-5xl font-display text-3xl font-semibold leading-tight text-cream md:text-5xl">{manchete}</h1>
         <p className="mt-4 max-w-3xl font-display text-xl leading-relaxed text-cream md:text-2xl">
-          O indicador reúne votos registrados e presidência da sessão. Na Câmara inteira,
-          pelo mesmo critério, a proporção foi de {formatPct(MONITOR_META.casaPresencaPct ?? 0)}.
+          O indicador conta registros na lista de votos da Câmara, inclusive registros de presidência quando constam nessa lista. O percentual das deputadas considera quem esteve em exercício em pelo menos 20 votações; a referência da Câmara inteira, {formatPct(MONITOR_META.casaPresencaPct ?? 0)}, inclui todas as oportunidades de voto das pessoas em exercício. Os denominadores não são idênticos.
         </p>
         <p className="mt-5 max-w-3xl text-base leading-relaxed text-cream/85">
           A consulta reúne {n(MONITOR_META.deputadasNoPeriodo)} deputadas que estiveram em exercício
@@ -118,7 +117,7 @@ function MonitorPage() {
           </h2>
           <p className="mt-2 max-w-3xl text-sm leading-relaxed text-white">
             Situação eleitoral das deputadas que passaram pela Câmara durante o período observado.
-            A classificação descreve o resultado eleitoral, não a atuação parlamentar.
+            A classificação eleitoral foi preservada da versão de 04/11, pois a totalização nacional de dezembro contém lacunas. Ela descreve o resultado eleitoral, não a atuação parlamentar, a diplomação ou a posse.
           </p>
           <dl className="mt-6 grid gap-px bg-white/25 sm:grid-cols-2 lg:grid-cols-4">
             {res2026.map(([r, v]) => (
@@ -254,7 +253,7 @@ function MonitorPage() {
             </div>
             <dl className="mt-7 grid gap-4 sm:grid-cols-3">
               <div className="border-t border-cream/30 pt-3">
-                <dt className="text-[13px] leading-snug text-cream/75">Registro de voto ou presidência de sessão</dt>
+                <dt className="text-[13px] leading-snug text-cream/75">Registro na lista de votos</dt>
                 <dd className="mt-2 text-cream">
                   <span className="block font-display text-4xl">
                   {destaque.votacoesEmExercicio > 0 && presenca(destaque) !== null
@@ -324,7 +323,7 @@ function MonitorPage() {
                     <span className="font-display text-[17px] text-ink">{l.nome}</span>
                     <span className="block text-[13px] text-ink/70">
                       {l.partido}-{l.uf}
-                      {!l.emExercicioHoje && ` · fora do exercício na coleta de ${MONITOR_META.coletaEm}`}
+                      {!l.emExercicioHoje && ` · fora do exercício em ${data(MONITOR_META.periodo[1])}`}
                     </span>
                   </th>
                   <td className="px-3 py-2 text-right font-mono text-[14px] text-ink">
@@ -409,7 +408,7 @@ function MonitorPage() {
           calculo={
             <>
               Em exercício = consta na lista da Câmara no dia da votação. A referência da Câmara inteira usa a mesma conta para
-              todas as pessoas em exercício. Resultado de 2026 ligado pelo CPF, que não é gravado. Scripts:
+              todas as pessoas em exercício. Resultado de 2026 preservado do cruzamento de novembro, anteriormente ligado pelo CPF, que não é publicado. O exercício atual tem como referência 08/12. Scripts:
               scripts/monitor/mandato_camara.py e cruzar_2026.py.
             </>
           }

@@ -1,3 +1,4 @@
+import { FinanceNacionalDez } from "@/components/editorial/FinanceNacionalDez";
 import { M_FUNDO_BRANCAS } from "@/data/manchetes";
 import { Desdobra, ExploreDivisa } from "@/components/editorial/Desdobra";
 import { AchadosDaPagina } from "@/components/editorial/AchadosDaPagina";
@@ -131,6 +132,11 @@ function DinheiroPage() {
         snapshot={financeSnapshot}
       />
 
+      <FinanceNacionalDez />
+      <aside aria-label="Corte das análises detalhadas" className="mt-4 max-w-4xl border-l-4 border-plum bg-cream px-5 py-4 text-ink">
+        <p className="font-semibold">Análises detalhadas · fotografia de 25/11/2026</p>
+        <p className="mt-2 text-sm leading-relaxed text-ink/80">Os gráficos, os achados e as tabelas detalhadas a seguir preservam o corte de 25/11. O recorte nacional de 08/12 está identificado separadamente acima. A diferença de datas não representa uma mudança nos conceitos nem autoriza combinar denominadores de fotografias diferentes.</p>
+      </aside>
       <LeituraDoTema slug="dinheiro" />
 
       <aside aria-label="Diferença entre as medidas de fundo eleitoral e receita total"

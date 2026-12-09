@@ -24,6 +24,9 @@ import { MONITOR_CAMARA, MONITOR_META } from "../../src/data/monitor-camara";
 import { FEFC_META, FEFC_PARTIDOS, FEFC_PARTIDOS_ORIGEM } from "../../src/data/fefc-partidos-2026";
 import { FINANCE_AUDIT_SOURCE, FINANCE_AUDIT_TOTAL, FINANCE_AUDIT_UNIVERSES, FINANCE_AUDIT_RACE } from "../../src/data/financas-auditoria";
 import { COAUTORIA_LIGACOES, COAUTORIA_META, COAUTORIA_NOS } from "../../src/data/coautoria-camara";
+import { FINANCAS_NACIONAL_DEZ_COLUNAS, FINANCAS_NACIONAL_DEZ_LINHAS, FINANCAS_NACIONAL_DEZ_DESCRICAO, FINANCAS_NACIONAL_DEZ_FONTE } from "../../src/data/financas-nacional-dez-2026";
+
+import { RECORTES_DEZ_DESC, RECORTES_DEZ_COLUNAS, RECORTES_DEZ_LINHAS } from "../../src/data/financas-recortes-dez-2026";
 
 const RACAS = ["BRANCA", "PARDA", "PRETA", "INDÍGENA", "AMARELA"];
 const esc = (v: unknown) => {
@@ -121,9 +124,9 @@ add(
 add(
   "camara-monitor-2026.csv",
   "Monitor de mandato, Câmara, 2026",
-  "Uma linha por deputada federal que passou pela Câmara no período: votos registrados nas votações nominais do plenário, proposições assinadas (autora ou coautora) e discursos.",
+  "Uma linha por deputada federal que passou pela Câmara no período: votos registrados, proposições assinadas e discursos. O exercício tem como referência o último dia do período (08/12); a classificação eleitoral é a da versão de 04/11.",
   `Câmara dos Deputados, Dados Abertos; coleta em ${MONITOR_META.coletaEm}; período ${MONITOR_META.periodo.join(" a ")}`,
-  ["id_camara", "nome", "partido", "uf", "em_exercicio_na_coleta", "votacoes_em_exercicio", "votos_registrados", "proposicoes", "discursos", "cargo_2026", "resultado_2026"],
+  ["id_camara", "nome", "partido", "uf", "em_exercicio_no_corte", "votacoes_em_exercicio", "votos_registrados", "proposicoes", "discursos", "cargo_2026", "resultado_2026"],
   MONITOR_CAMARA.map((m) => [m.id, m.nome, m.partido, m.uf, m.emExercicioHoje ? "sim" : "não", m.votacoesEmExercicio, m.votosRegistrados, m.proposicoes, m.discursos, m.em2026?.cargo ?? "", m.em2026?.resultado ?? "sem candidatura"]),
 );
 
@@ -187,13 +190,18 @@ add("receitas-2026-medianas.csv","Medianas de receita declarada com e sem zeros"
   [...Object.entries(FINANCE_AUDIT_UNIVERSES).flatMap(([u,d])=>[["mulheres",d.mulheres],["homens",d.homens]].map(([g,x])=>{const v=x as typeof d.mulheres;return [u,g,v.titulares,v.noArquivo,v.positivas,v.medianaArquivo.toFixed(2),v.medianaPositivas.toFixed(2)];})),...Object.entries(FINANCE_AUDIT_RACE).map(([r,x])=>["proporcional",`mulheres_${r.toLowerCase()}`,x.titulares,x.noArquivo,x.positivas,x.medianaArquivo.toFixed(2),x.medianaPositivas.toFixed(2)])],
 );
 
+// Recorte nacional de dezembro, separado das fotografias de novembro.
+add("financiamento-nacional-2026-08dez.csv", "Financiamento eleitoral: recorte nacional de 8 de dezembro", FINANCAS_NACIONAL_DEZ_DESCRICAO, FINANCAS_NACIONAL_DEZ_FONTE, FINANCAS_NACIONAL_DEZ_COLUNAS, FINANCAS_NACIONAL_DEZ_LINHAS);
+
+add("financiamento-recortes-2026-08dez.csv", "Financiamento proporcional: recortes selecionados de 8 de dezembro", RECORTES_DEZ_DESC, FINANCAS_NACIONAL_DEZ_FONTE, RECORTES_DEZ_COLUNAS, RECORTES_DEZ_LINHAS);
+
 mkdirSync("public/dados", { recursive: true });
 const manifesto = arquivos.map(({ conteudo, ...a }) => {
   writeFileSync(`public/dados/${a.arquivo}`, conteudo);
   return { ...a, bytes: Buffer.byteLength(conteudo), sha256: createHash("sha256").update(conteudo).digest("hex") };
 });
 // Data da versão editorial, fixada para reprodução em qualquer dia. Atualizar a cada versão do acervo.
-const geradoEm = "25/11/2026";
+const geradoEm = "09/12/2026";
 writeFileSync(
   "src/data/base-publica.ts",
   `/** base-publica — manifesto dos CSVs de public/dados. GERADO por scripts/base-publica/gerar.ts; não editar à mão. */\n` +

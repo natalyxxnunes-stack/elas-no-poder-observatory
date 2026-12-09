@@ -95,14 +95,14 @@ function CoautoriaPage() {
         </h2>
         <p className="mt-2 max-w-2xl text-[15px] leading-relaxed text-ink/80">
           Cada célula soma as vezes que uma deputada de um partido assinou um projeto junto com uma deputada do outro (ou do
-          mesmo, na diagonal). Projetos com até 20 autores; partido no cadastro da Câmara em {COAUTORIA_META.coletaEm}.
+          mesmo, na diagonal). Projetos com até 20 autores; partido no cadastro da Câmara com referência em 08/12/2026 (coleta em {COAUTORIA_META.coletaEm}).
         </p>
         <div tabIndex={0} role="region" aria-label="Matriz de coautoria entre partidos" className="mt-5 overflow-x-auto">
           <table className="border-collapse text-[13px]">
             <caption className="sr-only">Coautorias entre deputadas, por par de partidos</caption>
             <thead>
               <tr>
-                <th scope="col" className="p-1" />
+                <th scope="col" className="p-1"><span className="sr-only">Partido da linha</span></th>
                 {partidos.map((p) => (
                   <th key={p} scope="col" className="h-24 w-11 p-1 align-bottom font-mono font-semibold text-ink">
                     <span className="inline-block -rotate-45 whitespace-nowrap">{p}</span>
@@ -192,7 +192,7 @@ function CoautoriaPage() {
           <p>Em ano eleitoral, assinar sozinha rende mais visibilidade individual do que dividir autoria.</p>
           <p className="mt-2 text-[15px] text-ink/85">
             <strong>Testada em 04/11/2026, com a mesma regra em 2023: inconclusiva.</strong> A autoria solo foi de 75,0% dos
-            projetos em 2023 para 83,7% em 2026, na direção da hipótese. Mas 2023 abriu a legislatura e 2026 a fecha, então a
+            projetos em 2023 para 83,7% no recorte de 2026 encerrado em 03/11, na direção da hipótese. Esta comparação histórica não foi recalculada com o recorte de dezembro. Mas 2023 abriu a legislatura e 2026 a fecha, então a
             conta não separa ano eleitoral de fim de mandato.{" "}
             <a href="/metodo#hipoteses" className="underline decoration-plum underline-offset-4">
               O próximo teste

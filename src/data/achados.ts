@@ -364,7 +364,7 @@ export const ACHADOS: Achado[] = [
     atualizadoEm: "2026-11-15",
     titulo: "O PL terá mais de um terço do Senado a partir de 2027",
     texto:
-      "O PL ganhou 19 das 54 vagas do Senado em 2026. Com dez cadeiras nos mandatos até 2031, contando os suplentes de Cleitinho (MG) e Sergio Moro (PR), deve começar 2027 com 29 das 81, contra 15 em 28/10. Um terço do Senado (27) é o número de assinaturas que a Constituição exige para criar uma CPI ou apresentar uma emenda constitucional: o PL passa dessa marca sozinho. As senadoras passam de 15 para 19; 3 delas são do PL. Correção em 13/11: a primeira versão dizia 27 e passou a 28; revisão em 15/11 confirmou a filiação de Luis Felipe Cunha ao PL, informada pela Agência Senado em 25/10, elevando a projeção a 29.",
+      "O PL ganhou 19 das 54 vagas do Senado em 2026. Com dez cadeiras nos mandatos até 2031, contando os suplentes de Cleitinho (MG) e Sergio Moro (PR), deve começar 2027 com 29 das 81, contra 15 em 28/10. Um terço do Senado (27) é o número de assinaturas que a Constituição exige para criar uma CPI ou apresentar uma emenda constitucional: o PL passa dessa marca sozinho. Na projeção nominal de 25/10, as senadoras passam de 15 para 19, incluindo suplência temporária; 3 delas são do PL. A Agência Senado informou 18 em 25/11, sem detalhar a diferença. A composição depende do exercício efetivo dos mandatos. Correção em 13/11: a primeira versão dizia 27 e passou a 28; revisão em 15/11 confirmou a filiação de Luis Felipe Cunha ao PL, informada pela Agência Senado em 25/10, elevando a projeção a 29.",
     barras: [
       { rotulo: "PL hoje", valor: 18.5 },
       { rotulo: "PL 2027", valor: 35.8 },
@@ -386,7 +386,7 @@ export const ACHADOS: Achado[] = [
     tema: "cor-raca",
     numero: "13",
     data: "2026-11-13",
-    titulo: "As deputadas pretas eleitas vêm de três partidos",
+    titulo: "Três partidos concentram 39 das 41 deputadas pretas eleitas em 2026",
     texto:
       "Em 2026, 41 mulheres pretas foram eleitas deputadas federais, estaduais ou distritais: 21 pelo PT, 14 pelo PSOL e 4 pelo PCdoB. As outras 2 são do PP e do PSD. O PL, segundo partido que mais elegeu deputadas (65, atrás das 70 do PT), não elegeu nenhuma preta: são 58 brancas, 6 pardas e 1 indígena. Quem monta a lista e divide o fundo de cada campanha é a direção de cada partido; o dado mostra em quais legendas a candidatura preta virou cadeira.",
     barras: [
@@ -436,9 +436,9 @@ export const ACHADOS: Achado[] = [
     foco: "Conanda (2025)",
     numero: "15",
     data: "2026-11-13",
-    titulo: "As deputadas votam diferente dos homens, e igual aos seus partidos",
+    titulo: "Nas seis votações analisadas, poucas deputadas contrariaram a maioria de seus partidos",
     texto:
-      "Nas seis votações acompanhadas pelo observatório, a fatia de Sim entre as deputadas foi sempre menor que entre os deputados. Na votação que sustou a norma do Conanda sobre o atendimento a crianças e adolescentes vítimas de violência sexual (05/11/2025), foram 53,4% contra 78,3%. A diferença vem de onde elas estão: das 73 deputadas que votaram, só 4 contrariaram a maioria do próprio partido. Nas seis votações, esse número ficou entre 4 e 16. Mais mulheres eleitas muda o plenário na medida em que muda a composição dos partidos.",
+      "Nas seis votações acompanhadas pelo observatório, a fatia de Sim entre as deputadas foi sempre menor que entre os deputados. Na votação que sustou a norma do Conanda sobre o atendimento a crianças e adolescentes vítimas de violência sexual (05/11/2025), foram 53,4% contra 78,3%. Das 73 deputadas consideradas na comparação com a maioria partidária, 4 contrariaram essa maioria. Nas seis votações, esse número ficou entre 4 e 16. O alinhamento observado sugere associação com a composição partidária, mas não demonstra que ela explique a diferença de votos entre mulheres e homens.",
     barras: [
       { rotulo: "Igualdade salarial (2023)", valor: 12.9 },
       { rotulo: "Anistia às cotas (2024)", valor: 20.5 },
@@ -467,7 +467,7 @@ export const ACHADOS: Achado[] = [
     data: "2026-11-13",
     titulo: "Painel da Justiça Eleitoral registra 15 processos em 2022 e 224 até 23/10/2026",
     texto:
-      "A Lei 14.192 tipificou o crime eleitoral de violência política contra a mulher em agosto de 2021. O painel também registra processos anteriores à lei, sem explicitar sua classificação. A violência política já existia antes da tipificação. Entre setembro de 2020 e outubro de 2022, o levantamento da Justiça Global e da Terra de Direitos, feito a partir de casos noticiados, encontrou mulheres cisgênero em 35% dos casos de violência política, quando elas tinham 16% das cadeiras em disputa. O painel registra 15 processos autuados na Justiça Eleitoral em 2022, ano completo, e 224 em 2026, até a extração de 23/10. São períodos de extensão diferente, não uma comparação de incidência anual. No meio, 78 em 2024, ano de eleição municipal. O painel do TSE e do MPF registra ainda 2 processos em 2019, sem explicar a origem, e não mostra 2020 nem 2021. Processo é diferente de caso: um mesmo episódio pode gerar inquérito, representação e ação penal. O crescimento pode vir de mais violência, de mais denúncia ou das duas coisas, e o painel não separa.",
+      "A Lei 14.192 tipificou o crime eleitoral de violência política contra a mulher em agosto de 2021. O painel também registra processos anteriores à lei, sem explicitar sua classificação. A violência política já existia antes da tipificação. Entre setembro de 2020 e outubro de 2022, o levantamento da Justiça Global e da Terra de Direitos, feito a partir de casos noticiados, encontrou mulheres cisgênero em 35% dos casos de violência política, quando elas tinham 16% das cadeiras em disputa. O painel registra 15 processos autuados na Justiça Eleitoral em 2022, ano completo, e 224 em 2026, até a extração de 23/10. São períodos de extensão diferente, não uma comparação de incidência anual. No meio, 78 em 2024, ano de eleição municipal. O painel do TSE e do MPF registra ainda 2 processos em 2019, sem explicar a origem, e não mostra 2020 nem 2021. Processo é diferente de caso: um mesmo episódio pode gerar inquérito, representação e ação penal. O crescimento pode vir de mais violência, de mais denúncia ou das duas coisas, e o painel não separa. Em 25/11, o TSE informou 476 processos no acervo do painel, contra 392 em 21/09. Esse total não equivale ao número de autuações de 2026; a série anual deste gráfico permanece no corte de 23/10.",
     barras: [
       { rotulo: "2022", valor: 15 },
       { rotulo: "2023", valor: 23 },
@@ -487,27 +487,29 @@ export const ACHADOS: Achado[] = [
   {
     id: "memoria-49-anos",
     ancora: {
-      valor: "49 anos",
-      rotulo: "sem nenhum marco nos direitos políticos das mulheres, de 1946 a 1995",
+      valor: "1985",
+      rotulo: "ano em que o direito ao voto foi estendido às pessoas analfabetas",
     },
     tema: "memoria",
-    foco: "1946 a 1995",
+    foco: "1946 a 1985",
     numero: "17",
     data: "2026-11-13",
-    titulo: "Entre o voto obrigatório e a primeira cota, 49 anos",
+    titulo: "O direito ao voto das mulheres analfabetas só chegou em 1985",
     texto:
-      "A linha do tempo do observatório tem 13 marcos dos direitos políticos das mulheres desde 1932. A Constituição de 1946 igualou a obrigação de votar entre homens e mulheres alfabetizados. O marco seguinte só veio em 1995, com a primeira cota de candidaturas de mulheres (Lei 9.100, para as eleições municipais de 1996). Depois de 1995, o intervalo mais longo foi de 12 anos (1997 a 2009); desde 2018, houve marco quase todo ano.",
+      "A Constituição de 1946 equiparou a obrigatoriedade do voto para homens e mulheres alfabetizados. Pessoas analfabetas continuaram excluídas do eleitorado até a Emenda Constitucional nº 25, de 1985. A Constituição de 1988 consolidou o alistamento e o voto facultativos para esse grupo, que permanece inelegível. Em 1995, a Lei 9.100 instituiu a primeira cota de candidaturas de mulheres para as eleições municipais. Correção de 08/12/2026: a versão anterior da linha do tempo omitia os marcos de 1985 e 1988 e apresentava o intervalo de 1946 a 1995 como ausência de conquistas.",
     barras: [
       { rotulo: "1932 a 1934", valor: 2 },
       { rotulo: "1934 a 1946", valor: 12 },
-      { rotulo: "1946 a 1995", valor: 49 },
+      { rotulo: "1946 a 1985", valor: 39 },
+      { rotulo: "1985 a 1988", valor: 3 },
+      { rotulo: "1988 a 1995", valor: 7 },
       { rotulo: "1995 a 1997", valor: 2 },
       { rotulo: "1997 a 2009", valor: 12 },
       { rotulo: "2009 a 2018", valor: 9 },
     ],
     contagem: true,
     escala: 50,
-    legenda: "Anos entre um marco e o seguinte",
+    legenda: "Anos entre marcos selecionados da linha do tempo (1932 a 2018)",
     fonte: "Quem são elas?, linha do tempo de direitos (leis e decisões, com o documento de cada uma)",
     to: "/direitos",
     linkLabel: "Ver a linha do tempo",
@@ -525,7 +527,7 @@ export const ACHADOS: Achado[] = [
     atualizadoEm: "2026-11-17",
     titulo: "O Distrito Federal terá só senadoras",
     texto:
-      "A partir de 2027, as três cadeiras do DF no Senado serão de mulheres: Damares Alves (Republicanos), com mandato até 2031, e Michelle Bolsonaro e Bia Kicis (PL), eleitas em 2026. Nenhuma outra unidade da Federação terá bancada só de mulheres. No Senado inteiro, as senadoras passam de 15 para 19 das 81 cadeiras; 3 das 19 são do PL, cuja projeção atual é de 29 cadeiras.",
+      "A partir de 2027, as três cadeiras do DF no Senado serão de mulheres: Damares Alves (Republicanos), com mandato até 2031, e Michelle Bolsonaro e Bia Kicis (PL), eleitas em 2026. Nenhuma outra unidade da Federação terá bancada só de mulheres. No Senado inteiro, a projeção nominal de 25/10 indica 19 mulheres entre 81 cadeiras, incluindo suplência temporária; 3 são do PL. Em 25/11 a Agência Senado informou 18, sem detalhar a diferença. A projeção de 29 cadeiras para o PL é a de 25/10 e permanece sujeita a mudanças.",
     barras: [
       { rotulo: "Mulheres hoje", valor: 18.5 },
       { rotulo: "Mulheres 2027", valor: 23.5 },

@@ -279,7 +279,7 @@ function BarreirasPage() {
       <SectionBlock
         id="protecao-legislativa"
         kicker="A proteção em disputa"
-        question="Quais mudanças estão em discussão na Câmara?"
+        question="Quais mudanças estão em discussão no Congresso?"
         align="wide"
       >
         <div className="bg-paper p-5 text-ink md:p-8">
@@ -300,10 +300,46 @@ function BarreirasPage() {
           <p className="mt-4 text-sm text-muted-foreground">Os três projetos acima tramitam apensados ao PL 68/2025.</p>
           <div className="mt-6 border-t-2 border-ink pt-4">
             <h3 className="font-display text-xl">PL 2218/2026 · Alice Portugal (PCdoB-BA)</h3>
-            <p className="mt-2 text-sm">Propõe mudanças nas normas de enfrentamento à violência política, desinformação eleitoral e participação de mulheres em debates. Recebido pela Comissão de Defesa dos Direitos da Mulher em 13/11/2026; aguardava designação de relatoria na consulta de 25/11/2026.</p>
+            <p className="mt-2 text-sm">Propõe mudanças nas normas de enfrentamento à violência política, desinformação eleitoral e participação de mulheres em debates. Recebido pela Comissão de Defesa dos Direitos da Mulher em 13/11/2026; Erika Hilton (PSOL-SP) foi designada relatora em 27/11. Aguardava parecer na consulta de 09/12/2026.</p>
             <a href="https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2622246" target="_blank" rel="noreferrer" className="mt-3 inline-flex min-h-11 items-center font-semibold underline underline-offset-4">Consultar tramitação ↗</a>
           </div>
         </div>
+      </SectionBlock>
+
+      <SectionBlock id="atualizacao-institucional-dezembro" kicker="Atualização documental · 09/12/2026" question="Proteção das mulheres e responsabilidade institucional" align="wide">
+        <div className="divide-y divide-rule border-y border-rule">
+          <article className="py-5">
+            <p className="text-xs font-semibold text-plum">04/11/2026 · Câmara</p>
+            <h3 className="mt-2 font-display text-xl">PL 690/2025 · Fernanda Pessoa (União-CE)</h3>
+            <p className="mt-2 text-sm leading-relaxed">Prevê a violência política de gênero como justa causa para desfiliação partidária sem perda de mandato. O parecer de Sâmia Bomfim foi aprovado na Comissão de Defesa dos Direitos da Mulher em 04/11; a CCJC recebeu o projeto em 13/11 e aguardava designação de relatoria na consulta de 09/12.</p>
+            <a href="https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485485" className="mt-3 inline-flex min-h-11 items-center font-semibold underline underline-offset-4">Tramitação oficial</a>
+          </article>
+          <article className="py-5">
+            <p className="text-xs font-semibold text-plum">26/11/2026 · TSE</p>
+            <h3 className="mt-2 font-display text-xl">Portaria 739/2026 · prevenção de fraudes à reserva de candidaturas</h3>
+            <p className="mt-2 text-sm leading-relaxed">A portaria, assinada em 12/11 e publicada em 26/11, institui um grupo de trabalho de caráter propositivo, consultivo e articulador. Prevê orientação aos partidos e federações, capacitação e aperfeiçoamento da identificação de candidaturas fictícias, inclusive masculinas. O grupo tem 100 dias para apresentar plano de trabalho. A criação do grupo não comprova fraude em candidaturas específicas.</p>
+            <a href="https://www.tse.jus.br/legislacao/compilada/prt/2026/portaria-no-739-de-12-de-novembro-de-2026" className="mt-3 inline-flex min-h-11 items-center font-semibold underline underline-offset-4">Ler a portaria</a>
+          </article>
+          <article className="py-5">
+            <p className="text-xs font-semibold text-plum">02/12/2026 · Câmara</p>
+            <h3 className="mt-2 font-display text-xl">PL 6195/2025 · Duda Salabert</h3>
+            <p className="mt-2 text-sm leading-relaxed">A Comissão de Defesa dos Direitos da Mulher aprovou o parecer favorável de Fernanda Melchionna sobre o projeto que prevê tratamento penal específico do feminicídio motivado pela atuação política. Segundo a Agência Câmara de 04/12, a proposta prevê pena de 25 a 40 anos e ainda depende da análise da CCJC, do Plenário e da aprovação pelo Senado.</p>
+            <a href="https://www.camara.leg.br/noticias/1326181-comissao-aprova-projeto-que-preve-pena-de-25-a-40-anos-para-feminicidio-politico" className="mt-3 inline-flex min-h-11 items-center font-semibold underline underline-offset-4">Agência Câmara, 04/12</a>
+          </article>
+          <article className="py-5">
+            <p className="text-xs font-semibold text-plum">02/12/2026 · Senado</p>
+            <h3 className="mt-2 font-display text-xl">PRS 59/2026 · Leany Lemos (PSB-DF)</h3>
+            <p className="mt-2 text-sm leading-relaxed">A CCJ aprovou parecer favorável de Eliziane Gama, com emendas, à inclusão da violência política de gênero ou raça no Código de Ética e Decoro Parlamentar. A ficha oficial registra encaminhamento à Comissão Diretora em 02/12, aguardando designação de relator na consulta de 09/12. A aprovação na CCJ não altera por si só o Código de Ética vigente.</p>
+            <a href="https://www25.senado.leg.br/web/atividade/materias/-/materia/176442" className="mt-3 inline-flex min-h-11 items-center font-semibold underline underline-offset-4">Tramitação oficial</a>
+          </article>
+          <article className="py-5">
+            <p className="text-xs font-semibold text-plum">30/11/2026 · Senado</p>
+            <h3 className="mt-2 font-display text-xl">PEC 21/2026 · Daniella Ribeiro (PP-PB) e outros</h3>
+            <p className="mt-2 text-sm leading-relaxed">Autuada em 04/11, propõe restringir a investidura em cargos, empregos e funções públicas de pessoas condenadas por determinados crimes contra mulheres e disciplinar promoções em carreiras especificadas no texto. Encaminhada à CCJ em 30/11, aguardava designação de relator na consulta de 09/12. A notícia da Agência Senado é de 04/12; não é a data de apresentação.</p>
+            <a href="https://www25.senado.leg.br/web/atividade/materias/-/materia/176190" className="mt-3 inline-flex min-h-11 items-center font-semibold underline underline-offset-4">Tramitação oficial</a>
+          </article>
+        </div>
+        <p className="mt-4 text-sm text-muted-foreground">A portaria do TSE é um ato normativo institucional; os projetos de lei, de resolução e de emenda constitucional acima permanecem em tramitação. Registro documental em 09/12/2026, sem atribuição de votos individuais.</p>
       </SectionBlock>
 
       <ManchetesStrip items={[M_FEMINICIDIO]} label="Violência contra mulheres" />
@@ -315,6 +351,12 @@ function BarreirasPage() {
         question="Quantos processos chegaram à Justiça Eleitoral, ano a ano"
         align="wide"
       >
+        <div className="mb-6 border border-current/25 p-5">
+          <p className="font-semibold">Atualização documental: 25 e 27/11/2026</p>
+          <p className="mt-3 text-sm leading-relaxed">O TSE informou que o acervo do painel passou de 392 processos em 21/09 para 476 em 25/11, aumento de 21,4% em relação aos 392 iniciais. Dos 476, 264 estavam em tramitação. Em 27/11, o Tribunal reiterou o total de 476 processos, em 249 municípios de 23 unidades da Federação.</p>
+          <p className="mt-3 text-sm leading-relaxed">São números do acervo do painel, não apenas de autuações em 2026. A série anual e regional abaixo permanece na extração de 23/10, até que uma nova extração comparável esteja disponível. Não somamos os totais nem substituímos as 224 autuações de 2026 pelo acervo de 476.</p>
+          <p className="mt-3 text-sm"><a className="underline underline-offset-4" href="https://www.tse.jus.br/comunicacao/noticias/2026/Novembro/combate-a-violencia-contra-as-mulheres-data-reforca-importancia-da-prevencao-e-da-protecao">TSE, 25/11</a>{" · "}<a className="underline underline-offset-4" href="https://www.tse.jus.br/comunicacao/noticias/2026/Novembro/tse-intensifica-combate-a-violencia-politica-de-genero">TSE, 27/11</a></p>
+        </div>
         <div className="grid gap-6 lg:grid-cols-2">
           <ChartFrame
             eyebrow="Processos autuados por ano · todas as instâncias"

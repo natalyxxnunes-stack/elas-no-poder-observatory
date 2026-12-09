@@ -1,10 +1,11 @@
 /**
  * monitor-camara — o que cada deputada federal registrou no período, pelos
  * dados abertos da Câmara. GERADO por scripts/monitor/mandato_camara.py;
- * não editar à mão. Indicadores e limites descritos no script e no Método.
+ * Integração do corte de 08/12/2026 por integrar_coleta_dez_2026.py.
+ * Resultado eleitoral preservado da versão anterior de 04/11/2026; não editar à mão. Indicadores e limites descritos no script e no Método.
  */
 export type LinhaMonitor = { id: number; nome: string; partido: string; uf: string; emExercicioHoje: boolean; votacoesEmExercicio: number; votosRegistrados: number; proposicoes: number; proposicoesPorTipo: Record<string, number>; discursos: number; em2026: { cargo: string; uf: string; partido: string; resultado: string } | null; ficha: string | null };
-export const MONITOR_META = {"periodo": ["2026-01-01", "2026-11-03"], "coletaEm": "04/11/2026", "votacoesPlenario": 1336, "votacoesNominais": 126, "votacoesSemListaNaApi": 19, "casaPresencaPct": 80.3, "deputadasNoPeriodo": 99, "deputadasHoje": 89} as const;
+export const MONITOR_META = {"periodo": ["2026-01-01", "2026-12-08"], "coletaEm": "09/12/2026", "votacoesPlenario": 1788, "votacoesNominais": 147, "votacoesSemListaNaApi": 63, "casaPresencaPct": 81.3, "deputadasNoPeriodo": 99, "deputadasHoje": 89, "resultadoEleitoralReferencia": "classificação eleitoral preservada da versão de 04/11/2026", "exercicioReferencia": "2026-12-08"} as const;
 export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 {
 "id": 204528,
@@ -12,16 +13,16 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "NOVO",
 "uf": "SP",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 116,
-"proposicoes": 41,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 137,
+"proposicoes": 42,
 "proposicoesPorTipo": {
-"PDL": 9,
+"PDL": 10,
 "PEC": 2,
 "PL": 27,
 "PLP": 3
 },
-"discursos": 144,
+"discursos": 162,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "SP",
@@ -36,16 +37,16 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PCdoB",
 "uf": "BA",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 111,
-"proposicoes": 14,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 132,
+"proposicoes": 24,
 "proposicoesPorTipo": {
 "PDL": 1,
 "PEC": 1,
-"PL": 11,
-"PLP": 1
+"PL": 19,
+"PLP": 3
 },
-"discursos": 29,
+"discursos": 34,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "BA",
@@ -60,13 +61,13 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "UNIÃO",
 "uf": "AP",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 67,
-"votosRegistrados": 35,
+"votacoesEmExercicio": 88,
+"votosRegistrados": 52,
 "proposicoes": 7,
 "proposicoesPorTipo": {
 "PL": 7
 },
-"discursos": 1,
+"discursos": 2,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "AP",
@@ -81,14 +82,14 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PP",
 "uf": "MA",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 81,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 98,
 "proposicoes": 8,
 "proposicoesPorTipo": {
 "PEC": 1,
 "PL": 7
 },
-"discursos": 9,
+"discursos": 15,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "MA",
@@ -103,8 +104,8 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PP",
 "uf": "MG",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 97,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 118,
 "proposicoes": 10,
 "proposicoesPorTipo": {
 "PEC": 5,
@@ -126,14 +127,15 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PT",
 "uf": "SC",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 115,
-"proposicoes": 49,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 132,
+"proposicoes": 57,
 "proposicoesPorTipo": {
 "PEC": 1,
-"PL": 48
+"PL": 54,
+"PLP": 2
 },
-"discursos": 11,
+"discursos": 14,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "SC",
@@ -148,15 +150,15 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PT",
 "uf": "MG",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 114,
-"proposicoes": 25,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 133,
+"proposicoes": 32,
 "proposicoesPorTipo": {
 "PEC": 1,
-"PL": 23,
-"PLP": 1
+"PL": 28,
+"PLP": 3
 },
-"discursos": 23,
+"discursos": 24,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "MG",
@@ -171,8 +173,8 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PSB",
 "uf": "PA",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 86,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 106,
 "proposicoes": 4,
 "proposicoesPorTipo": {
 "PEC": 2,
@@ -194,8 +196,8 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "MDB",
 "uf": "AC",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 114,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 132,
 "proposicoes": 3,
 "proposicoesPorTipo": {
 "PEC": 2,
@@ -216,8 +218,8 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PP",
 "uf": "RS",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 112,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 132,
 "proposicoes": 16,
 "proposicoesPorTipo": {
 "PDL": 1,
@@ -225,7 +227,7 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "PL": 9,
 "PLP": 1
 },
-"discursos": 11,
+"discursos": 12,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "RS",
@@ -240,15 +242,15 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PT",
 "uf": "RJ",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 116,
-"proposicoes": 26,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 134,
+"proposicoes": 34,
 "proposicoesPorTipo": {
 "PEC": 1,
-"PL": 24,
-"PLP": 1
+"PL": 30,
+"PLP": 3
 },
-"discursos": 77,
+"discursos": 86,
 "em2026": {
 "cargo": "senadora",
 "uf": "RJ",
@@ -263,8 +265,8 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PL",
 "uf": "DF",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 120,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 141,
 "proposicoes": 20,
 "proposicoesPorTipo": {
 "PDL": 5,
@@ -272,7 +274,7 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "PL": 10,
 "PLP": 1
 },
-"discursos": 34,
+"discursos": 52,
 "em2026": {
 "cargo": "senadora",
 "uf": "DF",
@@ -287,13 +289,13 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PT",
 "uf": "MS",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 120,
-"proposicoes": 35,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 141,
+"proposicoes": 42,
 "proposicoesPorTipo": {
 "PEC": 2,
-"PL": 32,
-"PLP": 1
+"PL": 37,
+"PLP": 3
 },
 "discursos": 3,
 "em2026": {
@@ -310,15 +312,15 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PL",
 "uf": "RN",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 111,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 122,
 "proposicoes": 39,
 "proposicoesPorTipo": {
 "PEC": 3,
 "PL": 35,
 "PLP": 1
 },
-"discursos": 16,
+"discursos": 17,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "RN",
@@ -333,15 +335,15 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PT",
 "uf": "PR",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 87,
-"proposicoes": 26,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 104,
+"proposicoes": 35,
 "proposicoesPorTipo": {
 "PEC": 1,
-"PL": 24,
-"PLP": 1
+"PL": 31,
+"PLP": 3
 },
-"discursos": 11,
+"discursos": 14,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "PR",
@@ -356,8 +358,8 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PL",
 "uf": "SC",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 61,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 80,
 "proposicoes": 26,
 "proposicoesPorTipo": {
 "PDL": 8,
@@ -365,7 +367,7 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "PL": 13,
 "PLP": 1
 },
-"discursos": 0,
+"discursos": 3,
 "em2026": {
 "cargo": "senadora",
 "uf": "SC",
@@ -380,8 +382,8 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PL",
 "uf": "RJ",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 117,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 138,
 "proposicoes": 7,
 "proposicoesPorTipo": {
 "PDL": 1,
@@ -389,7 +391,7 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "PL": 2,
 "PLP": 1
 },
-"discursos": 4,
+"discursos": 6,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "RJ",
@@ -404,15 +406,15 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PP",
 "uf": "PE",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 116,
-"proposicoes": 10,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 136,
+"proposicoes": 14,
 "proposicoesPorTipo": {
 "PDL": 1,
 "PEC": 4,
-"PL": 5
+"PL": 9
 },
-"discursos": 13,
+"discursos": 15,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "PE",
@@ -427,15 +429,15 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PL",
 "uf": "MT",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 115,
-"proposicoes": 11,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 136,
+"proposicoes": 13,
 "proposicoesPorTipo": {
-"PDL": 3,
+"PDL": 5,
 "PEC": 4,
 "PL": 4
 },
-"discursos": 10,
+"discursos": 11,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "MT",
@@ -450,8 +452,8 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PODE",
 "uf": "RO",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 108,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 129,
 "proposicoes": 4,
 "proposicoesPorTipo": {
 "PEC": 3,
@@ -472,15 +474,15 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PSOL",
 "uf": "MG",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 113,
-"proposicoes": 26,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 133,
+"proposicoes": 34,
 "proposicoesPorTipo": {
 "PEC": 1,
-"PL": 23,
-"PLP": 2
+"PL": 28,
+"PLP": 5
 },
-"discursos": 28,
+"discursos": 29,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "MG",
@@ -495,15 +497,15 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PCdoB",
 "uf": "RS",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 118,
-"proposicoes": 15,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 138,
+"proposicoes": 18,
 "proposicoesPorTipo": {
 "PEC": 1,
-"PL": 13,
-"PLP": 1
+"PL": 15,
+"PLP": 2
 },
-"discursos": 16,
+"discursos": 18,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "RS",
@@ -518,15 +520,15 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PT",
 "uf": "MG",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 69,
-"proposicoes": 35,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 87,
+"proposicoes": 53,
 "proposicoesPorTipo": {
 "PEC": 1,
-"PL": 33,
-"PLP": 1
+"PL": 49,
+"PLP": 3
 },
-"discursos": 14,
+"discursos": 17,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "MG",
@@ -541,12 +543,13 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PL",
 "uf": "RJ",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 113,
-"proposicoes": 12,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 134,
+"proposicoes": 14,
 "proposicoesPorTipo": {
 "PEC": 1,
-"PL": 11
+"PL": 12,
+"PLP": 1
 },
 "discursos": 0,
 "em2026": {
@@ -563,13 +566,13 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PL",
 "uf": "SC",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 101,
-"proposicoes": 14,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 122,
+"proposicoes": 15,
 "proposicoesPorTipo": {
 "PDL": 2,
 "PEC": 4,
-"PL": 8
+"PL": 9
 },
 "discursos": 0,
 "em2026": {
@@ -586,8 +589,8 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "REPUBLICANOS",
 "uf": "RJ",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 117,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 137,
 "proposicoes": 12,
 "proposicoesPorTipo": {
 "PEC": 2,
@@ -630,12 +633,13 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PT",
 "uf": "GO",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 80,
-"proposicoes": 11,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 82,
+"proposicoes": 18,
 "proposicoesPorTipo": {
 "PEC": 1,
-"PL": 10
+"PL": 15,
+"PLP": 2
 },
 "discursos": 0,
 "em2026": {
@@ -652,8 +656,8 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PL",
 "uf": "MG",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 117,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 138,
 "proposicoes": 9,
 "proposicoesPorTipo": {
 "PEC": 3,
@@ -674,14 +678,14 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PSD",
 "uf": "SE",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 97,
-"proposicoes": 9,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 117,
+"proposicoes": 10,
 "proposicoesPorTipo": {
 "PEC": 2,
-"PL": 7
+"PL": 8
 },
-"discursos": 1,
+"discursos": 4,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "SE",
@@ -696,13 +700,13 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PT",
 "uf": "RS",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 113,
-"proposicoes": 34,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 134,
+"proposicoes": 42,
 "proposicoesPorTipo": {
 "PEC": 1,
-"PL": 31,
-"PLP": 2
+"PL": 37,
+"PLP": 4
 },
 "discursos": 7,
 "em2026": {
@@ -719,8 +723,8 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PL",
 "uf": "MA",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 26,
-"votosRegistrados": 22,
+"votacoesEmExercicio": 47,
+"votosRegistrados": 43,
 "proposicoes": 2,
 "proposicoesPorTipo": {
 "PEC": 1,
@@ -741,13 +745,13 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PT",
 "uf": "PA",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 110,
-"proposicoes": 13,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 129,
+"proposicoes": 20,
 "proposicoesPorTipo": {
 "PEC": 1,
-"PL": 11,
-"PLP": 1
+"PL": 16,
+"PLP": 3
 },
 "discursos": 0,
 "em2026": {
@@ -764,8 +768,8 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PODE",
 "uf": "PA",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 87,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 104,
 "proposicoes": 8,
 "proposicoesPorTipo": {
 "PDL": 1,
@@ -786,13 +790,13 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PSOL",
 "uf": "MG",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 116,
-"proposicoes": 48,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 135,
+"proposicoes": 64,
 "proposicoesPorTipo": {
 "PEC": 1,
-"PL": 46,
-"PLP": 1
+"PL": 59,
+"PLP": 4
 },
 "discursos": 15,
 "em2026": {
@@ -809,8 +813,8 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "MDB",
 "uf": "PA",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 45,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 64,
 "proposicoes": 5,
 "proposicoesPorTipo": {
 "PEC": 2,
@@ -897,13 +901,13 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PCdoB",
 "uf": "RJ",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 110,
-"proposicoes": 25,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 124,
+"proposicoes": 29,
 "proposicoesPorTipo": {
 "PEC": 1,
-"PL": 23,
-"PLP": 1
+"PL": 24,
+"PLP": 4
 },
 "discursos": 14,
 "em2026": {
@@ -920,16 +924,16 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PSOL",
 "uf": "SP",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 105,
-"proposicoes": 25,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 124,
+"proposicoes": 36,
 "proposicoesPorTipo": {
 "PDL": 1,
 "PEC": 1,
-"PL": 21,
-"PLP": 2
+"PL": 31,
+"PLP": 3
 },
-"discursos": 5,
+"discursos": 7,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "SP",
@@ -944,16 +948,16 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PT",
 "uf": "DF",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 124,
-"proposicoes": 24,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 144,
+"proposicoes": 31,
 "proposicoesPorTipo": {
 "PDL": 1,
 "PEC": 1,
-"PL": 20,
-"PLP": 2
+"PL": 25,
+"PLP": 4
 },
-"discursos": 220,
+"discursos": 250,
 "em2026": {
 "cargo": "senadora",
 "uf": "DF",
@@ -987,15 +991,16 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PSOL",
 "uf": "RS",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 120,
-"proposicoes": 47,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 141,
+"proposicoes": 57,
 "proposicoesPorTipo": {
 "PDL": 1,
 "PEC": 1,
-"PL": 45
+"PL": 51,
+"PLP": 4
 },
-"discursos": 47,
+"discursos": 51,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "RS",
@@ -1010,13 +1015,13 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PSD",
 "uf": "CE",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 67,
-"votosRegistrados": 60,
-"proposicoes": 9,
+"votacoesEmExercicio": 88,
+"votosRegistrados": 80,
+"proposicoes": 10,
 "proposicoesPorTipo": {
-"PL": 9
+"PL": 10
 },
-"discursos": 3,
+"discursos": 4,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "CE",
@@ -1031,8 +1036,8 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "MDB",
 "uf": "GO",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 101,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 114,
 "proposicoes": 25,
 "proposicoesPorTipo": {
 "PEC": 3,
@@ -1054,8 +1059,8 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "REPUBLICANOS",
 "uf": "RS",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 93,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 114,
 "proposicoes": 5,
 "proposicoesPorTipo": {
 "PEC": 4,
@@ -1076,14 +1081,14 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "REPUBLICANOS",
 "uf": "SC",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 105,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 125,
 "proposicoes": 10,
 "proposicoesPorTipo": {
 "PEC": 4,
 "PL": 6
 },
-"discursos": 7,
+"discursos": 8,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "SC",
@@ -1120,13 +1125,14 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PT",
 "uf": "PR",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 67,
-"votosRegistrados": 51,
-"proposicoes": 14,
+"votacoesEmExercicio": 88,
+"votosRegistrados": 72,
+"proposicoes": 22,
 "proposicoesPorTipo": {
 "PDL": 1,
 "PEC": 1,
-"PL": 12
+"PL": 17,
+"PLP": 3
 },
 "discursos": 3,
 "em2026": {
@@ -1164,13 +1170,13 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PL",
 "uf": "MG",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 86,
-"proposicoes": 13,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 104,
+"proposicoes": 14,
 "proposicoesPorTipo": {
 "PDL": 1,
 "PEC": 4,
-"PL": 7,
+"PL": 8,
 "PLP": 1
 },
 "discursos": 4,
@@ -1188,8 +1194,8 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PSD",
 "uf": "RR",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 95,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 115,
 "proposicoes": 4,
 "proposicoesPorTipo": {
 "PEC": 2,
@@ -1233,14 +1239,15 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PT",
 "uf": "BA",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 114,
-"proposicoes": 21,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 134,
+"proposicoes": 29,
 "proposicoesPorTipo": {
 "PEC": 1,
-"PL": 20
+"PL": 26,
+"PLP": 2
 },
-"discursos": 5,
+"discursos": 7,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "BA",
@@ -1255,14 +1262,14 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "MDB",
 "uf": "PE",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 117,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 137,
 "proposicoes": 2,
 "proposicoesPorTipo": {
 "PL": 1,
 "PLP": 1
 },
-"discursos": 2,
+"discursos": 3,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "PE",
@@ -1277,15 +1284,15 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PT",
 "uf": "ES",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 116,
-"proposicoes": 17,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 134,
+"proposicoes": 24,
 "proposicoesPorTipo": {
 "PEC": 1,
-"PL": 15,
-"PLP": 1
+"PL": 20,
+"PLP": 3
 },
-"discursos": 37,
+"discursos": 45,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "ES",
@@ -1300,14 +1307,15 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PCdoB",
 "uf": "RJ",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 126,
-"proposicoes": 17,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 147,
+"proposicoes": 28,
 "proposicoesPorTipo": {
 "PEC": 1,
-"PL": 16
+"PL": 22,
+"PLP": 5
 },
-"discursos": 89,
+"discursos": 105,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "RJ",
@@ -1322,16 +1330,16 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PL",
 "uf": "SC",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 114,
-"proposicoes": 41,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 133,
+"proposicoes": 45,
 "proposicoesPorTipo": {
-"PDL": 14,
+"PDL": 16,
 "PEC": 3,
-"PL": 22,
+"PL": 24,
 "PLP": 2
 },
-"discursos": 57,
+"discursos": 65,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "SC",
@@ -1346,15 +1354,15 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PT",
 "uf": "SP",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 116,
-"proposicoes": 28,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 134,
+"proposicoes": 36,
 "proposicoesPorTipo": {
 "PEC": 1,
-"PL": 26,
-"PLP": 1
+"PL": 32,
+"PLP": 3
 },
-"discursos": 15,
+"discursos": 18,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "SP",
@@ -1369,15 +1377,15 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PSD",
 "uf": "RJ",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 108,
-"proposicoes": 130,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 128,
+"proposicoes": 132,
 "proposicoesPorTipo": {
 "PEC": 3,
-"PL": 123,
+"PL": 125,
 "PLP": 4
 },
-"discursos": 114,
+"discursos": 126,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "RJ",
@@ -1392,14 +1400,14 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PSD",
 "uf": "PR",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 67,
-"votosRegistrados": 50,
+"votacoesEmExercicio": 88,
+"votosRegistrados": 68,
 "proposicoes": 4,
 "proposicoesPorTipo": {
 "PEC": 2,
 "PL": 2
 },
-"discursos": 1,
+"discursos": 5,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "PR",
@@ -1435,15 +1443,15 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "UNIÃO",
 "uf": "PR",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 73,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 91,
 "proposicoes": 14,
 "proposicoesPorTipo": {
 "PEC": 6,
 "PL": 7,
 "PLP": 1
 },
-"discursos": 9,
+"discursos": 10,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "PR",
@@ -1458,13 +1466,13 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PSOL",
 "uf": "SP",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 122,
-"proposicoes": 12,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 143,
+"proposicoes": 21,
 "proposicoesPorTipo": {
 "PEC": 1,
-"PL": 9,
-"PLP": 2
+"PL": 15,
+"PLP": 5
 },
 "discursos": 0,
 "em2026": {
@@ -1481,8 +1489,8 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "REDE",
 "uf": "CE",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 119,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 139,
 "proposicoes": 71,
 "proposicoesPorTipo": {
 "PL": 71
@@ -1502,8 +1510,8 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "REPUBLICANOS",
 "uf": "GO",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 85,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 103,
 "proposicoes": 9,
 "proposicoesPorTipo": {
 "PL": 8,
@@ -1524,15 +1532,15 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PSB",
 "uf": "BA",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 104,
-"proposicoes": 11,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 122,
+"proposicoes": 12,
 "proposicoesPorTipo": {
 "PEC": 1,
-"PL": 8,
+"PL": 9,
 "PLP": 2
 },
-"discursos": 30,
+"discursos": 41,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "BA",
@@ -1547,11 +1555,12 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PL",
 "uf": "GO",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 100,
-"proposicoes": 2,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 121,
+"proposicoes": 3,
 "proposicoesPorTipo": {
-"PEC": 2
+"PEC": 2,
+"PL": 1
 },
 "discursos": 2,
 "em2026": {
@@ -1568,15 +1577,15 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PSB",
 "uf": "PE",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 120,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 141,
 "proposicoes": 12,
 "proposicoesPorTipo": {
 "PEC": 1,
 "PL": 9,
 "PLP": 2
 },
-"discursos": 5,
+"discursos": 6,
 "em2026": {
 "cargo": "deputada estadual",
 "uf": "PE",
@@ -1591,14 +1600,14 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "REPUBLICANOS",
 "uf": "SP",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 116,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 137,
 "proposicoes": 7,
 "proposicoesPorTipo": {
 "PEC": 1,
 "PL": 6
 },
-"discursos": 11,
+"discursos": 12,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "SP",
@@ -1613,14 +1622,15 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PT",
 "uf": "RS",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 109,
-"proposicoes": 30,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 125,
+"proposicoes": 38,
 "proposicoesPorTipo": {
 "PEC": 1,
-"PL": 29
+"PL": 35,
+"PLP": 2
 },
-"discursos": 58,
+"discursos": 69,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "RS",
@@ -1635,14 +1645,14 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "REDE",
 "uf": "SP",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 67,
-"votosRegistrados": 54,
+"votacoesEmExercicio": 88,
+"votosRegistrados": 74,
 "proposicoes": 2,
 "proposicoesPorTipo": {
 "PEC": 1,
 "PL": 1
 },
-"discursos": 17,
+"discursos": 23,
 "em2026": {
 "cargo": "senadora",
 "uf": "SP",
@@ -1657,8 +1667,8 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "REPUBLICANOS",
 "uf": "GO",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 56,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 70,
 "proposicoes": 7,
 "proposicoesPorTipo": {
 "PDL": 1,
@@ -1681,8 +1691,8 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "UNIÃO",
 "uf": "AC",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 117,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 136,
 "proposicoes": 2,
 "proposicoesPorTipo": {
 "PL": 1,
@@ -1698,12 +1708,13 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PT",
 "uf": "RN",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 102,
-"proposicoes": 19,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 122,
+"proposicoes": 27,
 "proposicoesPorTipo": {
 "PEC": 1,
-"PL": 18
+"PL": 23,
+"PLP": 3
 },
 "discursos": 7,
 "em2026": {
@@ -1720,12 +1731,12 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PODE",
 "uf": "MG",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 74,
-"votosRegistrados": 70,
-"proposicoes": 8,
+"votacoesEmExercicio": 95,
+"votosRegistrados": 91,
+"proposicoes": 9,
 "proposicoesPorTipo": {
 "PEC": 2,
-"PL": 6
+"PL": 7
 },
 "discursos": 0,
 "em2026": {
@@ -1742,11 +1753,14 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PL",
 "uf": "CE",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 11,
-"votosRegistrados": 3,
-"proposicoes": 0,
-"proposicoesPorTipo": {},
-"discursos": 3,
+"votacoesEmExercicio": 32,
+"votosRegistrados": 24,
+"proposicoes": 6,
+"proposicoesPorTipo": {
+"PDL": 1,
+"PL": 5
+},
+"discursos": 8,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "CE",
@@ -1761,15 +1775,15 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PSOL",
 "uf": "SP",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 104,
-"proposicoes": 11,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 123,
+"proposicoes": 16,
 "proposicoesPorTipo": {
 "PEC": 1,
-"PL": 9,
-"PLP": 1
+"PL": 13,
+"PLP": 2
 },
-"discursos": 16,
+"discursos": 21,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "SP",
@@ -1784,13 +1798,13 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PCdoB",
 "uf": "AP",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 120,
-"proposicoes": 13,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 141,
+"proposicoes": 21,
 "proposicoesPorTipo": {
 "PEC": 1,
-"PL": 10,
-"PLP": 2
+"PL": 16,
+"PLP": 4
 },
 "discursos": 2,
 "em2026": {
@@ -1807,11 +1821,11 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PODE",
 "uf": "SP",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 104,
-"votosRegistrados": 82,
-"proposicoes": 65,
+"votacoesEmExercicio": 125,
+"votosRegistrados": 99,
+"proposicoes": 71,
 "proposicoesPorTipo": {
-"PL": 60,
+"PL": 66,
 "PLP": 5
 },
 "discursos": 0,
@@ -1829,15 +1843,15 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "MDB",
 "uf": "PA",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 76,
-"proposicoes": 9,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 93,
+"proposicoes": 12,
 "proposicoesPorTipo": {
 "PEC": 1,
-"PL": 7,
+"PL": 10,
 "PLP": 1
 },
-"discursos": 1,
+"discursos": 3,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "PA",
@@ -1852,8 +1866,8 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PL",
 "uf": "BA",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 73,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 79,
 "proposicoes": 6,
 "proposicoesPorTipo": {
 "PEC": 4,
@@ -1874,8 +1888,8 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "REPUBLICANOS",
 "uf": "BA",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 111,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 130,
 "proposicoes": 18,
 "proposicoesPorTipo": {
 "PDL": 1,
@@ -1898,8 +1912,8 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PL",
 "uf": "SP",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 123,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 142,
 "proposicoes": 8,
 "proposicoesPorTipo": {
 "PEC": 4,
@@ -1920,14 +1934,14 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "REPUBLICANOS",
 "uf": "RJ",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 67,
-"votosRegistrados": 54,
+"votacoesEmExercicio": 88,
+"votosRegistrados": 74,
 "proposicoes": 5,
 "proposicoesPorTipo": {
 "PEC": 1,
 "PL": 4
 },
-"discursos": 8,
+"discursos": 10,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "RJ",
@@ -1942,8 +1956,8 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PL",
 "uf": "SP",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 107,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 128,
 "proposicoes": 25,
 "proposicoesPorTipo": {
 "PDL": 3,
@@ -1988,12 +2002,12 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PL",
 "uf": "MG",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 107,
-"proposicoes": 10,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 127,
+"proposicoes": 11,
 "proposicoesPorTipo": {
 "PEC": 3,
-"PL": 7
+"PL": 8
 },
 "discursos": 2,
 "em2026": {
@@ -2010,15 +2024,15 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PP",
 "uf": "RO",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 104,
-"proposicoes": 12,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 124,
+"proposicoes": 13,
 "proposicoesPorTipo": {
 "PDL": 1,
 "PEC": 3,
-"PL": 8
+"PL": 9
 },
-"discursos": 8,
+"discursos": 12,
 "em2026": {
 "cargo": "senadora",
 "uf": "RO",
@@ -2033,14 +2047,14 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "UNIÃO",
 "uf": "GO",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 89,
-"proposicoes": 21,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 109,
+"proposicoes": 32,
 "proposicoesPorTipo": {
 "PEC": 3,
-"PL": 18
+"PL": 29
 },
-"discursos": 4,
+"discursos": 8,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "GO",
@@ -2055,8 +2069,8 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PP",
 "uf": "SP",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 78,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 90,
 "proposicoes": 7,
 "proposicoesPorTipo": {
 "PEC": 5,
@@ -2072,8 +2086,8 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PP",
 "uf": "AC",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 100,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 121,
 "proposicoes": 24,
 "proposicoesPorTipo": {
 "PEC": 2,
@@ -2094,14 +2108,14 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PL",
 "uf": "RJ",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 75,
-"proposicoes": 11,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 94,
+"proposicoes": 12,
 "proposicoesPorTipo": {
 "PEC": 4,
-"PL": 7
+"PL": 8
 },
-"discursos": 75,
+"discursos": 94,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "RJ",
@@ -2116,16 +2130,16 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PSOL",
 "uf": "SP",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 95,
-"proposicoes": 27,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 115,
+"proposicoes": 38,
 "proposicoesPorTipo": {
 "PDL": 1,
 "PEC": 1,
-"PL": 22,
-"PLP": 3
+"PL": 29,
+"PLP": 7
 },
-"discursos": 17,
+"discursos": 19,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "SP",
@@ -2140,14 +2154,15 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PSOL",
 "uf": "SP",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 67,
-"votosRegistrados": 62,
-"proposicoes": 4,
+"votacoesEmExercicio": 88,
+"votosRegistrados": 81,
+"proposicoes": 11,
 "proposicoesPorTipo": {
 "PEC": 1,
-"PL": 3
+"PL": 8,
+"PLP": 2
 },
-"discursos": 5,
+"discursos": 6,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "SP",
@@ -2162,15 +2177,15 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PSB",
 "uf": "SP",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 118,
-"proposicoes": 21,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 138,
+"proposicoes": 28,
 "proposicoesPorTipo": {
 "PEC": 1,
-"PL": 18,
+"PL": 25,
 "PLP": 2
 },
-"discursos": 7,
+"discursos": 9,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "SP",
@@ -2185,16 +2200,16 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "PSOL",
 "uf": "RJ",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 89,
-"proposicoes": 17,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 108,
+"proposicoes": 24,
 "proposicoesPorTipo": {
 "PDL": 1,
 "PEC": 1,
-"PL": 14,
-"PLP": 1
+"PL": 19,
+"PLP": 3
 },
-"discursos": 20,
+"discursos": 23,
 "em2026": {
 "cargo": "deputada federal",
 "uf": "RJ",
@@ -2209,8 +2224,8 @@ export const MONITOR_CAMARA: readonly LinhaMonitor[] = [
 "partido": "UNIÃO",
 "uf": "SE",
 "emExercicioHoje": true,
-"votacoesEmExercicio": 126,
-"votosRegistrados": 25,
+"votacoesEmExercicio": 147,
+"votosRegistrados": 46,
 "proposicoes": 25,
 "proposicoesPorTipo": {
 "PEC": 2,

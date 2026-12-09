@@ -185,6 +185,36 @@ export type Correcao = {
  */
 export const CORRECOES: readonly Correcao[] = [
   {
+    data: "09/12/2026",
+    pagina: "Monitor, Coautoria e Calendário",
+    to: "/monitor",
+    tipo: "dado",
+    oQueMudou: "Monitor e coautoria atualizados pela coleta da Câmara de 09/12, referente a 01/01–08/12. São 99 deputadas, 147 votações nominais com lista, 63 votações sem lista disponível na API e 1.197 proposições distintas. Preservados os 99 vínculos eleitorais da versão de 04/11 e o recorte histórico das seis votações. Explicitada a diferença entre os denominadores do indicador das deputadas (mínimo de 20 votações em exercício) e da referência da Casa inteira. Calendário: antecedência de três dias para publicação das decisões sobre contas conforme a respectiva diplomação; cerimônia do Amapá anunciada para 11/12, ainda não realizada na data desta consulta. Atualização não confirma diplomas individuais.",
+  },
+  {
+    data: "09/12/2026",
+    pagina: "Dinheiro, Barreiras e Downloads",
+    to: "/dinheiro",
+    tipo: "apuração",
+    oQueMudou: "Agregados nacionais e 43 recortes financeiros selecionados da base de 08/12, sem substituir os recortes detalhados de 25/11. Downloads reproduzíveis e rastreados pelo manifesto. Em Barreiras, atualização da tramitação dos PLs 690/2025, 2218/2026 e 6195/2025, do PRS 59/2026 e da PEC 21/2026, e registro da Portaria TSE 739/2026. Nenhuma proposta em tramitação foi apresentada como norma vigente.",
+  },
+  {
+    data: "09/12/2026",
+    pagina: "Barreiras, Quem chega e Achados",
+    to: "/quem-chega",
+    tipo: "apuração",
+    oQueMudou:
+      "Conferência do Anexo XII do relatório oficial do TRE-AP: os 32 números de candidatura foram cruzados com o cadastro de 08/12; três deputadas federais e seis estaduais correspondem às fichas preservadas. O resultado nacional permanece no corte de 27/10. Na violência política, incorporadas as divulgações do TSE de 25 e 27/11 (476 processos no acervo), sem alterar a série anual de 23/10. No Senado, explicitada a divergência entre a projeção nominal de 25/10 (19 mulheres) e a notícia de 25/11 (18), com distinção entre titularidade e suplência em exercício. A lista de outubro permanece datada e condicional.",
+  },
+  {
+    data: "08/12/2026",
+    pagina: "Achados e Direitos",
+    to: "/direitos",
+    tipo: "apuração",
+    oQueMudou:
+      "Achado 13: a manchete passou a explicitar que três siglas concentram 39 das 41 deputadas pretas eleitas na fotografia de 27/10. Achado 15: a interpretação foi limitada às seis votações estudadas, sem inferência causal sobre a composição partidária. Achado 17 e linha do tempo: incluídos o reconhecimento do voto de pessoas analfabetas em 1985 e sua consolidação constitucional em 1988; retirada a afirmação de ausência de marcos entre 1946 e 1995. Nenhum resultado eleitoral ou agregado financeiro foi substituído por esta revisão editorial.",
+  },
+  {
     data: "25/11/2026",
     pagina: "Barreiras e Calendário",
     to: "/barreiras",

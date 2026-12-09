@@ -66,11 +66,11 @@ function AchadoPage() {
           </span>
         </div>
       </header>
-      <div className="grid gap-10 py-8 md:grid-cols-[1.6fr_1fr] md:gap-14 md:py-12">
-        <div className="border border-rule">
+      <div className="grid min-w-0 grid-cols-[minmax(0,1fr)] gap-10 py-8 md:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)] md:gap-14 md:py-12">
+        <div className="min-w-0 border border-rule">
           <AchadoCard achado={a} grande pagina />
         </div>
-        <aside className="space-y-10">
+        <aside className="min-w-0 space-y-10">
           {tema ? (
             <div>
               <Secao nome="Tema" pequeno />
@@ -84,7 +84,7 @@ function AchadoPage() {
           ) : null}
           <div>
             <Secao nome="Como citar" pequeno />
-            <p className="mt-3 bg-cream p-4 font-mono text-[13px] leading-relaxed text-ink/85">
+            <p className="mt-3 bg-cream p-4 font-mono text-[13px] leading-relaxed text-ink/85 [overflow-wrap:anywhere]">
               {citacao}
             </p>
           </div>

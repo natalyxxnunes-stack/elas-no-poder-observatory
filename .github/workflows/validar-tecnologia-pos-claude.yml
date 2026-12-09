@@ -5,6 +5,7 @@ on:
     paths:
       - src/**
       - public/**
+      - scripts/**
       - bun.lock
       - .github/workflows/validar-tecnologia-pos-claude.yml
 permissions:
@@ -41,6 +42,7 @@ jobs:
           for(const [v,s] of [[1000000,"R$ 1 milhão"],[1999000,"R$ 2 milhões"],[1500000,"R$ 1,5 milhão"],[1000000000,"R$ 1 bilhão"],[2000000000,"R$ 2 bilhões"]])if(f(v)!==s)throw Error(f(v)+" != "+s);
           '
       - run: bun scripts/recontagem/validar_snapshot_financeiro.mjs
+      - run: python3 -I scripts/monitor/validar_integracao_dez_2026.py
       - uses: actions/download-artifact@v4
         with:
           run-id: 45709028417
@@ -114,7 +116,7 @@ jobs:
           assert len(ap)==9
           for e in ap:assert "Resultado preservado" in page("eleitas/"+e["slug"]),e["slug"]
           assert "Resultado preservado" not in page("eleitas/rayssa-furlan-ap")
-          for fn in ["fundo-eleitoral-origem-partidaria-deputado-por-partido.csv","receitas-2026-universos.csv","receitas-2026-medianas.csv"]:
+          for fn in ["fundo-eleitoral-origem-partidaria-deputado-por-partido.csv","receitas-2026-universos.csv","receitas-2026-medianas.csv","financiamento-nacional-2026-08dez.csv","financiamento-recortes-2026-08dez.csv"]:
               assert (root/"dados"/fn).is_file(),fn
           for k in ["/dinheiro","/quem-chega","/votos","/como-votaram","/historico","/metodo"]:
               assert result[k]["cortes_rodape"],k
@@ -186,7 +188,7 @@ jobs:
           const root=process.env.GITHUB_WORKSPACE+"/homologacao-tecnica";
           (async()=>{
             const browser=await chromium.launch({headless:true});
-            const routes=["/","/dinheiro","/partidos","/barreiras","/metodo","/votos","/quem-sao-elas","/quem-chega","/como-votaram","/historico","/achados","/achados/dinheiro-brancas-peso","/eleitas/aline-gurgel-ap","/funil","/sobre","/investigacoes","/dados","/monitor","/downloads","/pioneiras/pagu"];
+            const routes=["/","/dinheiro","/partidos","/barreiras","/metodo","/votos","/quem-sao-elas","/quem-chega","/como-votaram","/historico","/achados","/achados/dinheiro-brancas-peso","/eleitas/aline-gurgel-ap","/funil","/sobre","/investigacoes","/dados","/monitor","/coautoria","/calendario","/downloads","/pioneiras/pagu"];
             const records=[];
             for(const route of routes){
               const page=await browser.newPage({viewport:{width:320,height:800},extraHTTPHeaders:{"X-Forwarded-Proto":"https"}});
@@ -195,7 +197,7 @@ jobs:
               await page.evaluate(()=>document.fonts.ready);
               await page.addScriptTag({path:axe});
               const results=await page.evaluate(()=>axe.run({runOnly:{type:"tag",values:["wcag2a","wcag2aa","wcag21a","wcag21aa","best-practice"]}}));
-              const overflow=await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth);
+              const overflow=await page.evaluate(()=>Math.max(document.documentElement.scrollWidth,document.body.scrollWidth)-innerWidth);
               const headings=await page.locator("main h1, main h2, main h3").evaluateAll(x=>x.map(e=>e.tagName));
               const violation=results.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>({target:n.target,summary:n.failureSummary}))}));
               const incomplete=results.incomplete.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>({target:n.target,summary:n.failureSummary}))}));
@@ -231,7 +233,7 @@ jobs:
           assert not any(p.is_symlink() or any(x in {".git",".env","node_modules"} or x.startswith(".env.") for x in p.relative_to(root).parts) for p in files)
           out=Path("pacote-hostgator")
           out.mkdir(exist_ok=True)
-          zpath=out/"Quem_sao_elas_HostGator_2026-11-25.zip"
+          zpath=out/"Quem_sao_elas_HostGator_2026-12-09.zip"
           with zipfile.ZipFile(zpath,"w",zipfile.ZIP_DEFLATED,compresslevel=6) as z:
               for p in files:z.write(p,p.relative_to(root).as_posix())
           with zipfile.ZipFile(zpath) as z:
