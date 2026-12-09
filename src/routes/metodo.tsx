@@ -1187,7 +1187,8 @@ function MetodoPage() {
             ["Reeleição e receita de campanha histórica", "Prestação final do 1º turno, base de 04/11/2026."],
             ["Monitor de mandato e coautoria", "Câmara, coleta de 04/11/2026; período de 01/01 a 03/11/2026."],
             ["Seis votações nominais", "Câmara, coleta de 27 e 28/10/2026."],
-            ["Receitas, FEFC e despesas", "25/11/2026; receitas às 04h05min30s, despesas às 04h05min12s, cadastro às 16h30min55s."],
+            ["Receitas, FEFC e despesas — análises detalhadas", "25/11/2026; receitas às 04h05min30s, despesas às 04h05min12s, cadastro às 16h30min55s."],
+            ["Financiamento — recorte nacional atualizado", "08/12/2026; receitas às 04h05min44s, cadastro às 16h30min21s. Cobertura, receitas, FEFC e despesas por universo e gênero; receitas das proporcionais por cor/raça."],
             ["Painel de violência política", "Extração de 23/10/2026, leitura em 28/10; atualização documental e legislativa de 25/11."],
           ].map(([titulo, corte]) => (
             <div key={titulo} className="min-w-0 border-t border-rule pt-3">
@@ -1201,7 +1202,7 @@ function MetodoPage() {
             Entre os cortes de 27/10 e 25/11, as contagens de candidatas proporcionais pretas e pardas
             passaram de 1.197 e 2.379 para
             1.196 e 2.380, respectivamente. Não se trata de agregar as duas categorias.
-            Os recortes de 25/11 para financiamento não substituem os resultados eleitorais anteriores,
+            Os recortes de 25/11 e 08/12 para financiamento não substituem os resultados eleitorais anteriores,
             devido à lacuna de totalização do Amapá. Outros recortes específicos conservam a data indicada
             junto à própria análise.
           </GapNote>
@@ -1226,7 +1227,13 @@ function MetodoPage() {
         }
       >
         <div className="space-y-4">
-          <ContextBox variant="calculamos" title="Recebimentos, repasses e cobertura">
+          <ContextBox variant="calculamos" title="Recorte nacional de 08/12 e limites de divulgação">
+            <p>A atualização nacional de dezembro mantém a unidade de análise, os conceitos de recebimento e de FEFC de origem partidária e a separação de registros zero e ausências. As medianas usam duas casas decimais, com arredondamento de meio centavo para cima. A recontagem elimina 985 linhas integralmente duplicadas entre 274.300 linhas originais de receita.</p>
+            <p>As análises detalhadas de novembro permanecem no corte de 25/11. A versão nacional de dezembro não divulga cruzamentos financeiros por partido, UF, cargo ou cor/raça majoritária. A decisão é editorial: reduzir a exposição de células pequenas e o risco de inferência por diferença. Não equivale a garantia de anonimato.</p>
+            <p>O vínculo entre doadores originários e receitas foi revisto para a chave composta (SQ_PRESTADOR_CONTAS, SQ_RECEITA), excluindo o identificador sentinela -1. Os indicadores de doadores de novembro não foram substituídos por estimativas.</p>
+            <p><a className="underline underline-offset-4" href="/dados/financiamento-nacional-2026-08dez.csv" download>Recorte nacional atualizado (CSV)</a>.</p>
+          </ContextBox>
+          <ContextBox variant="calculamos" title="Recebimentos, repasses e cobertura — corte de 25/11">
             <p>Para cada candidatura titular, somamos VR_RECEITA após excluir 978 linhas integralmente duplicadas. Receita declarada abrange recursos financeiros e bens ou serviços estimáveis. O arquivo de 25/11 contém 19.692 das 20.065 candidaturas titulares, das quais 17.887 com soma positiva, 1.805 com registro zero e 373 ausentes. Ausência não é zero. Medianas com e sem zeros têm denominadores próprios.</p>
             <p>Os recebimentos somam R$ 7.026.864.553,75; R$ 154.258.397,80 são classificados como Recursos de outros candidatos. Excluídos esses repasses, a soma é R$ 6.872.606.155,95, sem conciliação individual de entradas e saídas. O FEFC bruto soma R$ 5.035.316.334,04, dos quais R$ 4.918.335.856,45 têm origem declarada Recursos de partido político. O recorte por sigla usa a candidatura receptora, não identifica o partido doador nem comprova cumprimento legal de cotas.</p>
             <p>Fonte: TSE, receitas geradas em 25/11/2026 às 04h05min30s e cadastro às 16h30min55s. Recontagem em centavos inteiros, por SQ_CANDIDATO, incluindo os registros de todos os turnos, mantendo proporcional e majoritário separados. Script e agregados em <a className="underline underline-offset-4" href="https://github.com/natalyxxnunes-stack/elas-no-poder-observatory/blob/main/scripts/auditoria/recontagem_pos_claude.py">repositório do observatório</a> (disponíveis após integração da versão).</p>
